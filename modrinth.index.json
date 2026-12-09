@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "1.0.1",
+  "versionId": "1.0.2",
   "name": "齿轮与星穹 (Cog & Astral)",
   "summary": "以机械动力为工业心脏，以奇幻魔法、神兵探险与多阶段 Boss 战为星穹羽翼的多人联机整合包。",
   "files": [
@@ -1131,21 +1131,6 @@
       "fileSize": 9332340
     },
     {
-      "path": "mods/rhino-2101.2.7-build.85.jar",
-      "hashes": {
-        "sha1": "3c8d34c7efe9e42fc90506acbf9fc842d36f9a42",
-        "sha512": "0a6c7f4410281aeb03b815ec03487a8e80a4d3dae013d81282e447bf9c08144ef57318af614ea6d40b7d9a8c25031c557890ec792a5895a82467c1643116f693"
-      },
-      "env": {
-        "client": "required",
-        "server": "required"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/sk9knFPE/versions/cQ4POTah/rhino-2101.2.7-build.85.jar"
-      ],
-      "fileSize": 882075
-    },
-    {
       "path": "mods/better-advanced-tooltips-2101.1.0-build.5.jar",
       "hashes": {
         "sha1": "5b73537b908764f2d3fd593a0f56a8b1b034bc50",
@@ -1159,6 +1144,21 @@
         "https://cdn.modrinth.com/data/iHLDc0eo/versions/uPFbnD32/better-advanced-tooltips-2101.1.0-build.5.jar"
       ],
       "fileSize": 37653
+    },
+    {
+      "path": "mods/rhino-2101.2.7-build.85.jar",
+      "hashes": {
+        "sha1": "3c8d34c7efe9e42fc90506acbf9fc842d36f9a42",
+        "sha512": "0a6c7f4410281aeb03b815ec03487a8e80a4d3dae013d81282e447bf9c08144ef57318af614ea6d40b7d9a8c25031c557890ec792a5895a82467c1643116f693"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/sk9knFPE/versions/cQ4POTah/rhino-2101.2.7-build.85.jar"
+      ],
+      "fileSize": 882075
     },
     {
       "path": "mods/lithostitched-1.8.1-neoforge-21.1.jar",
@@ -1251,21 +1251,6 @@
       "fileSize": 203149
     },
     {
-      "path": "mods/SimplyTooltips-neoforge-0.1.5.jar",
-      "hashes": {
-        "sha1": "6227453d5b628b1009d6ec516a0da5b588849744",
-        "sha512": "7be6beb5f72c03b7c9f44568c11577f2ba50aec8d16af34d860294718cd2ab550691a8e82756d96c6f0bdd1111e2de8aa68db970c5762be659ad4aec69940ebd"
-      },
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/6avVoBVB/versions/Zb6dytvm/SimplyTooltips-neoforge-0.1.5.jar"
-      ],
-      "fileSize": 5512986
-    },
-    {
       "path": "mods/fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
       "hashes": {
         "sha1": "aa04a2ddbce2f50b21d667d2f3e589f9e043e472",
@@ -1279,6 +1264,21 @@
         "https://cdn.modrinth.com/data/hYykXjDp/versions/jRuOkBAG/fzzy_config-0.7.7%2Bfix1%2B1.21%2Bneoforge.jar"
       ],
       "fileSize": 2392720
+    },
+    {
+      "path": "mods/SimplyTooltips-neoforge-0.1.5.jar",
+      "hashes": {
+        "sha1": "6227453d5b628b1009d6ec516a0da5b588849744",
+        "sha512": "7be6beb5f72c03b7c9f44568c11577f2ba50aec8d16af34d860294718cd2ab550691a8e82756d96c6f0bdd1111e2de8aa68db970c5762be659ad4aec69940ebd"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/6avVoBVB/versions/Zb6dytvm/SimplyTooltips-neoforge-0.1.5.jar"
+      ],
+      "fileSize": 5512986
     },
     {
       "path": "mods/Patchouli-1.21.1-93-NEOFORGE.jar",
@@ -1296,21 +1296,6 @@
       "fileSize": 646777
     },
     {
-      "path": "mods/Placebo-1.21.1-9.9.4.jar",
-      "hashes": {
-        "sha1": "007d52a42020a331d5272495f6d676e0ad1a2c13",
-        "sha512": "4f3a9c5974132f3638c262c56b0c2886df2bc58027c961aa11d06d0ae2e608b63f24f949b2f8c240989e2a1bfe303fd237c5f2d49269453ad6c2ff1f85f2c648"
-      },
-      "env": {
-        "client": "required",
-        "server": "required"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/tCkE8p2N/versions/B5zbSVlT/Placebo-1.21.1-9.9.4.jar"
-      ],
-      "fileSize": 326063
-    },
-    {
       "path": "mods/ApothicSpawners-1.21.1-1.4.0.jar",
       "hashes": {
         "sha1": "b3be29751daea738e691db8949cce079e5aae3be",
@@ -1326,21 +1311,6 @@
       "fileSize": 129784
     },
     {
-      "path": "mods/ApothicAttributes-1.21.1-2.11.0.jar",
-      "hashes": {
-        "sha1": "7ff0e452e10cb582c188626a413037e63db9ca04",
-        "sha512": "568580e68016161151fc0254fb0da949b42cf285fa2bf7c3aec1cd320405c430483e9eb990aaddef537bfac4aa4beb21db82fbff9249131e05b15063b6839611"
-      },
-      "env": {
-        "client": "required",
-        "server": "required"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/DGaH8Rh0/versions/64fZbLnj/ApothicAttributes-1.21.1-2.11.0.jar"
-      ],
-      "fileSize": 319609
-    },
-    {
       "path": "mods/ApothicEnchanting-1.21.1-1.6.4.jar",
       "hashes": {
         "sha1": "d88e75b60e97dae8054ee10f3a92aa2bb812b8b9",
@@ -1354,6 +1324,36 @@
         "https://cdn.modrinth.com/data/pL8MtgqY/versions/JAQJkLJ1/ApothicEnchanting-1.21.1-1.6.4.jar"
       ],
       "fileSize": 5422885
+    },
+    {
+      "path": "mods/Placebo-1.21.1-9.9.4.jar",
+      "hashes": {
+        "sha1": "007d52a42020a331d5272495f6d676e0ad1a2c13",
+        "sha512": "4f3a9c5974132f3638c262c56b0c2886df2bc58027c961aa11d06d0ae2e608b63f24f949b2f8c240989e2a1bfe303fd237c5f2d49269453ad6c2ff1f85f2c648"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/tCkE8p2N/versions/B5zbSVlT/Placebo-1.21.1-9.9.4.jar"
+      ],
+      "fileSize": 326063
+    },
+    {
+      "path": "mods/ApothicAttributes-1.21.1-2.11.0.jar",
+      "hashes": {
+        "sha1": "7ff0e452e10cb582c188626a413037e63db9ca04",
+        "sha512": "568580e68016161151fc0254fb0da949b42cf285fa2bf7c3aec1cd320405c430483e9eb990aaddef537bfac4aa4beb21db82fbff9249131e05b15063b6839611"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/DGaH8Rh0/versions/64fZbLnj/ApothicAttributes-1.21.1-2.11.0.jar"
+      ],
+      "fileSize": 319609
     },
     {
       "path": "mods/balm-neoforge-1.21.1-21.0.68.jar",
@@ -1386,21 +1386,6 @@
       "fileSize": 347845
     },
     {
-      "path": "mods/prickle-neoforge-1.21.1-21.1.11.jar",
-      "hashes": {
-        "sha1": "5174059ecf97340a0de5ef211b938de26c4eaa36",
-        "sha512": "154d42795ccf1f3e07714775cdb82fd5db17574319286ced13d86b0456b64e4cf5bb89ffbcbfcefce67b73ed0b83e4e2944e493d79d9a385ff9de23006ee7bf5"
-      },
-      "env": {
-        "client": "required",
-        "server": "required"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/aaRl8GiW/versions/EE1FHDyD/prickle-neoforge-1.21.1-21.1.11.jar"
-      ],
-      "fileSize": 84812
-    },
-    {
       "path": "mods/bookshelf-neoforge-1.21.1-21.1.81.jar",
       "hashes": {
         "sha1": "efc4cda6da4dd879f24d057ed0a6413764c9ba40",
@@ -1414,6 +1399,21 @@
         "https://cdn.modrinth.com/data/uy4Cnpcm/versions/1sdJl7J1/bookshelf-neoforge-1.21.1-21.1.81.jar"
       ],
       "fileSize": 328813
+    },
+    {
+      "path": "mods/prickle-neoforge-1.21.1-21.1.11.jar",
+      "hashes": {
+        "sha1": "5174059ecf97340a0de5ef211b938de26c4eaa36",
+        "sha512": "154d42795ccf1f3e07714775cdb82fd5db17574319286ced13d86b0456b64e4cf5bb89ffbcbfcefce67b73ed0b83e4e2944e493d79d9a385ff9de23006ee7bf5"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/aaRl8GiW/versions/EE1FHDyD/prickle-neoforge-1.21.1-21.1.11.jar"
+      ],
+      "fileSize": 84812
     },
     {
       "path": "mods/jamlib-neoforge-1.3.6+1.21.1.jar",
