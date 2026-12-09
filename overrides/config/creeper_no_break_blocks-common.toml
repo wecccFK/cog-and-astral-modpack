@@ -1,0 +1,10 @@
+# Cog & Astral — Creeper Protection Config
+# 保留苦力怕对玩家的爆炸伤害与击退，仅阻止破坏方块与掉落地形碎片
+
+[general]
+	# 禁止苦力怕破坏任何方块
+	preventBlockDestruction = true
+	# 保留对玩家与实体的伤害
+	keepEntityDamage = true
+	# 在受保护区块（FTB Chunks）内外均生效
+	globalProtection = true

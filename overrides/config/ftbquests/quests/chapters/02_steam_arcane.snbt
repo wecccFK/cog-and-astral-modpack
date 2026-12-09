@@ -1,0 +1,41 @@
+{
+  id: "0000000000000300"
+  group: ""
+  order_index: 2
+  filename: "02_steam_arcane"
+  title: "第二章 · 蒸汽与奥秘"
+  icon: "create:railway_casing"
+  default_quest_shape: "rsquare"
+  quests: [
+    {
+      id: "0000000000000301"
+      title: "跨域铁道网"
+      subtitle: "组装 Steam 'n' Rails 列车连接城镇"
+      x: 0.0d
+      y: 0.0d
+      tasks: [{
+        id: "0000000000000302"
+        type: "item"
+        item: "create:track_station"
+      }]
+    },
+    {
+      id: "0000000000000303"
+      title: "液态经验与奥术墨水"
+      subtitle: "通过机械序列组装批量制备史诗墨水"
+      x: 2.5d
+      y: 0.0d
+      dependencies: ["0000000000000301"]
+      tasks: [{
+        id: "0000000000000304"
+        type: "item"
+        item: "irons_spellbooks:epic_ink"
+      }]
+      rewards: [{
+        id: "0000000000000305"
+        type: "item"
+        item: "cogastral:astral_astrolabe"
+      }]
+    }
+  ]
+}

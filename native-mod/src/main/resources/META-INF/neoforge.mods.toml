@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="cogastral"
+version="1.0.0"
+displayName="Cog & Astral Core"
+description='''
+《齿轮与星穹》自研核心模组：星象罗盘、动能魔导共振核心与夜晚星穹周期事件。
+'''
+
+[[dependencies.cogastral]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.248,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.cogastral]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1,1.22)"
+    ordering="NONE"
+    side="BOTH"

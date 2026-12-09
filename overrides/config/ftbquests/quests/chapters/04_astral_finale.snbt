@@ -1,0 +1,23 @@
+{
+  id: "0000000000000500"
+  group: ""
+  order_index: 4
+  filename: "04_astral_finale"
+  title: "第四章 · 星穹终局"
+  icon: "cataclysm:the_incinerator"
+  default_quest_shape: "octagon"
+  quests: [
+    {
+      id: "0000000000000501"
+      title: "炎魔与星穹终战"
+      subtitle: "集结小队讨伐《灾变》多阶段终极 Boss"
+      x: 0.0d
+      y: 0.0d
+      tasks: [{
+        id: "0000000000000502"
+        type: "item"
+        item: "cogastral:astral_trial_sigil"
+      }]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# Cog & Astral — Xaero Minimap & World Map Server Rules
+allowTeleportation=false
+allowAdminTeleportation=true
+allowCaveModeOnServer=true
+allowNetherCaveModeOnServer=true

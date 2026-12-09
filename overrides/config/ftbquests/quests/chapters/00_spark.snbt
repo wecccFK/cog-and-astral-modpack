@@ -1,0 +1,53 @@
+{
+  id: "0000000000000100"
+  group: ""
+  order_index: 0
+  filename: "00_spark"
+  title: "序章 · 星火初燃"
+  icon: "minecraft:campfire"
+  default_quest_shape: "hexagon"
+  quests: [
+    {
+      id: "0000000000000101"
+      title: "齿轮与星穹的约定"
+      subtitle: "死亡不掉落已全局开启 · 苦力怕不拆家"
+      description: [
+        "欢迎来到《齿轮与星穹》多人联机世界！",
+        "1. 死亡不会掉落物品（keepInventory = true）。",
+        "2. 苦力怕会造成伤害但不会炸毁你的机械厂房。",
+        "3. 所有地牢宝箱（Lootr）均为每人独立战利品。"
+      ]
+      x: 0.0d
+      y: 0.0d
+      tasks: [{
+        id: "0000000000000102"
+        type: "checkmark"
+        title: "了解世界规则"
+      }]
+      rewards: [{
+        id: "0000000000000103"
+        type: "item"
+        item: "sophisticatedbackpacks:backpack"
+      }]
+    },
+    {
+      id: "0000000000000104"
+      title: "炉灶炊烟"
+      subtitle: "农夫乐事基础饮食与厨锅"
+      x: 2.0d
+      y: 0.0d
+      dependencies: ["0000000000000101"]
+      tasks: [{
+        id: "0000000000000105"
+        type: "item"
+        item: "farmersdelight:cooking_pot"
+      }]
+      rewards: [{
+        id: "0000000000000106"
+        type: "item"
+        item: "farmersdelight:beef_stew"
+        count: 4
+      }]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  id: "0000000000000200"
+  group: ""
+  order_index: 1
+  filename: "01_gears"
+  title: "第一章 · 齿轮轰鸣"
+  icon: "create:cogwheel"
+  default_quest_shape: "gear"
+  quests: [
+    {
+      id: "0000000000000201"
+      title: "安山工业时代"
+      subtitle: "制作第一批安山合金与水车"
+      x: 0.0d
+      y: 0.0d
+      tasks: [
+        {
+          id: "0000000000000202"
+          type: "item"
+          item: "create:andesite_alloy"
+          count: 16L
+        },
+        {
+          id: "0000000000000203"
+          type: "item"
+          item: "create:water_wheel"
+        }
+      ]
+      rewards: [{
+        id: "0000000000000204"
+        type: "item"
+        item: "create:wrench"
+      }]
+    },
+    {
+      id: "0000000000000205"
+      title: "工坊集成仓储"
+      subtitle: "搭建 Tom's Simple Storage 检索终端"
+      x: 2.5d
+      y: 0.0d
+      dependencies: ["0000000000000201"]
+      tasks: [{
+        id: "0000000000000206"
+        type: "item"
+        item: "toms_storage:ts.crafting_terminal"
+      }]
+    }
+  ]
+}

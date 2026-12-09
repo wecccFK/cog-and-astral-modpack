@@ -1,0 +1,23 @@
+{
+  id: "0000000000000400"
+  group: ""
+  order_index: 3
+  filename: "03_expedition"
+  title: "第三章 · 秘境远征"
+  icon: "apotheosis:gem"
+  default_quest_shape: "diamond"
+  quests: [
+    {
+      id: "0000000000000401"
+      title: "神兵锻造与重铸"
+      subtitle: "打造 Simply Swords 神兵并在神化重铸台赋能"
+      x: 0.0d
+      y: 0.0d
+      tasks: [{
+        id: "0000000000000402"
+        type: "item"
+        item: "apotheosis:reforging_table"
+      }]
+    }
+  ]
+}
