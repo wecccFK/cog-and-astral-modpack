@@ -14,7 +14,9 @@ PlayerEvents.loggedIn(event => {
   const player = event.player;
   if (!player.stages.has('cogastral_starter_kit')) {
     player.stages.add('cogastral_starter_kit');
-    player.give('ftbquests:book');
+    if (Platform.isLoaded('ftbquests')) {
+      player.give('ftbquests:book');
+    }
     player.give('farmersdelight:cooked_bacon');
     player.give('4x minecraft:torch');
     player.tell(Text.gold('欢迎来到《齿轮与星穹》！已为您开启全服死亡不掉落与苦力怕防炸保护。'));

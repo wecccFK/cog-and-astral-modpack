@@ -1,7 +1,7 @@
-# 齿轮与星穹 (Cog & Astral) (v1.0.0)
+# 齿轮与星穹 (Cog & Astral) (v1.0.1)
 
 - Minecraft: `1.21.1`
-- NeoForge: `21.1.248`
+- NeoForge: `21.1.268`
 - 规则: `keepInventory = true`，苦力怕防炸方块由 `Creeper no Break Blocks` 接管。
 
 ## 客户端与开服构建
