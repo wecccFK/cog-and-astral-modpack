@@ -32,12 +32,12 @@ ServerEvents.recipes(event => {
     .loops(2)
     .id('cogastral:sequenced_epic_ink');
 
-  // 2. 机械动力动力混合：利用炽焰燃烧室将史诗墨水升华至传奇墨水 (Legendary Ink)
+  // 2. 机械动力动力混合：利用炽焰燃烧室将史诗墨水与高阶经验金粒升华至传奇墨水 (Legendary Ink)
   create.mixing('irons_spellbooks:legendary_ink', [
     'irons_spellbooks:epic_ink',
     'irons_spellbooks:arcane_essence',
-    'minecraft:blaze_powder',
-    Fluid.of('create_enchantment_industry:hyper_experience', 50)
+    'create_enchantment_industry:super_experience_nugget',
+    Fluid.of('create_enchantment_industry:experience', 250)
   ])
     .superheated()
     .id('cogastral:superheated_legendary_ink');

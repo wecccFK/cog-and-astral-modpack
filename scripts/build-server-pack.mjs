@@ -1,14 +1,18 @@
 #!/usr/bin/env node
 /**
- * Cog & Astral 服务端自动分拣与组装脚本
- * 用法: node scripts/build-server-pack.mjs [--out=server-pack-out]
+ * Cog & Astral 服务端自动分拣与 FTB Maven 套件拉取脚本
+ * 用法:
+ *   node scripts/build-server-pack.mjs --fetch-ftb-only
+ *   node scripts/build-server-pack.mjs [--out=server-pack-out]
  */
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 
 const outArg = process.argv.find(a => a.startsWith('--out='));
+const fetchFtbOnly = process.argv.includes('--fetch-ftb-only');
 const INDEX_PATH = path.resolve('modrinth.index.json');
+const FTB_MANIFEST_PATH = path.resolve('ftb-mods.json');
 const OVERRIDES_DIR = path.resolve('overrides');
 const SERVER_OUT = path.resolve(outArg ? outArg.slice('--out='.length) : 'server-pack-out');
 
@@ -17,7 +21,7 @@ async function downloadWithRetry(url, expectedSha1, retries = 3) {
   for (let attempt = 1; attempt <= retries; attempt++) {
     try {
       const res = await fetch(url, {
-        headers: { 'User-Agent': 'CogAndAstral-ServerPackBuilder/1.0' },
+        headers: { 'User-Agent': 'Mozilla/5.0 CogAndAstral-ServerPackBuilder/1.0' },
         signal: AbortSignal.timeout(45000),
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -37,7 +41,31 @@ async function downloadWithRetry(url, expectedSha1, retries = 3) {
   throw lastErr;
 }
 
+async function ensureFtbModsInDir(targetModsDir) {
+  if (!fs.existsSync(FTB_MANIFEST_PATH)) return 0;
+  const ftbMods = JSON.parse(fs.readFileSync(FTB_MANIFEST_PATH, 'utf8'));
+  fs.mkdirSync(targetModsDir, { recursive: true });
+  let count = 0;
+  for (const mod of ftbMods) {
+    const dest = path.join(targetModsDir, mod.filename);
+    if (!fs.existsSync(dest)) {
+      console.log(`Downloading FTB Maven artifact ${mod.filename}...`);
+      const buf = await downloadWithRetry(mod.url, mod.sha1);
+      fs.writeFileSync(dest, buf);
+    }
+    count++;
+  }
+  return count;
+}
+
 async function main() {
+  const overridesModsDir = path.join(OVERRIDES_DIR, 'mods');
+  const ftbCount = await ensureFtbModsInDir(overridesModsDir);
+  if (fetchFtbOnly) {
+    console.log(`[FTB] 已下载并校验 ${ftbCount} 个 FTB NeoForge 1.21.1 组件到 ${overridesModsDir}`);
+    return;
+  }
+
   if (!fs.existsSync(INDEX_PATH)) {
     throw new Error('未找到 modrinth.index.json');
   }
@@ -48,7 +76,7 @@ async function main() {
   const serverFiles = index.files.filter(f => f.env?.server !== 'unsupported');
   const skippedFiles = index.files.filter(f => f.env?.server === 'unsupported');
 
-  console.log(`[ServerPack] 总索引: ${index.files.length} | 服务端保留: ${serverFiles.length} | 已剔除客户端: ${skippedFiles.length}`);
+  console.log(`[ServerPack] 总索引: ${index.files.length} | 服务端保留: ${serverFiles.length} | 已剔除客户端: ${skippedFiles.length} | FTB 套件: ${ftbCount}`);
 
   // Concurrency pool (6 workers)
   const queue = [...serverFiles];
@@ -143,7 +171,7 @@ eula=false
 ==========================================================
 - Minecraft: ${index.dependencies?.minecraft || '1.21.1'}
 - NeoForge:  ${index.dependencies?.neoforge || '21.1.268'} (已预装全量 libraries 运行库)
-- 服务端 Mod: ${serverFiles.length} 个第三方双端/服务端 Mod + cogastral 自研核心 Mod（已自动剔除全部客户端渲染/光影 Mod）
+- 服务端 Mod: ${serverFiles.length} 个 Modrinth 服务端 Mod + ${ftbCount} 个 FTB 任务/小队套件 + cogastral 自研核心 Mod
 
 开服步骤（服务器无需联网下载任何文件）：
 1. 确保服务器已安装 Java 21（推荐 Eclipse Temurin JDK 21）。

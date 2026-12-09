@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "1.0.2",
+  "versionId": "1.0.3",
   "name": "齿轮与星穹 (Cog & Astral)",
   "summary": "以机械动力为工业心脏，以奇幻魔法、神兵探险与多阶段 Boss 战为星穹羽翼的多人联机整合包。",
   "files": [
@@ -1251,21 +1251,6 @@
       "fileSize": 203149
     },
     {
-      "path": "mods/fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
-      "hashes": {
-        "sha1": "aa04a2ddbce2f50b21d667d2f3e589f9e043e472",
-        "sha512": "7ea074ac2bee3471a213ed6e55d3beafded16631ea517ecbc6711324f6af82b697c9d391aaadcefff67eda13d5dcc2bfb5011373c73a7015761060b6d89cf15c"
-      },
-      "env": {
-        "client": "required",
-        "server": "required"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/hYykXjDp/versions/jRuOkBAG/fzzy_config-0.7.7%2Bfix1%2B1.21%2Bneoforge.jar"
-      ],
-      "fileSize": 2392720
-    },
-    {
       "path": "mods/SimplyTooltips-neoforge-0.1.5.jar",
       "hashes": {
         "sha1": "6227453d5b628b1009d6ec516a0da5b588849744",
@@ -1279,6 +1264,21 @@
         "https://cdn.modrinth.com/data/6avVoBVB/versions/Zb6dytvm/SimplyTooltips-neoforge-0.1.5.jar"
       ],
       "fileSize": 5512986
+    },
+    {
+      "path": "mods/fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
+      "hashes": {
+        "sha1": "aa04a2ddbce2f50b21d667d2f3e589f9e043e472",
+        "sha512": "7ea074ac2bee3471a213ed6e55d3beafded16631ea517ecbc6711324f6af82b697c9d391aaadcefff67eda13d5dcc2bfb5011373c73a7015761060b6d89cf15c"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/hYykXjDp/versions/jRuOkBAG/fzzy_config-0.7.7%2Bfix1%2B1.21%2Bneoforge.jar"
+      ],
+      "fileSize": 2392720
     },
     {
       "path": "mods/Patchouli-1.21.1-93-NEOFORGE.jar",

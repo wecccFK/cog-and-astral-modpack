@@ -23,15 +23,14 @@ PlayerEvents.loggedIn(event => {
   }
 });
 
-// 确保 Simply Swords 与 Cataclysm 武器被 Apotheosis 正确归类为重武器/神兵词条池
+// 确保 Simply Swords 与 Cataclysm 武器纳入通用近战武器标签池
 ServerEvents.tags('item', event => {
   const heavyWeapons = [
-    '#simplyswords:swords',
     'cataclysm:the_incinerator',
     'cataclysm:void_forge',
     'cataclysm:gauntlet_of_guard'
   ];
   heavyWeapons.forEach(item => {
-    event.add('apotheosis:affix_eligible_weapons', item);
+    event.add('c:tools/melee_weapon', item);
   });
 });

@@ -4,7 +4,7 @@
   order_index: 3
   filename: "03_expedition"
   title: "第三章 · 秘境远征"
-  icon: "apotheosis:gem"
+  icon: "apotheosis:reforging_table"
   default_quest_shape: "diamond"
   quests: [
     {

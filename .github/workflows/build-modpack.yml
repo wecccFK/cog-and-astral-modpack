@@ -37,14 +37,16 @@ jobs:
           mkdir -p overrides/mods release-out server-out
           cp native-mod/build/libs/cogastral-*.jar overrides/mods/
           cp native-mod/build/libs/cogastral-*.jar release-out/
-          PACK_VER=$(node -e "const i=JSON.parse(require('fs').readFileSync('modrinth.index.json','utf8'));console.log(String(i.versionId||'1.0.2').replace(/[^a-zA-Z0-9._-]/g,''))")
+          node scripts/build-server-pack.mjs --fetch-ftb-only
+          rm -f overrides/mods/README.txt
+          PACK_VER=$(node -e "const i=JSON.parse(require('fs').readFileSync('modrinth.index.json','utf8'));console.log(String(i.versionId||'1.0.3').replace(/[^a-zA-Z0-9._-]/g,''))")
           NEO_VER=$(node -e "const i=JSON.parse(require('fs').readFileSync('modrinth.index.json','utf8'));console.log(String(i.dependencies?.neoforge||'21.1.268').replace(/[^a-zA-Z0-9._-]/g,''))")
 
-          # 1. 客户端 .mrpack
+          # 1. 客户端 .mrpack（已内含自研 Mod + FTB Quests / Library / Teams / XMod Compat + 5 章任务）
           zip -r "release-out/Cog-and-Astral-${PACK_VER}.mrpack" modrinth.index.json overrides/
           cp scripts/build-server-pack.mjs release-out/
 
-          # 2. 离线全量开服包 .zip（含 NeoForge 服务端运行库 + 全部服务端 Mod + 配置 + KubeJS + 启动脚本）
+          # 2. 离线全量开服包 .zip（含 NeoForge 服务端运行库 + 全部服务端 Mod + FTB 套件 + 配置 + KubeJS + 启动脚本）
           curl -fSL -o neoforge-installer.jar "https://maven.neoforged.net/releases/net/neoforged/neoforge/${NEO_VER}/neoforge-${NEO_VER}-installer.jar"
           (cd server-out && java -jar ../neoforge-installer.jar --installServer)
           rm -f neoforge-installer.jar server-out/*.log server-out/run.bat.bak server-out/run.sh.bak
@@ -68,6 +70,6 @@ jobs:
             release-out/cogastral-*.jar
             release-out/build-server-pack.mjs
           body: |
-            《齿轮与星穹》Minecraft 1.21.1 NeoForge 整合包
-            - **客户端（推荐 PCL2）**：下载 `Cog-and-Astral-${{ steps.pkg.outputs.release_tag }}.mrpack` 直接拖入 PCL2 / HMCL 安装。
+            《齿轮与星穹》Minecraft 1.21.1 NeoForge 整合包（已原生集成 FTB Quests + FTB Library + FTB Teams + FTB XMod Compat 与 5 章任务书）
+            - **客户端（推荐 PCL2）**：下载 `Cog-and-Astral-${{ steps.pkg.outputs.release_tag }}.mrpack` 直接拖入 PCL2 / HMCL 安装，进服即自动领到任务书。
             - **离线开服全量包（服务器无需联网）**：下载 `Cog-and-Astral-Server-*.zip` 解压到装有 Java 21 的服务器，修改 `eula.txt` 为 `eula=true` 后直接运行 `run.bat`（Windows）或 `./run.sh`（Linux）。

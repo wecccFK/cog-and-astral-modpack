@@ -42,7 +42,7 @@
       tasks: [{
         id: "0000000000000206"
         type: "item"
-        item: "toms_storage:ts.crafting_terminal"
+        item: "toms_storage:crafting_terminal"
       }]
     }
   ]

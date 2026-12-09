@@ -1,4 +1,4 @@
-# 齿轮与星穹 (Cog & Astral) (v1.0.2)
+# 齿轮与星穹 (Cog & Astral) (v1.0.3)
 
 - Minecraft: `1.21.1`
 - NeoForge: `21.1.268`
