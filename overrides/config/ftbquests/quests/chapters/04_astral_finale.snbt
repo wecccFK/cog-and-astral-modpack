@@ -684,6 +684,340 @@
         xp_levels: 15
       }
       ]
+    },
+    {
+      id: "00000000000310BF"
+      title: "AE2 压印全自动"
+      subtitle: "逻辑 / 工程 / 运算处理器产线"
+      description: [
+        "使用机械手或输入/输出总线全自动运行压印器（Inscriber），再也不用手搓硅和处理器！"
+      ]
+      x: 10.0d
+      y: 0.0d
+      dependencies: ["0000000000010041"]
+      tasks: [
+      {
+        id: "00000000000310C9"
+        type: "item"
+        item: "ae2:inscriber"
+        count: 4L
+      }
+      {
+        id: "00000000000310CA"
+        type: "item"
+        item: "ae2:charger"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000310CB"
+        type: "item"
+        item: "ae2:certus_quartz_crystal"
+        count: 32
+      }
+      ]
+    },
+    {
+      id: "00000000000310C0"
+      title: "处理器三剑客"
+      subtitle: "AE2 自动合成基石"
+      description: [
+        "批量制造逻辑、运算与工程处理器，为海量 64K 存储元件与分子装配室做好储备。"
+      ]
+      x: 12.0d
+      y: 0.0d
+      dependencies: ["0000000000010041"]
+      tasks: [
+      {
+        id: "00000000000310CC"
+        type: "item"
+        item: "ae2:logic_processor"
+        count: 32L
+      }
+      {
+        id: "00000000000310CD"
+        type: "item"
+        item: "ae2:calculation_processor"
+        count: 32L
+      }
+      {
+        id: "00000000000310CE"
+        type: "item"
+        item: "ae2:engineering_processor"
+        count: 32L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000310CF"
+        type: "random"
+        table_id: 196609L
+      }
+      {
+        id: "00000000000310D0"
+        type: "xp_levels"
+        xp_levels: 6
+      }
+      ]
+    },
+    {
+      id: "00000000000310C1"
+      title: "水晶催生加速器阵列"
+      subtitle: "高速量产赛特斯石英"
+      description: [
+        "围绕无瑕赛特斯母岩摆放晶体催生器（Growth Accelerator），并用破坏面板/机械手自动采集，实现石英自由！"
+      ]
+      x: 10.0d
+      y: 2.0d
+      dependencies: ["0000000000010041"]
+      tasks: [
+      {
+        id: "00000000000310D1"
+        type: "item"
+        item: "ae2:growth_accelerator"
+        count: 4L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000310D2"
+        type: "item"
+        item: "ae2:fluix_crystal"
+        count: 24
+      }
+      ]
+    },
+    {
+      id: "00000000000310C2"
+      title: "分子装配与样板供应器"
+      subtitle: "真正告别手搓的自动合成核心"
+      description: [
+        "把样板供应器（Pattern Provider）紧贴分子装配室（Molecular Assembler）组成棋盘阵列，同时也可紧贴 Create 箱子/工作盆实现“AE 自动下单给机械动力工厂”！"
+      ]
+      shape: "gear"
+      x: 12.0d
+      y: 2.0d
+      dependencies: ["0000000000010041"]
+      tasks: [
+      {
+        id: "00000000000310D3"
+        type: "item"
+        item: "ae2:pattern_provider"
+        count: 4L
+      }
+      {
+        id: "00000000000310D4"
+        type: "item"
+        item: "ae2:molecular_assembler"
+        count: 8L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000310D5"
+        type: "item"
+        item: "ae2:blank_pattern"
+        count: 16
+      }
+      {
+        id: "00000000000310D6"
+        type: "xp_levels"
+        xp_levels: 8
+      }
+      ]
+    },
+    {
+      id: "00000000000310C3"
+      title: "并行合成CPU与64K内存"
+      subtitle: "支撑多层嵌套合成树"
+      description: [
+        "搭建至少一套包含 64K 合成存储器与并行处理单元（Crafting Accelerator）的合成 CPU。"
+      ]
+      x: 14.0d
+      y: 2.0d
+      dependencies: ["0000000000010041"]
+      tasks: [
+      {
+        id: "00000000000310D7"
+        type: "item"
+        item: "ae2:64k_crafting_storage"
+        count: 1L
+      }
+      {
+        id: "00000000000310D8"
+        type: "item"
+        item: "ae2:crafting_accelerator"
+        count: 4L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000310D9"
+        type: "random"
+        table_id: 65642L
+      }
+      ]
+    },
+    {
+      id: "00000000000310C4"
+      title: "ME 总线与接口联动"
+      subtitle: "无缝串联机械仓储与 AE2"
+      description: [
+        "利用存储总线/输入总线/输出总线将 FXNT 存储控制器、精妙存储或机械动力打包网直接挂载进 ME 网络。"
+      ]
+      x: 10.0d
+      y: 4.0d
+      dependencies: ["0000000000010040"]
+      tasks: [
+      {
+        id: "00000000000310DA"
+        type: "item"
+        item: "ae2:import_bus"
+        count: 4L
+      }
+      {
+        id: "00000000000310DB"
+        type: "item"
+        item: "ae2:export_bus"
+        count: 4L
+      }
+      {
+        id: "00000000000310DC"
+        type: "item"
+        item: "ae2:interface"
+        count: 2L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000310DD"
+        type: "item"
+        item: "ae2:capacity_card"
+        count: 4
+      }
+      ]
+    },
+    {
+      id: "00000000000310C5"
+      title: "无线合成终端"
+      subtitle: "全图随时下单合成"
+      description: [
+        "结合量子环与无线合成终端，哪怕身处数千格外下副本也能随时从主基地调出装备与补给。"
+      ]
+      x: 12.0d
+      y: 4.0d
+      dependencies: ["0000000000010048"]
+      tasks: [
+      {
+        id: "00000000000310DE"
+        type: "item"
+        item: "ae2:wireless_crafting_terminal"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000310DF"
+        type: "random"
+        table_id: 65642L
+      }
+      {
+        id: "00000000000310E0"
+        type: "xp_levels"
+        xp_levels: 8
+      }
+      ]
+    },
+    {
+      id: "00000000000310C6"
+      title: "星穹动能核心量产"
+      subtitle: "终局工程产能验证"
+      description: [
+        "批量热压 16 个动能魔导核心——用于武装全基地的黄铜区块加载器与终极星穹试炼。"
+      ]
+      shape: "gear"
+      x: 10.0d
+      y: 6.0d
+      dependencies: ["000000000001003C"]
+      tasks: [
+      {
+        id: "00000000000310E1"
+        type: "item"
+        item: "cogastral:kinetic_arcane_core"
+        count: 16L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000310E2"
+        type: "random"
+        table_id: 65642L
+      }
+      {
+        id: "00000000000310E3"
+        type: "xp_levels"
+        xp_levels: 10
+      }
+      ]
+    },
+    {
+      id: "00000000000310C7"
+      title: "星穹试炼召唤阵"
+      subtitle: "批量筹备试炼信标"
+      description: [
+        "制备多个星穹试炼信标用于刷取绿宝石与验证高阶近战/法术构筑。"
+      ]
+      x: 12.0d
+      y: 6.0d
+      dependencies: ["0000000000010047"]
+      tasks: [
+      {
+        id: "00000000000310E4"
+        type: "item"
+        item: "cogastral:astral_trial_sigil"
+        count: 8L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000310E5"
+        type: "item"
+        item: "minecraft:emerald_block"
+        count: 4
+      }
+      ]
+    },
+    {
+      id: "00000000000310C8"
+      title: "星象罗盘 · 四相共鸣"
+      subtitle: "随身四相循环增益"
+      description: [
+        "持有星象罗盘即可随游戏日循环获得急迫 / 回复 / 幸运 / 力量，右键立即刷新 60 秒强化。"
+      ]
+      x: 10.0d
+      y: 8.0d
+      dependencies: ["000000000001003D"]
+      tasks: [
+      {
+        id: "00000000000310E6"
+        type: "item"
+        item: "cogastral:astral_astrolabe"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000310E7"
+        type: "random"
+        table_id: 65642L
+      }
+      {
+        id: "00000000000310E8"
+        type: "xp_levels"
+        xp_levels: 8
+      }
+      ]
     }
   ]
 }

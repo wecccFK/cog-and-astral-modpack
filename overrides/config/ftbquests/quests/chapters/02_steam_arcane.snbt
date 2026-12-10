@@ -391,7 +391,7 @@
         id: "00000000000100FE"
         type: "item"
         title: "蓄能器"
-        item: "createaddition:accumulator"
+        item: "createaddition:modular_accumulator"
         count: 1L
       },
       {
@@ -621,6 +621,401 @@
         id: "0000000000020067"
         type: "xp_levels"
         xp_levels: 8
+      }
+      ]
+    },
+    {
+      id: "0000000000031075"
+      title: "九级蒸汽锅炉工程"
+      subtitle: "147,456 SU 工业心脏"
+      description: [
+        "搭建满配 3×3×4 流体储罐，底部铺满 9 个超级燃烧的烈焰人燃烧室，供足水泵并在顶部安装 9 个蒸汽引擎。"
+        "这是重度机械症玩家标志性的“核电站级”机械动力源！"
+      ]
+      shape: "gear"
+      x: 10.0d
+      y: 0.0d
+      dependencies: ["0000000000000301"]
+      tasks: [
+      {
+        id: "0000000000031081"
+        type: "item"
+        item: "create:steam_engine"
+        count: 9L
+      }
+      {
+        id: "0000000000031082"
+        type: "item"
+        item: "create:steam_whistle"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031083"
+        type: "item"
+        item: "create:blaze_cake"
+        count: 8
+      }
+      {
+        id: "0000000000031084"
+        type: "xp_levels"
+        xp_levels: 6
+      }
+      ]
+    },
+    {
+      id: "0000000000031076"
+      title: "液体燃料直供系统"
+      subtitle: "Create Liquid Fuel + 吸管"
+      description: [
+        "给烈焰人插上吸管（Straw）后，直接用流体管道泵入熔岩或生物乙醇即可持续燃烧，再也不用机械臂手动塞煤炭了！"
+      ]
+      x: 12.0d
+      y: 0.0d
+      dependencies: ["0000000000000301"]
+      tasks: [
+      {
+        id: "0000000000031085"
+        type: "item"
+        item: "createaddition:straw"
+        count: 9L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031086"
+        type: "item"
+        item: "minecraft:lava_bucket"
+        count: 4
+      }
+      {
+        id: "0000000000031087"
+        type: "xp_levels"
+        xp_levels: 4
+      }
+      ]
+    },
+    {
+      id: "0000000000031077"
+      title: "生物柴油与乙醇产线"
+      subtitle: "农作物发电闭环"
+      description: [
+        "通过植物油与生物质发酵提纯生物乙醇（Bioethanol），不仅环保可再生，供入液体燃料燃烧室还可实现超长时间稳态燃烧。"
+      ]
+      x: 14.0d
+      y: 0.0d
+      dependencies: ["0000000000010024"]
+      tasks: [
+      {
+        id: "0000000000031088"
+        type: "item"
+        item: "createaddition:seed_oil_bucket"
+        count: 1L
+      }
+      {
+        id: "0000000000031089"
+        type: "item"
+        item: "createaddition:bioethanol_bucket"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003108A"
+        type: "random"
+        table_id: 196609L
+      }
+      {
+        id: "000000000003108B"
+        type: "xp_levels"
+        xp_levels: 5
+      }
+      ]
+    },
+    {
+      id: "0000000000031078"
+      title: "轧机与金属线材"
+      subtitle: "Create Crafts & Additions 起步"
+      description: [
+        "使用轧机（Rolling Mill）把铜锭、金锭、琥珀金碾成导线与金属杆，正式开启机械与 FE 电力互转。"
+      ]
+      x: 10.0d
+      y: 2.0d
+      dependencies: ["0000000000010024"]
+      tasks: [
+      {
+        id: "000000000003108C"
+        type: "item"
+        item: "createaddition:rolling_mill"
+        count: 1L
+      }
+      {
+        id: "000000000003108D"
+        type: "item"
+        item: "createaddition:copper_wire"
+        count: 32L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003108E"
+        type: "item"
+        item: "createaddition:copper_spool"
+        count: 8
+      }
+      ]
+    },
+    {
+      id: "0000000000031079"
+      title: "琥珀金与模块化蓄电池"
+      subtitle: "大功率储能电网"
+      description: [
+        "将金与银/合金或电磁线加工为琥珀金（Electrum），建造可多格拼接的模块化蓄电池，为 AE2 网络与特斯拉线圈供电。"
+      ]
+      x: 12.0d
+      y: 2.0d
+      dependencies: ["0000000000010025"]
+      tasks: [
+      {
+        id: "000000000003108F"
+        type: "item"
+        item: "createaddition:electrum_ingot"
+        count: 16L
+      }
+      {
+        id: "0000000000031090"
+        type: "item"
+        item: "createaddition:modular_accumulator"
+        count: 4L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031091"
+        type: "random"
+        table_id: 196609L
+      }
+      {
+        id: "0000000000031092"
+        type: "xp_levels"
+        xp_levels: 5
+      }
+      ]
+    },
+    {
+      id: "000000000003107A"
+      title: "交流发电机与电动机"
+      subtitle: "SU ↔ FE 双向无损桥接"
+      description: [
+        "交流发电机把机械旋转变为电（FE）喂给 AE2 与电炉；电动机反向把电力还原为高转速 SU，解决偏远厂区拉轴难的问题。"
+      ]
+      x: 14.0d
+      y: 2.0d
+      dependencies: ["0000000000010025"]
+      tasks: [
+      {
+        id: "0000000000031093"
+        type: "item"
+        item: "createaddition:alternator"
+        count: 2L
+      }
+      {
+        id: "0000000000031094"
+        type: "item"
+        item: "createaddition:electric_motor"
+        count: 2L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031095"
+        type: "item"
+        item: "createaddition:electrum_spool"
+        count: 8
+      }
+      ]
+    },
+    {
+      id: "000000000003107B"
+      title: "特斯拉充能线圈"
+      subtitle: "无线充能与合成辅助"
+      description: [
+        "通电后的特斯拉线圈可以为下方置物台上的物品充能（例如充能赛特斯石英），也能作为科技装饰。"
+      ]
+      x: 14.0d
+      y: 4.0d
+      dependencies: ["0000000000010025"]
+      tasks: [
+      {
+        id: "0000000000031096"
+        type: "item"
+        item: "createaddition:tesla_coil"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031097"
+        type: "item"
+        item: "ae2:charged_certus_quartz_crystal"
+        count: 16
+      }
+      ]
+    },
+    {
+      id: "000000000003107C"
+      title: "铁路进阶 · 轨道与道岔"
+      subtitle: "Steam 'n' Rails 铁路调度"
+      description: [
+        "铺设安山或黄铜道岔控制多列车分流，搭配轨道侦测器（Track Observer）识别特定列车并触发站台自动装卸！"
+      ]
+      x: 10.0d
+      y: 4.0d
+      dependencies: ["000000000001001D"]
+      tasks: [
+      {
+        id: "0000000000031098"
+        type: "item"
+        item: "railways:track_switch_andesite"
+        count: 2L
+      }
+      {
+        id: "0000000000031099"
+        type: "item"
+        item: "create:track_observer"
+        count: 2L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003109A"
+        type: "item"
+        item: "create:track"
+        count: 64
+      }
+      ]
+    },
+    {
+      id: "000000000003107D"
+      title: "列车员哨子与编组车钩"
+      subtitle: "多车厢重载编组"
+      description: [
+        "使用车钩让多节车厢精准对接，手持列车员哨子即可远程呼叫编组列车进站或切换调度状态。"
+      ]
+      x: 12.0d
+      y: 4.0d
+      dependencies: ["0000000000010021"]
+      tasks: [
+      {
+        id: "000000000003109B"
+        type: "item"
+        item: "railways:conductor_whistle"
+        count: 1L
+      }
+      {
+        id: "000000000003109C"
+        type: "item"
+        item: "railways:track_coupler"
+        count: 2L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003109D"
+        type: "item"
+        item: "railways:track_monorail"
+        count: 32
+      }
+      ]
+    },
+    {
+      id: "000000000003107E"
+      title: "单轨高架铁路"
+      subtitle: "城市高空磁浮物流"
+      description: [
+        "尝试用单轨轨道（Monorail）把矿区、酒馆与主基地连成空中快速货运线！"
+      ]
+      x: 10.0d
+      y: 6.0d
+      dependencies: ["0000000000010028"]
+      tasks: [
+      {
+        id: "000000000003109E"
+        type: "item"
+        item: "railways:track_monorail"
+        count: 64L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003109F"
+        type: "random"
+        table_id: 65638L
+      }
+      ]
+    },
+    {
+      id: "000000000003107F"
+      title: "奥术炼墨自动化验收"
+      subtitle: "茶汤催化 + 序列组装批量产墨"
+      description: [
+        "先用碧螺春把普通墨水混合为精良墨水，再走序列组装与超级加热搅拌产线批量制备史诗/传奇墨水！"
+      ]
+      shape: "gear"
+      x: 10.0d
+      y: 8.0d
+      dependencies: ["0000000000020063"]
+      tasks: [
+      {
+        id: "00000000000310A0"
+        type: "item"
+        item: "irons_spellbooks:epic_ink"
+        count: 16L
+      }
+      {
+        id: "00000000000310A1"
+        type: "item"
+        item: "irons_spellbooks:legendary_ink"
+        count: 4L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000310A2"
+        type: "random"
+        table_id: 65639L
+      }
+      {
+        id: "00000000000310A3"
+        type: "xp_levels"
+        xp_levels: 8
+      }
+      ]
+    },
+    {
+      id: "0000000000031080"
+      title: "奥术法力高阶扩容"
+      subtitle: "秘银法袍与卷轴库备战"
+      description: [
+        "准备一套完整秘银法袍与高阶法术书，让法师支线足以正面对抗第三章地下城与灾变头目。"
+      ]
+      x: 12.0d
+      y: 8.0d
+      dependencies: ["0000000000010029"]
+      tasks: [
+      {
+        id: "00000000000310A4"
+        type: "item"
+        item: "irons_spellbooks:arcane_ingot"
+        count: 16L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000310A5"
+        type: "random"
+        table_id: 65639L
       }
       ]
     }

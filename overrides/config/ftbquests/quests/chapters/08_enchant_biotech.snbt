@@ -1,0 +1,749 @@
+{
+  id: "0000000000030200"
+  group: "00000000000000F3"
+  order_index: 8
+  filename: "08_enchant_biotech"
+  title: "第八章 · 附魔工业与生物科技"
+  subtitle: [
+    "液态经验、超级附魔上限突破、苦力怕爆破室与仿生科技"
+  ]
+  icon: { id: "create_enchantment_industry:blaze_enchanter" }
+  default_quest_shape: "hexagon"
+  quests: [
+    {
+      id: "000000000003118A"
+      title: "附魔工业 2.3.1 启航"
+      subtitle: "Create: Enchantment Industry & Biotech"
+      description: [
+        "欢迎来到经验与生物工程车间！在这里经验不再只是绿条数值，而是可以泵送、浓缩、雷击升级并量产终极附魔书的液态工业资源。"
+      ]
+      shape: "gear"
+      x: 0.0d
+      y: 0.0d
+      dependencies: ["0000000000010018"]
+      tasks: [
+      {
+        id: "00000000000311A2"
+        type: "checkmark"
+        title: "开启附魔工业与生物科技"
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000311A3"
+        type: "item"
+        item: "create:copper_casing"
+        count: 8
+      }
+      ]
+    },
+    {
+      id: "000000000003118B"
+      title: "机械砂轮与祛魔排水口"
+      subtitle: "回收刷怪塔废装里的每一滴经验"
+      description: [
+        "机械砂轮（Mechanical Grindstone）不仅能高速磨除垃圾装备附魔，还能自动将提取出的经验液排入下方祛魔排水口（Grindstone Drain）与流体储罐！"
+      ]
+      x: 0.0d
+      y: 2.0d
+      dependencies: ["000000000003118A"]
+      tasks: [
+      {
+        id: "00000000000311A4"
+        type: "item"
+        item: "create_enchantment_industry:mechanical_grindstone"
+        count: 1L
+      }
+      {
+        id: "00000000000311A5"
+        type: "item"
+        item: "create_enchantment_industry:grindstone_drain"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000311A6"
+        type: "item"
+        item: "create:fluid_tank"
+        count: 4
+      }
+      {
+        id: "00000000000311A7"
+        type: "xp_levels"
+        xp_levels: 4
+      }
+      ]
+    },
+    {
+      id: "000000000003118C"
+      title: "经验仓与经验灯笼"
+      subtitle: "玩家与储罐之间的经验双向通道"
+      description: [
+        "右键经验仓（Experience Hatch）存入经验、潜行右键取出；经验灯笼（Experience Lantern）可自动吸附周围散落的经验球！"
+      ]
+      x: 2.0d
+      y: 2.0d
+      dependencies: ["000000000003118B"]
+      tasks: [
+      {
+        id: "00000000000311A8"
+        type: "item"
+        item: "create_enchantment_industry:experience_hatch"
+        count: 1L
+      }
+      {
+        id: "00000000000311A9"
+        type: "item"
+        item: "create_enchantment_industry:experience_lantern"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000311AA"
+        type: "item"
+        item: "create_enchantment_industry:experience_bucket"
+      }
+      ]
+    },
+    {
+      id: "000000000003118D"
+      title: "烈焰附魔器与模板"
+      subtitle: "全自动定向附魔产线"
+      description: [
+        "给烈焰附魔器（Blaze Enchanter）输入液态经验与附魔模板，即可脱离附魔台随机性，在传送带上批量生产指定附魔装备或附魔书。"
+      ]
+      x: 4.0d
+      y: 2.0d
+      dependencies: ["000000000003118C"]
+      tasks: [
+      {
+        id: "00000000000311AB"
+        type: "item"
+        item: "create_enchantment_industry:blaze_enchanter"
+        count: 1L
+      }
+      {
+        id: "00000000000311AC"
+        type: "item"
+        item: "create_enchantment_industry:enchanting_template"
+        count: 2L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000311AD"
+        type: "random"
+        table_id: 196610L
+      }
+      {
+        id: "00000000000311AE"
+        type: "xp_levels"
+        xp_levels: 5
+      }
+      ]
+    },
+    {
+      id: "000000000003118E"
+      title: "烈焰锻造器"
+      subtitle: "打破铁砧“过于昂贵”的诅咒"
+      description: [
+        "烈焰锻造器（Blaze Forger）消耗液态经验自动合并两本附魔书或神化装备，把装备打磨到极限词条组合！"
+      ]
+      x: 6.0d
+      y: 2.0d
+      dependencies: ["000000000003118D"]
+      tasks: [
+      {
+        id: "00000000000311AF"
+        type: "item"
+        item: "create_enchantment_industry:blaze_forger"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000311B0"
+        type: "item"
+        item: "minecraft:anvil"
+      }
+      {
+        id: "00000000000311B1"
+        type: "xp_levels"
+        xp_levels: 6
+      }
+      ]
+    },
+    {
+      id: "000000000003118F"
+      title: "机械打印机"
+      subtitle: "CEI 原生批量印刷成书与附魔书"
+      description: [
+        "打印机（Printer）配合液态经验可将珍贵附魔书、命名牌批量复刻，适合多人服务器共享毕业附魔。"
+      ]
+      x: 8.0d
+      y: 2.0d
+      dependencies: ["000000000003118D"]
+      tasks: [
+      {
+        id: "00000000000311B2"
+        type: "item"
+        item: "create_enchantment_industry:printer"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000311B3"
+        type: "item"
+        item: "minecraft:book"
+        count: 16
+      }
+      ]
+    },
+    {
+      id: "0000000000031190"
+      title: "附魔蛋糕 · 超级附魔觉醒"
+      subtitle: "喂给烈焰人开启突破上限模式"
+      description: [
+        "制作附魔蛋糕（Experience Cake）喂给烈焰附魔器或烈焰锻造器，烈焰将化为蓝色“超级附魔”状态——这是突破原版附魔等级上限（如锋利 VI、效率 VI）的钥匙！"
+      ]
+      shape: "gear"
+      x: 4.0d
+      y: 4.0d
+      dependencies: ["000000000003118D"]
+      tasks: [
+      {
+        id: "00000000000311B4"
+        type: "item"
+        item: "create_enchantment_industry:experience_cake"
+        count: 2L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000311B5"
+        type: "random"
+        table_id: 196610L
+      }
+      {
+        id: "00000000000311B6"
+        type: "xp_levels"
+        xp_levels: 8
+      }
+      ]
+    },
+    {
+      id: "0000000000031191"
+      title: "超级经验块与雷击转化"
+      subtitle: "CEI 2.3.1 高阶经验结晶"
+      description: [
+        "在超级附魔触发闪电时转化身边的普通经验块为超级经验块，或通过合成取得超级经验粒进行批量压制。"
+      ]
+      x: 6.0d
+      y: 4.0d
+      dependencies: ["0000000000031190"]
+      tasks: [
+      {
+        id: "00000000000311B7"
+        type: "item"
+        item: "create_enchantment_industry:super_experience_block"
+        count: 2L
+      }
+      {
+        id: "00000000000311B8"
+        type: "item"
+        item: "create_enchantment_industry:super_experience_nugget"
+        count: 16L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000311B9"
+        type: "random"
+        table_id: 196610L
+      }
+      ]
+    },
+    {
+      id: "0000000000031192"
+      title: "超凡附魔模板"
+      subtitle: "超级烈焰模式专属模板 · 跨分支关键件"
+      description: [
+        "将超级经验块压制成超凡附魔模板（Super Enchanting Template）。"
+        "不仅能突破装备附魔等级上限，也是制造【鱿鱼打印机】的必需部件！"
+      ]
+      shape: "gear"
+      x: 8.0d
+      y: 4.0d
+      dependencies: ["0000000000031191"]
+      tasks: [
+      {
+        id: "00000000000311BA"
+        type: "item"
+        item: "create_enchantment_industry:super_enchanting_template"
+        count: 2L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000311BB"
+        type: "random"
+        table_id: 65642L
+      }
+      {
+        id: "00000000000311BC"
+        type: "xp_levels"
+        xp_levels: 10
+      }
+      ]
+    },
+    {
+      id: "0000000000031193"
+      title: "生物科技外壳"
+      subtitle: "Create Biotech 工业化生态材料"
+      description: [
+        "生物科技外壳是养殖线、爆破室与仿生机械的结构骨架。"
+      ]
+      x: 0.0d
+      y: 6.0d
+      dependencies: ["000000000003118A"]
+      tasks: [
+      {
+        id: "00000000000311BD"
+        type: "item"
+        item: "create_biotech:biotech_casing"
+        count: 8L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000311BE"
+        type: "random"
+        table_id: 196610L
+      }
+      ]
+    },
+    {
+      id: "0000000000031194"
+      title: "智能超级胶水"
+      subtitle: "防拆粘合与仿生组装必需品"
+      description: [
+        "智能超级胶水不仅粘合移动结构，也是门禁合成【仿生机构】的关键一步。"
+      ]
+      x: 2.0d
+      y: 6.0d
+      dependencies: ["0000000000031193"]
+      tasks: [
+      {
+        id: "00000000000311BF"
+        type: "item"
+        item: "create_biotech:smart_super_glue"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000311C0"
+        type: "item"
+        item: "create:super_glue"
+      }
+      ]
+    },
+    {
+      id: "0000000000031195"
+      title: "仿生机构门禁产线"
+      subtitle: "精密机械 + 奥术锭 + 胶水"
+      description: [
+        "本包已锁定原模组廉价配方：必须通过序列组装把奥术锭与智能超级胶水压入精密构件，才能得到仿生机构！"
+      ]
+      shape: "gear"
+      x: 4.0d
+      y: 6.0d
+      dependencies: ["0000000000031194", "0000000000010022"]
+      tasks: [
+      {
+        id: "00000000000311C1"
+        type: "item"
+        item: "create_biotech:bionic_mechanism"
+        count: 4L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000311C2"
+        type: "random"
+        table_id: 196610L
+      }
+      {
+        id: "00000000000311C3"
+        type: "xp_levels"
+        xp_levels: 6
+      }
+      ]
+    },
+    {
+      id: "0000000000031196"
+      title: "鱿鱼打印机 · 跨分支门禁"
+      subtitle: "供水驱动！零经验复制任意附魔书"
+      description: [
+        "使用超凡附魔模板 + 奥术卷轴 + 仿生机构制造鱿鱼打印机！"
+        "切记用流体管道持续为鱿鱼打印机供水（否则鱿鱼会脱水死亡），侧面标记目标附魔书后，只需输入普通书即可复制附魔书。"
+      ]
+      shape: "gear"
+      x: 8.0d
+      y: 6.0d
+      dependencies: ["0000000000031192", "0000000000031195"]
+      tasks: [
+      {
+        id: "00000000000311C4"
+        type: "item"
+        item: "create_biotech:squid_printer"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000311C5"
+        type: "item"
+        item: "minecraft:book"
+        count: 32
+      }
+      {
+        id: "00000000000311C6"
+        type: "xp_levels"
+        xp_levels: 8
+      }
+      ]
+    },
+    {
+      id: "0000000000031197"
+      title: "苦力怕高压爆破室"
+      subtitle: "3×3~5×5 多方块内爆实验室"
+      description: [
+        "用防爆外壳搭建 3×3 至 5×5 中空框架，顶部居中放置朝下的机械压机，底部放置生物打包机与爆破核心。"
+        "投入装有苦力怕的大纸箱即可高压内爆合成钻石、怪物头颅与经验母岩！"
+      ]
+      x: 2.0d
+      y: 8.0d
+      dependencies: ["0000000000031193"]
+      tasks: [
+      {
+        id: "00000000000311C7"
+        type: "item"
+        item: "create_biotech:creeper_blast_chamber"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000311C8"
+        type: "item"
+        item: "create_biotech:bio_packager"
+        count: 2
+      }
+      {
+        id: "00000000000311C9"
+        type: "xp_levels"
+        xp_levels: 6
+      }
+      ]
+    },
+    {
+      id: "0000000000031198"
+      title: "高压内爆 · 石墨炼钻"
+      subtitle: "从生物科技爆破室量产钻石"
+      description: [
+        "把石墨或高压苦力怕送入爆破室，收集高阶结晶——再也不用漫无目的地挖深板岩矿洞了。"
+      ]
+      x: 4.0d
+      y: 8.0d
+      dependencies: ["0000000000031197"]
+      tasks: [
+      {
+        id: "00000000000311CA"
+        type: "item"
+        item: "minecraft:diamond"
+        count: 32L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000311CB"
+        type: "random"
+        table_id: 196610L
+      }
+      ]
+    },
+    {
+      id: "0000000000031199"
+      title: "经验母岩农场"
+      subtitle: "经验液 → 经验簇实体循环"
+      description: [
+        "经验母岩（Budding Experience）会缓慢生长经验簇；在旁边接入液态经验泵加速生长，再用机械手采集收获固态经验，喂给奥术陈酿线！"
+      ]
+      x: 6.0d
+      y: 8.0d
+      dependencies: ["0000000000031197", "000000000003118C"]
+      tasks: [
+      {
+        id: "00000000000311CC"
+        type: "item"
+        item: "create_biotech:budding_experience"
+        count: 4L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000311CD"
+        type: "random"
+        table_id: 196610L
+      }
+      {
+        id: "00000000000311CE"
+        type: "xp_levels"
+        xp_levels: 8
+      }
+      ]
+    },
+    {
+      id: "000000000003119A"
+      title: "奶油搅拌与黄油工业"
+      subtitle: "牛奶 → 奶油 → 黄油 → 超级黄油"
+      description: [
+        "自动化奶牛挤奶产线，用机械搅拌机把牛奶变为奶油再加工成黄油，是高阶料理与黄油猫永动机的原料。"
+      ]
+      x: 0.0d
+      y: 10.0d
+      dependencies: ["0000000000031193"]
+      tasks: [
+      {
+        id: "00000000000311CF"
+        type: "item"
+        item: "create_biotech:cream_bucket"
+        count: 2L
+      }
+      {
+        id: "00000000000311D0"
+        type: "item"
+        item: "create_biotech:butter"
+        count: 16L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000311D1"
+        type: "item"
+        item: "minecraft:milk_bucket"
+        count: 4
+      }
+      ]
+    },
+    {
+      id: "000000000003119B"
+      title: "超级黄油序列化生产"
+      subtitle: "星穹宴席与超级动力核心材料"
+      description: [
+        "通过 3 轮序列组装压制超级黄油，供应《炉火与星穹》终极宴席产线！"
+      ]
+      x: 2.0d
+      y: 10.0d
+      dependencies: ["000000000003119A"]
+      tasks: [
+      {
+        id: "00000000000311D2"
+        type: "item"
+        item: "create_biotech:super_butter"
+        count: 16L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000311D3"
+        type: "random"
+        table_id: 131072L
+      }
+      ]
+    },
+    {
+      id: "000000000003119C"
+      title: "黄油猫永动机！"
+      subtitle: "物理学不存在了（梗与实用兼具的发电）"
+      description: [
+        "黄油永远朝下、猫咪永远四脚着地——把它们装进黄油猫引擎（Butter Cat Engine），享受物理悖论带来的持续旋转应力！"
+      ]
+      x: 4.0d
+      y: 10.0d
+      dependencies: ["000000000003119B"]
+      tasks: [
+      {
+        id: "00000000000311D4"
+        type: "item"
+        item: "create_biotech:butter_cat_engine"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000311D5"
+        type: "random"
+        table_id: 65642L
+      }
+      {
+        id: "00000000000311D6"
+        type: "xp_levels"
+        xp_levels: 8
+      }
+      ]
+    },
+    {
+      id: "000000000003119D"
+      title: "奥术精华 · 威士忌升华线"
+      subtitle: "经验芽 × 陈酿威士忌超热合成"
+      description: [
+        "验证跨分支闭环：在超级加热的搅拌盆里把经验母岩、陈酿威士忌与紫水晶碎片转化为奥术精华！"
+      ]
+      x: 6.0d
+      y: 10.0d
+      dependencies: ["0000000000031199", "0000000000020029"]
+      tasks: [
+      {
+        id: "00000000000311D7"
+        type: "item"
+        item: "irons_spellbooks:arcane_essence"
+        count: 16L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000311D8"
+        type: "random"
+        table_id: 65639L
+      }
+      ]
+    },
+    {
+      id: "000000000003119E"
+      title: "经验液跨区补给"
+      subtitle: "16 桶经验液储备"
+      description: [
+        "建起一座装满液态经验的大型储罐塔，随时满足全服队友附魔与刷书需求。"
+      ]
+      x: 0.0d
+      y: 4.0d
+      dependencies: ["000000000003118C"]
+      tasks: [
+      {
+        id: "00000000000311D9"
+        type: "item"
+        item: "create_enchantment_industry:experience_bucket"
+        count: 8L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000311DA"
+        type: "random"
+        table_id: 196610L
+      }
+      ]
+    },
+    {
+      id: "000000000003119F"
+      title: "头颅收藏与内爆美学"
+      subtitle: "收集苦力怕爆破室产出的生物头颅"
+      description: [
+        "使用捕获箱收集苦力怕、僵尸或骷髅送入高压爆破室，获得装饰性生物头颅。"
+      ]
+      x: 2.0d
+      y: 4.0d
+      dependencies: ["0000000000031197"]
+      tasks: [
+      {
+        id: "00000000000311DB"
+        type: "item"
+        item: "minecraft:creeper_head"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000311DC"
+        type: "item"
+        item: "minecraft:tnt"
+        count: 8
+      }
+      ]
+    },
+    {
+      id: "00000000000311A0"
+      title: "终极附魔复制成就"
+      subtitle: "用打印机或鱿鱼打印机批量备货附魔书"
+      description: [
+        "解锁【Bootleg Book / 复制附魔书】生物科技进度，完成从经验采集到超凡附魔书无限复制的闭环。"
+      ]
+      x: 10.0d
+      y: 6.0d
+      dependencies: ["0000000000031196"]
+      tasks: [
+      {
+        id: "00000000000311DD"
+        type: "advancement"
+        title: "使用鱿鱼打印机复制附魔书"
+        advancement: "create_biotech:squid_printer"
+        criterion: ""
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000311DE"
+        type: "random"
+        table_id: 65642L
+      }
+      {
+        id: "00000000000311DF"
+        type: "xp_levels"
+        xp_levels: 10
+      }
+      ]
+    },
+    {
+      id: "00000000000311A1"
+      title: "生物炼金大宗师"
+      subtitle: "体验与经验、生物与机械彻底合流"
+      description: [
+        "你已经完全掌握了经验流体化、超级附魔突破上限与仿生生物工程，具备量产全服终极神装的工业底气！"
+      ]
+      shape: "gear"
+      size: 1.5d
+      x: 10.0d
+      y: 10.0d
+      dependencies: ["0000000000031192", "000000000003119C", "000000000003119D", "00000000000311A0"]
+      tasks: [
+      {
+        id: "00000000000311E0"
+        type: "checkmark"
+        title: "完成附魔工业与生物科技章节"
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000311E1"
+        type: "random"
+        table_id: 65642L
+      }
+      {
+        id: "00000000000311E2"
+        type: "random"
+        table_id: 196610L
+      }
+      {
+        id: "00000000000311E3"
+        type: "xp_levels"
+        xp_levels: 12
+      }
+      ]
+    }
+  ]
+}

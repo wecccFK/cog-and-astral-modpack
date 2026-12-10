@@ -393,7 +393,7 @@
         id: "00000000000100BF"
         type: "item"
         title: "传送带漏斗 x4"
-        item: "create:andesite_belt_funnel"
+        item: "create:andesite_funnel"
         count: 4L
       },
       {
@@ -678,6 +678,519 @@
         id: "0000000000020062"
         type: "xp_levels"
         xp_levels: 6
+      }
+      ]
+    },
+    {
+      id: "0000000000031036"
+      title: "平行齿轮箱"
+      subtitle: "紧凑并排换向传动"
+      description: [
+        "Create Connected 提供的平行齿轮箱能让平行的传动轴同步反向/同向输出，大幅压缩工厂占地。"
+      ]
+      x: 10.0d
+      y: 0.0d
+      dependencies: ["000000000001000F"]
+      tasks: [
+      {
+        id: "0000000000031046"
+        type: "item"
+        item: "create_connected:parallel_gearbox"
+        count: 2L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031047"
+        type: "item"
+        item: "create:cogwheel"
+        count: 8
+      }
+      ]
+    },
+    {
+      id: "0000000000031037"
+      title: "六向齿轮箱"
+      subtitle: "立体布线万能节点"
+      description: [
+        "六个方向同时引出旋转动力，适合立式多楼层产线分流。"
+      ]
+      x: 12.0d
+      y: 0.0d
+      dependencies: ["000000000001000F"]
+      tasks: [
+      {
+        id: "0000000000031048"
+        type: "item"
+        item: "create_connected:six_way_gearbox"
+        count: 2L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031049"
+        type: "item"
+        item: "create:large_cogwheel"
+        count: 4
+      }
+      ]
+    },
+    {
+      id: "0000000000031038"
+      title: "黄铜齿轮箱"
+      subtitle: "可配置六面正反转"
+      description: [
+        "使用扳手即可独立切换每个面的旋转方向与屏蔽，复杂机械臂阵列必备。"
+      ]
+      x: 14.0d
+      y: 0.0d
+      dependencies: ["000000000001000D"]
+      tasks: [
+      {
+        id: "000000000003104A"
+        type: "item"
+        item: "create_connected:brass_gearbox"
+        count: 2L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003104B"
+        type: "random"
+        table_id: 65638L
+      }
+      ]
+    },
+    {
+      id: "0000000000031039"
+      title: "过载与离心离合"
+      subtitle: "重度机械症防爆网保护"
+      description: [
+        "大型工厂最怕一条支线卡死导致全厂过应力停摆。"
+        "在关键支线接入过载离合器（Overstress Clutch）或离心离合器，实现异常自动断开与按转速接入。"
+      ]
+      x: 10.0d
+      y: 2.0d
+      dependencies: ["000000000001000E"]
+      tasks: [
+      {
+        id: "000000000003104C"
+        type: "item"
+        item: "create_connected:overstress_clutch"
+        count: 1L
+      }
+      {
+        id: "000000000003104D"
+        type: "item"
+        item: "create_connected:centrifugal_clutch"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003104E"
+        type: "item"
+        item: "create:stressometer"
+      }
+      {
+        id: "000000000003104F"
+        type: "xp_levels"
+        xp_levels: 3
+      }
+      ]
+    },
+    {
+      id: "000000000003103A"
+      title: "动能蓄电池"
+      subtitle: "给瞬间爆发产线攒应力"
+      description: [
+        "动能蓄电池在平时储存多余应力，当机械合成器或粉碎轮启动瞬间释放，避免短暂过载跳闸。"
+      ]
+      x: 12.0d
+      y: 2.0d
+      dependencies: ["000000000001000E"]
+      tasks: [
+      {
+        id: "0000000000031050"
+        type: "item"
+        item: "create_connected:kinetic_battery"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031051"
+        type: "item"
+        item: "create:brass_casing"
+        count: 4
+      }
+      ]
+    },
+    {
+      id: "000000000003103B"
+      title: "飞轮离合器"
+      subtitle: "单向传递与惯性保护"
+      description: [
+        "只允许动力朝设定方向传递，防止多套动力源互相顶牛。"
+      ]
+      x: 14.0d
+      y: 2.0d
+      dependencies: ["000000000001000E"]
+      tasks: [
+      {
+        id: "0000000000031052"
+        type: "item"
+        item: "create_connected:freewheel_clutch"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031053"
+        type: "item"
+        item: "create:andesite_alloy"
+        count: 16
+      }
+      ]
+    },
+    {
+      id: "000000000003103C"
+      title: "鼓风催化 · 熔炼与洗涤"
+      subtitle: "告别岩浆溢出与水潭占地"
+      description: [
+        "将鼓风熔炼催化剂或鼓风洗涤催化剂直接放在鼓风机前，即可替代岩浆和水进行批量熔炼/淘洗，干净且不会漏液！"
+      ]
+      x: 10.0d
+      y: 4.0d
+      dependencies: ["0000000000010010"]
+      tasks: [
+      {
+        id: "0000000000031054"
+        type: "item"
+        item: "create_connected:fan_blasting_catalyst"
+        count: 1L
+      }
+      {
+        id: "0000000000031055"
+        type: "item"
+        item: "create_connected:fan_splashing_catalyst"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031056"
+        type: "item"
+        item: "create:encased_fan"
+        count: 2
+      }
+      {
+        id: "0000000000031057"
+        type: "xp_levels"
+        xp_levels: 4
+      }
+      ]
+    },
+    {
+      id: "000000000003103D"
+      title: "鼓风催化 · 烟熏与缠魂"
+      subtitle: "批量料理与灵魂火转化"
+      description: [
+        "鼓风烟熏催化剂用于高效熏制食品，鼓风缠魂催化剂可直接将沙子转为灵魂沙、石英与黑石等下界物资产线！"
+      ]
+      x: 12.0d
+      y: 4.0d
+      dependencies: ["0000000000010010"]
+      tasks: [
+      {
+        id: "0000000000031058"
+        type: "item"
+        item: "create_connected:fan_smoking_catalyst"
+        count: 1L
+      }
+      {
+        id: "0000000000031059"
+        type: "item"
+        item: "create_connected:fan_haunting_catalyst"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003105A"
+        type: "item"
+        item: "minecraft:soul_sand"
+        count: 16
+      }
+      ]
+    },
+    {
+      id: "000000000003103E"
+      title: "电子管与控制芯片"
+      subtitle: "黄铜时代通用逻辑元器件"
+      description: [
+        "电子管是机械手、智能漏斗、黄铜通道的核心；控制芯片则是 Create Connected 与高阶厂区控制器的关键部件。"
+      ]
+      x: 10.0d
+      y: 6.0d
+      dependencies: ["000000000001000D"]
+      tasks: [
+      {
+        id: "000000000003105B"
+        type: "item"
+        item: "create:electron_tube"
+        count: 16L
+      }
+      {
+        id: "000000000003105C"
+        type: "item"
+        item: "create_connected:control_chip"
+        count: 8L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003105D"
+        type: "random"
+        table_id: 65638L
+      }
+      {
+        id: "000000000003105E"
+        type: "xp_levels"
+        xp_levels: 5
+      }
+      ]
+    },
+    {
+      id: "000000000003103F"
+      title: "终极工厂 · 矿石母岩合成"
+      subtitle: "Create Ultimate Factory 造岩产线"
+      description: [
+        "本包已整合终极工厂配方：通过动力压机/搅拌机热压，可将基础石头与熔岩批量转化为绯红岩（产铁）、皓蓝岩（产锌）！"
+        "配合粉碎轮+鼓风洗涤，即可实现真正的无中生有自动化矿场。"
+      ]
+      x: 12.0d
+      y: 6.0d
+      dependencies: ["0000000000010011", "0000000000010012"]
+      tasks: [
+      {
+        id: "000000000003105F"
+        type: "item"
+        item: "create:crimsite"
+        count: 32L
+      }
+      {
+        id: "0000000000031060"
+        type: "item"
+        item: "create:asurine"
+        count: 32L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031061"
+        type: "item"
+        item: "create:crushing_wheel"
+        count: 2
+      }
+      {
+        id: "0000000000031062"
+        type: "xp_levels"
+        xp_levels: 5
+      }
+      ]
+    },
+    {
+      id: "0000000000031040"
+      title: "终极工厂 · 金铜母岩产线"
+      subtitle: "赭金砂与辉绿岩无限循环"
+      description: [
+        "同理可合成赭金砂（粉碎洗涤产金粒）与辉绿岩（粉碎洗涤产铜粒）。"
+        "四大矿脉齐备，全自动金属供应线正式成型！"
+      ]
+      x: 14.0d
+      y: 6.0d
+      dependencies: ["0000000000010012"]
+      tasks: [
+      {
+        id: "0000000000031063"
+        type: "item"
+        item: "create:ochrum"
+        count: 32L
+      }
+      {
+        id: "0000000000031064"
+        type: "item"
+        item: "create:veridium"
+        count: 32L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031065"
+        type: "random"
+        table_id: 196609L
+      }
+      {
+        id: "0000000000031066"
+        type: "xp_levels"
+        xp_levels: 5
+      }
+      ]
+    },
+    {
+      id: "0000000000031041"
+      title: "热压黑曜石粉与坚固板"
+      subtitle: "列车与爆破室的前置骨架"
+      description: [
+        "粉碎黑曜石得到黑曜石粉，注入熔岩后多次碾压成坚固板。"
+        "接下来铁路、压榨槽与苦力怕爆破室都会大量消耗它。"
+      ]
+      x: 10.0d
+      y: 8.0d
+      dependencies: ["0000000000010012", "0000000000010018"]
+      tasks: [
+      {
+        id: "0000000000031067"
+        type: "item"
+        item: "create:sturdy_sheet"
+        count: 16L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031068"
+        type: "item"
+        item: "minecraft:obsidian"
+        count: 16
+      }
+      ]
+    },
+    {
+      id: "0000000000031042"
+      title: "产线验收 · 安山流水线"
+      subtitle: "重度机械症阶段交货 I"
+      description: [
+        "提交 256 个安山合金，证明你的自动化造石/压块/搅拌线已实现稳定无人值守生产。"
+      ]
+      shape: "gear"
+      x: 12.0d
+      y: 8.0d
+      dependencies: ["000000000001001B"]
+      tasks: [
+      {
+        id: "0000000000031069"
+        type: "item"
+        item: "create:andesite_alloy"
+        count: 256L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003106A"
+        type: "random"
+        table_id: 196609L
+      }
+      {
+        id: "000000000003106B"
+        type: "xp_levels"
+        xp_levels: 6
+      }
+      ]
+    },
+    {
+      id: "0000000000031043"
+      title: "产线验收 · 黄铜冶炼线"
+      subtitle: "重度机械症阶段交货 II"
+      description: [
+        "提交 128 个黄铜锭。自动化的铜矿与锌矿鼓风混合+烈焰燃烧室供热已经准备就绪！"
+      ]
+      shape: "gear"
+      x: 14.0d
+      y: 8.0d
+      dependencies: ["000000000001000D"]
+      tasks: [
+      {
+        id: "000000000003106C"
+        type: "item"
+        item: "create:brass_ingot"
+        count: 128L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003106D"
+        type: "random"
+        table_id: 196609L
+      }
+      {
+        id: "000000000003106E"
+        type: "xp_levels"
+        xp_levels: 6
+      }
+      ]
+    },
+    {
+      id: "0000000000031044"
+      title: "产线验收 · 精密构件流水线"
+      subtitle: "重度机械症阶段交货 III"
+      description: [
+        "搭建完整的 5 循环机械手序列组装线（推荐用高速传送带+自动筛选回流防卡废料），量产 64 个精密构件！"
+      ]
+      shape: "gear"
+      x: 12.0d
+      y: 10.0d
+      dependencies: ["0000000000010013"]
+      tasks: [
+      {
+        id: "000000000003106F"
+        type: "item"
+        item: "create:precision_mechanism"
+        count: 64L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031070"
+        type: "item"
+        item: "create:brass_casing"
+        count: 16
+      }
+      {
+        id: "0000000000031071"
+        type: "random"
+        table_id: 196609L
+      }
+      {
+        id: "0000000000031072"
+        type: "xp_levels"
+        xp_levels: 8
+      }
+      ]
+    },
+    {
+      id: "0000000000031045"
+      title: "工业绿荫与甜点线"
+      subtitle: "切菜机自动化甜点副产"
+      description: [
+        "结合机械搅拌与注液机自动烤制甜卷或面包，让厂区工人永远不会饿肚子。"
+      ]
+      x: 10.0d
+      y: 10.0d
+      dependencies: ["000000000002005E"]
+      tasks: [
+      {
+        id: "0000000000031073"
+        type: "item"
+        item: "create:sweet_roll"
+        count: 32L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031074"
+        type: "random"
+        table_id: 65637L
       }
       ]
     }

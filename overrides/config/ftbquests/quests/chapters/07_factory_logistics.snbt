@@ -1,0 +1,924 @@
+{
+  id: "0000000000030100"
+  group: "00000000000000F3"
+  order_index: 7
+  filename: "07_factory_logistics"
+  title: "第七章 · 工厂物流与仓储"
+  subtitle: [
+    "Create 6.0 包裹网、流体打包、FXNT 存储与全厂调度"
+  ]
+  icon: { id: "create:factory_gauge" }
+  default_quest_shape: "hexagon"
+  quests: [
+    {
+      id: "0000000000031119"
+      title: "工厂物流总纲"
+      subtitle: "告别箱子地狱 · 从单格储物到全厂按需调度"
+      description: [
+        "在重度机械症级工厂里，物品与流体的流动效率决定了你能否冲击千件产线。"
+        "本章将带你打通 FXNT 机械存储、Create 6.0 包裹青蛙网、Fluid Logistics 流体包裹以及 Create: Industrialized/Imp 批量调度系统！"
+      ]
+      shape: "gear"
+      x: 0.0d
+      y: 0.0d
+      dependencies: ["0000000000010015"]
+      tasks: [
+      {
+        id: "0000000000031135"
+        type: "checkmark"
+        title: "开启工厂物流与仓储工程"
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031136"
+        type: "item"
+        item: "create:andesite_casing"
+        count: 8
+      }
+      ]
+    },
+    {
+      id: "000000000003111A"
+      title: "基础机械储物盒"
+      subtitle: "高密度单种物料仓"
+      description: [
+        "FXNT Storage 的储物盒支持面板显示数量与快捷存取，还能通过外壳升级容量。"
+      ]
+      x: 0.0d
+      y: 2.0d
+      dependencies: ["0000000000031119"]
+      tasks: [
+      {
+        id: "0000000000031137"
+        type: "item"
+        item: "fxntstorage:storage_box"
+        count: 4L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031138"
+        type: "random"
+        table_id: 65638L
+      }
+      ]
+    },
+    {
+      id: "000000000003111B"
+      title: "安山与铜质扩容盒"
+      subtitle: "容量阶梯升级"
+      description: [
+        "将储物盒升级为安山、铜制型号，轻松容纳数千组产线原料。"
+      ]
+      x: 2.0d
+      y: 2.0d
+      dependencies: ["000000000003111A"]
+      tasks: [
+      {
+        id: "0000000000031139"
+        type: "item"
+        item: "fxntstorage:andesite_storage_box"
+        count: 2L
+      }
+      {
+        id: "000000000003113A"
+        type: "item"
+        item: "fxntstorage:copper_storage_box"
+        count: 2L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003113B"
+        type: "item"
+        item: "create:andesite_alloy"
+        count: 16
+      }
+      ]
+    },
+    {
+      id: "000000000003111C"
+      title: "黄铜与强化存储盒"
+      subtitle: "厂区级巨量吞吐仓库"
+      description: [
+        "黄铜与硬化存储盒可作为整个车间的主仓储单元，稳定承接粉碎、冶炼产线的海量输出。"
+      ]
+      x: 4.0d
+      y: 2.0d
+      dependencies: ["000000000003111B"]
+      tasks: [
+      {
+        id: "000000000003113C"
+        type: "item"
+        item: "fxntstorage:brass_storage_box"
+        count: 2L
+      }
+      {
+        id: "000000000003113D"
+        type: "item"
+        item: "fxntstorage:hardened_storage_box"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003113E"
+        type: "random"
+        table_id: 196609L
+      }
+      {
+        id: "000000000003113F"
+        type: "xp_levels"
+        xp_levels: 5
+      }
+      ]
+    },
+    {
+      id: "000000000003111D"
+      title: "存储控制器与接口"
+      subtitle: "单点接入全套储物盒"
+      description: [
+        "放置存储控制器统一连接相邻的所有储物盒，再用过滤/普通存储接口供管道、漏斗或 AE2 存储总线一键读取！"
+      ]
+      x: 2.0d
+      y: 4.0d
+      dependencies: ["000000000003111B"]
+      tasks: [
+      {
+        id: "0000000000031140"
+        type: "item"
+        item: "fxntstorage:storage_controller"
+        count: 1L
+      }
+      {
+        id: "0000000000031141"
+        type: "item"
+        item: "fxntstorage:storage_interface"
+        count: 2L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031142"
+        type: "item"
+        item: "create:brass_funnel"
+        count: 4
+      }
+      ]
+    },
+    {
+      id: "000000000003111E"
+      title: "传输器与智能传输器"
+      subtitle: "零延迟方块间直传"
+      description: [
+        "FXNT Passer 无需传送带即可在相邻容器间快速转运物品，智能版还支持过滤规则。"
+      ]
+      x: 4.0d
+      y: 4.0d
+      dependencies: ["000000000003111D"]
+      tasks: [
+      {
+        id: "0000000000031143"
+        type: "item"
+        item: "fxntstorage:passer_block"
+        count: 4L
+      }
+      {
+        id: "0000000000031144"
+        type: "item"
+        item: "fxntstorage:smart_passer_block"
+        count: 2L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031145"
+        type: "random"
+        table_id: 65638L
+      }
+      ]
+    },
+    {
+      id: "000000000003111F"
+      title: "打包机与拆包机"
+      subtitle: "Create 6.0 革命性包裹物流"
+      description: [
+        "在仓库容器旁贴上打包机，配合地址标签把成箱材料打包发往全厂各个链条传输线；目的地放上拆包机或滑槽即可自动拆包入机。"
+      ]
+      x: 0.0d
+      y: 6.0d
+      dependencies: ["0000000000031119"]
+      tasks: [
+      {
+        id: "0000000000031146"
+        type: "item"
+        item: "create:packager"
+        count: 4L
+      }
+      {
+        id: "0000000000031147"
+        type: "item"
+        item: "create:repackager"
+        count: 2L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031148"
+        type: "item"
+        item: "create:cardboard_block"
+        count: 8
+      }
+      ]
+    },
+    {
+      id: "0000000000031120"
+      title: "青蛙港锁链网"
+      subtitle: "让青蛙沿铁链飞跃厂区送货"
+      description: [
+        "将两个青蛙港（Frogport）挂在同一套链式传送轮铁链网上并设置地址，青蛙就会自动把包裹吐上铁链并精准抓取到对应车间！"
+      ]
+      x: 2.0d
+      y: 6.0d
+      dependencies: ["000000000003111F"]
+      tasks: [
+      {
+        id: "0000000000031149"
+        type: "item"
+        item: "create:package_frogport"
+        count: 4L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003114A"
+        type: "item"
+        item: "minecraft:chain"
+        count: 32
+      }
+      {
+        id: "000000000003114B"
+        type: "xp_levels"
+        xp_levels: 4
+      }
+      ]
+    },
+    {
+      id: "0000000000031121"
+      title: "库存链接与库存看板"
+      subtitle: "全厂库存远程一点下单"
+      description: [
+        "把库存链接绑定在各个仓库的打包机上，再通过库存看板（Stock Ticker）即可随时查看全厂库存并直接点击下单打包送到你面前！"
+      ]
+      x: 4.0d
+      y: 6.0d
+      dependencies: ["000000000003111F"]
+      tasks: [
+      {
+        id: "000000000003114C"
+        type: "item"
+        item: "create:stock_link"
+        count: 4L
+      }
+      {
+        id: "000000000003114D"
+        type: "item"
+        item: "create:stock_ticker"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003114E"
+        type: "random"
+        table_id: 196609L
+      }
+      ]
+    },
+    {
+      id: "0000000000031122"
+      title: "工厂仪表盘自动补货"
+      subtitle: "按配额自动下单生产！"
+      description: [
+        "重度机械症核心神器！把工厂仪表盘（Factory Gauge）连成合成依赖网并设定目标存量（例如始终维持 256 个精密构件）。"
+        "库存低于设定值时，仪表盘会自动从仓库拉料并打包送去加工！"
+      ]
+      shape: "gear"
+      x: 6.0d
+      y: 6.0d
+      dependencies: ["0000000000031121", "0000000000031120"]
+      tasks: [
+      {
+        id: "000000000003114F"
+        type: "item"
+        item: "create:factory_gauge"
+        count: 8L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031150"
+        type: "random"
+        table_id: 196609L
+      }
+      {
+        id: "0000000000031151"
+        type: "xp_levels"
+        xp_levels: 8
+      }
+      ]
+    },
+    {
+      id: "0000000000031123"
+      title: "流体打包机 · 跨分支门禁"
+      subtitle: "让液体像包裹一样乘铁链运输"
+      description: [
+        "在《齿轮与星穹》中，流体打包机必须使用机械合成（需 Create 打包机 + 流体储罐 + 铜板）制造。"
+        "完成后即可把经验液、熔岩、奶油或酒类打包成流体包裹发往各条产线！"
+      ]
+      x: 0.0d
+      y: 10.0d
+      dependencies: ["000000000003111F", "0000000000010018"]
+      tasks: [
+      {
+        id: "0000000000031152"
+        type: "item"
+        item: "fluidlogistics:fluid_packager"
+        count: 2L
+      }
+      {
+        id: "0000000000031153"
+        type: "item"
+        item: "fluidlogistics:fluid_repackager"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031154"
+        type: "item"
+        item: "create:fluid_tank"
+        count: 4
+      }
+      ]
+    },
+    {
+      id: "0000000000031124"
+      title: "铜蛙港与流体包裹链"
+      subtitle: "液态跨厂调度核心"
+      description: [
+        "铜蛙港专门收发流体包裹，搭配流体工厂仪表盘，就能实现经验液与生物乙醇的全厂按需自动调拨！"
+      ]
+      x: 2.0d
+      y: 10.0d
+      dependencies: ["0000000000031123"]
+      tasks: [
+      {
+        id: "0000000000031155"
+        type: "item"
+        item: "fluidlogistics:copper_frogport"
+        count: 2L
+      }
+      {
+        id: "0000000000031156"
+        type: "item"
+        item: "fluidlogistics:fluid_factory_gauge"
+        count: 4L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031157"
+        type: "random"
+        table_id: 196609L
+      }
+      {
+        id: "0000000000031158"
+        type: "xp_levels"
+        xp_levels: 5
+      }
+      ]
+    },
+    {
+      id: "0000000000031125"
+      title: "多相流体储罐"
+      subtitle: "单罐共存多种不同液体"
+      description: [
+        "多功能流体储罐与卧式多流体储罐能在一个罐体结构里分存多种液体，大幅简化炼金与酒馆车间管道。"
+      ]
+      x: 4.0d
+      y: 10.0d
+      dependencies: ["0000000000031123"]
+      tasks: [
+      {
+        id: "0000000000031159"
+        type: "item"
+        item: "fluidlogistics:multi_fluid_tank"
+        count: 4L
+      }
+      {
+        id: "000000000003115A"
+        type: "item"
+        item: "fluidlogistics:compressed_storage_tank"
+        count: 2L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003115B"
+        type: "item"
+        item: "create:copper_casing"
+        count: 8
+      }
+      ]
+    },
+    {
+      id: "0000000000031126"
+      title: "摆动蒸汽机与雪傀儡冷库"
+      subtitle: "Fluid Logistics 特色动力与冷却"
+      description: [
+        "摆动蒸汽机是紧凑型高效率替代动力；空雪傀儡冷库抓入雪傀儡后可用于低温流体冷却与特殊产线。"
+      ]
+      x: 6.0d
+      y: 10.0d
+      dependencies: ["0000000000031125"]
+      tasks: [
+      {
+        id: "000000000003115C"
+        type: "item"
+        item: "fluidlogistics:oscillating_steam_engine"
+        count: 1L
+      }
+      {
+        id: "000000000003115D"
+        type: "item"
+        item: "fluidlogistics:empty_snow_golem_freezer"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003115E"
+        type: "random"
+        table_id: 65638L
+      }
+      ]
+    },
+    {
+      id: "0000000000031127"
+      title: "流体接入端口与压力枪"
+      subtitle: "高速液态传输与维护工具"
+      description: [
+        "利用流体访问端口、泵与机械流体枪方便快捷地清空或平衡储罐液位。"
+      ]
+      x: 8.0d
+      y: 10.0d
+      dependencies: ["0000000000031124"]
+      tasks: [
+      {
+        id: "000000000003115F"
+        type: "item"
+        item: "fluidlogistics:fluid_inventory_access_port"
+        count: 2L
+      }
+      {
+        id: "0000000000031160"
+        type: "item"
+        item: "fluidlogistics:mechanical_fluid_gun"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031161"
+        type: "item"
+        item: "create:mechanical_pump"
+        count: 4
+      }
+      ]
+    },
+    {
+      id: "0000000000031128"
+      title: "批量机械合成器 · CreateImp"
+      subtitle: "工业规模高吞吐自动合成"
+      description: [
+        "CreateImp 提供的批量机械合成器与批量重打包机可一次性高效处理大批量包裹配方，再也不怕单台合成器排队堵塞！"
+      ]
+      x: 8.0d
+      y: 2.0d
+      dependencies: ["000000000003111F", "0000000000010016"]
+      tasks: [
+      {
+        id: "0000000000031162"
+        type: "item"
+        item: "createimp:batch_mechanical_crafter"
+        count: 1L
+      }
+      {
+        id: "0000000000031163"
+        type: "item"
+        item: "createimp:batch_repackager"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031164"
+        type: "random"
+        table_id: 196609L
+      }
+      {
+        id: "0000000000031165"
+        type: "xp_levels"
+        xp_levels: 6
+      }
+      ]
+    },
+    {
+      id: "0000000000031129"
+      title: "网络管理与流程调度器"
+      subtitle: "工厂中枢大脑"
+      description: [
+        "使用网络管理器、流程管理器与工作仓库协同管理复杂产线的库存与工单流转。"
+      ]
+      x: 10.0d
+      y: 2.0d
+      dependencies: ["0000000000031128"]
+      tasks: [
+      {
+        id: "0000000000031166"
+        type: "item"
+        item: "createimp:network_manager"
+        count: 1L
+      }
+      {
+        id: "0000000000031167"
+        type: "item"
+        item: "createimp:process_manager"
+        count: 1L
+      }
+      {
+        id: "0000000000031168"
+        type: "item"
+        item: "createimp:work_warehouse"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031169"
+        type: "random"
+        table_id: 196609L
+      }
+      {
+        id: "000000000003116A"
+        type: "xp_levels"
+        xp_levels: 6
+      }
+      ]
+    },
+    {
+      id: "000000000003112A"
+      title: "红石链接路由器"
+      subtitle: "大型厂区无线信号中枢"
+      description: [
+        "当全厂拥有几十条需要独立启停的支线时，红石链接路由器可以集中路由所有标签化无线信号。"
+      ]
+      x: 12.0d
+      y: 2.0d
+      dependencies: ["0000000000031129"]
+      tasks: [
+      {
+        id: "000000000003116B"
+        type: "item"
+        item: "createimp:redstone_link_router"
+        count: 1L
+      }
+      {
+        id: "000000000003116C"
+        type: "item"
+        item: "createimp:labeled_redstone_link"
+        count: 4L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003116D"
+        type: "item"
+        item: "create:redstone_link"
+        count: 4
+      }
+      ]
+    },
+    {
+      id: "000000000003112B"
+      title: "悦灵快递站与快递员"
+      subtitle: "AE2 + 生物科技跨空物流"
+      description: [
+        "悦灵快递员通过机械合成（AE2 形成核心 + 仿生机构）打造，搭配货运悦灵站可在已加载区块内跨空间无线运送包裹！"
+      ]
+      x: 8.0d
+      y: 6.0d
+      dependencies: ["0000000000031122", "0000000000020037"]
+      tasks: [
+      {
+        id: "000000000003116E"
+        type: "item"
+        item: "create_biotech:allay_port"
+        count: 2L
+      }
+      {
+        id: "000000000003116F"
+        type: "item"
+        item: "create_biotech:allay_courier"
+        count: 2L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031170"
+        type: "item"
+        item: "ae2:formation_core"
+        count: 8
+      }
+      {
+        id: "0000000000031171"
+        type: "xp_levels"
+        xp_levels: 6
+      }
+      ]
+    },
+    {
+      id: "000000000003112C"
+      title: "空安山区块加载器"
+      subtitle: "前期移动 contraption/产线保活"
+      description: [
+        "制作空安山区块加载器并靠近烈焰人或恶魂充能激活，即可让小型偏远矿场在无人值守时持续运转。"
+      ]
+      x: 10.0d
+      y: 6.0d
+      dependencies: ["0000000000031119"]
+      tasks: [
+      {
+        id: "0000000000031172"
+        type: "item"
+        item: "create_power_loader:empty_andesite_chunk_loader"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031173"
+        type: "item"
+        item: "create:andesite_casing"
+        count: 8
+      }
+      ]
+    },
+    {
+      id: "000000000003112D"
+      title: "空黄铜区块加载器"
+      subtitle: "主线门禁级全厂加载核心"
+      description: [
+        "必须投入主线产出的【动能魔导核心】才能合成空黄铜区块加载器。"
+        "随后带到世界里捕捉烈焰人/恶魂，将其激活为支持列车与移动装置的黄铜区块加载器！"
+      ]
+      x: 12.0d
+      y: 6.0d
+      dependencies: ["000000000003112C", "000000000001003C"]
+      tasks: [
+      {
+        id: "0000000000031174"
+        type: "item"
+        item: "create_power_loader:empty_brass_chunk_loader"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031175"
+        type: "random"
+        table_id: 196609L
+      }
+      {
+        id: "0000000000031176"
+        type: "xp_levels"
+        xp_levels: 6
+      }
+      ]
+    },
+    {
+      id: "000000000003112E"
+      title: "激活黄铜区块加载器"
+      subtitle: "3×3 跨维全天候工厂永动机"
+      description: [
+        "把充能激活后的黄铜区块加载器安放在列车或主厂区，配合离线开服包的区块保活，真正实现 24 小时不间断工业生产！"
+      ]
+      shape: "gear"
+      x: 12.0d
+      y: 8.0d
+      dependencies: ["000000000003112D"]
+      tasks: [
+      {
+        id: "0000000000031177"
+        type: "item"
+        item: "create_power_loader:brass_chunk_loader"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031178"
+        type: "random"
+        table_id: 65642L
+      }
+      {
+        id: "0000000000031179"
+        type: "xp_levels"
+        xp_levels: 10
+      }
+      ]
+    },
+    {
+      id: "000000000003112F"
+      title: "集成存储与外部总线"
+      subtitle: "Tom's / Storage Drawers / AE2 联动"
+      description: [
+        "借助存储链接与终端把早期抽屉墙接入中央网络，过渡期无需推倒重来。"
+      ]
+      x: 6.0d
+      y: 4.0d
+      dependencies: ["000000000003111D"]
+      tasks: [
+      {
+        id: "000000000003117A"
+        type: "item"
+        item: "toms_storage:storage_terminal"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003117B"
+        type: "item"
+        item: "storagedrawers:controller"
+      }
+      ]
+    },
+    {
+      id: "0000000000031130"
+      title: "流体重打包与分流阀"
+      subtitle: "红石控制流体包裹流量"
+      description: [
+        "利用红石流体阀与流量计精准控制炼金、酒馆与蒸汽锅炉之间的支路供液。"
+      ]
+      x: 10.0d
+      y: 10.0d
+      dependencies: ["0000000000031127"]
+      tasks: [
+      {
+        id: "000000000003117C"
+        type: "item"
+        item: "fluidlogistics:redstone_fluid_valve"
+        count: 2L
+      }
+      {
+        id: "000000000003117D"
+        type: "item"
+        item: "fluidlogistics:flow_meter"
+        count: 2L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003117E"
+        type: "item"
+        item: "create:copper_sheet"
+        count: 16
+      }
+      ]
+    },
+    {
+      id: "0000000000031131"
+      title: "机械仓储扩容包"
+      subtitle: "囤积硬纸板准备全厂打包"
+      description: [
+        "纸浆压缩成的硬纸板方块是 Create 6.0 物流网的基础耗材——搭建一条自动砍树造纸压纸板产线吧！"
+      ]
+      x: 0.0d
+      y: 8.0d
+      dependencies: ["000000000003111F"]
+      tasks: [
+      {
+        id: "000000000003117F"
+        type: "item"
+        item: "create:cardboard_block"
+        count: 32L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031180"
+        type: "random"
+        table_id: 65638L
+      }
+      ]
+    },
+    {
+      id: "0000000000031132"
+      title: "包裹过滤清单"
+      subtitle: "精细分拣海量包裹地址"
+      description: [
+        "使用包裹清单过滤器让青蛙港与分拣机械臂按正则表达式或通配符精确分流。"
+      ]
+      x: 2.0d
+      y: 8.0d
+      dependencies: ["0000000000031120"]
+      tasks: [
+      {
+        id: "0000000000031181"
+        type: "item"
+        item: "fluidlogistics:package_list_filter"
+        count: 2L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031182"
+        type: "item"
+        item: "create:brass_sheet"
+        count: 8
+      }
+      ]
+    },
+    {
+      id: "0000000000031133"
+      title: "流体包裹实测交货"
+      subtitle: "16 包封装流体检验"
+      description: [
+        "完成从流体打包机抽取液态经验或水并打包输出 16 个流体包裹，验证流体链网连通性。"
+      ]
+      x: 4.0d
+      y: 8.0d
+      dependencies: ["0000000000031124"]
+      tasks: [
+      {
+        id: "0000000000031183"
+        type: "item"
+        item: "fluidlogistics:fluid_package"
+        count: 16L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031184"
+        type: "random"
+        table_id: 196609L
+      }
+      {
+        id: "0000000000031185"
+        type: "xp_levels"
+        xp_levels: 6
+      }
+      ]
+    },
+    {
+      id: "0000000000031134"
+      title: "物流网络大总管"
+      subtitle: "全厂物资秒级响应"
+      description: [
+        "打通实体仓储、青蛙物流网、流体打包、悦灵快递与区块加载五大系统——你的基地已成为真正的精密工业母舰。"
+      ]
+      shape: "gear"
+      size: 1.5d
+      x: 10.0d
+      y: 12.0d
+      dependencies: ["0000000000031122", "000000000003112B", "000000000003112E", "0000000000031133"]
+      tasks: [
+      {
+        id: "0000000000031186"
+        type: "checkmark"
+        title: "物流网络工程全面竣工"
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031187"
+        type: "random"
+        table_id: 65642L
+      }
+      {
+        id: "0000000000031188"
+        type: "random"
+        table_id: 196609L
+      }
+      {
+        id: "0000000000031189"
+        type: "xp_levels"
+        xp_levels: 12
+      }
+      ]
+    }
+  ]
+}

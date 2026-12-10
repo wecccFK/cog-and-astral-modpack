@@ -1,0 +1,58 @@
+{
+  id: "0000000000030002"
+  order_index: 10
+  loot_size: 2
+  empty_weight: 0.0f
+  hide_tooltip: false
+  use_title: false
+  rewards: [
+    {
+      id: "000000000003100A"
+      item: "create_enchantment_industry:super_experience_nugget"
+      count: 8
+      weight: 10.0f
+    },
+    {
+      id: "000000000003100B"
+      item: "create_enchantment_industry:enchanting_template"
+      count: 2
+      weight: 7.0f
+    },
+    {
+      id: "000000000003100C"
+      item: "create_enchantment_industry:super_enchanting_template"
+      count: 1
+      weight: 3.0f
+    },
+    {
+      id: "000000000003100D"
+      item: "create_biotech:biotech_casing"
+      count: 4
+      weight: 8.0f
+    },
+    {
+      id: "000000000003100E"
+      item: "create_biotech:bionic_mechanism"
+      count: 2
+      weight: 5.0f
+    },
+    {
+      id: "000000000003100F"
+      item: "create_biotech:super_butter"
+      count: 4
+      weight: 6.0f
+    },
+    {
+      id: "0000000000031010"
+      item: "apotheosis:gem_dust"
+      count: 8
+      weight: 7.0f
+    },
+    {
+      id: "0000000000031011"
+      item: "irons_spellbooks:epic_ink"
+      count: 2
+      weight: 4.0f
+    }
+  ]
+}

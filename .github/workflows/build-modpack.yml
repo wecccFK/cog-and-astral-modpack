@@ -71,6 +71,6 @@ jobs:
             release-out/cogastral-*.jar
             release-out/build-server-pack.mjs
           body: |
-            《齿轮与星穹》Minecraft 1.21.1 NeoForge 整合包（已原生集成 FTB Quests + FTB Library + FTB Teams + FTB XMod Compat 与 7 章任务书（133 个任务））
+            《齿轮与星穹》Minecraft 1.21.1 NeoForge 整合包（已原生集成 FTB Quests + FTB Library + FTB Teams + FTB XMod Compat 与 10 章任务书（278 个任务 · 含重度机械症产线与全汉化））
             - **客户端（推荐 PCL2）**：下载 `Cog-and-Astral-${{ steps.pkg.outputs.pack_ver }}.mrpack` 直接拖入 PCL2 / HMCL 安装，进服即自动领到任务书。
             - **离线开服全量包（服务器无需联网）**：下载 `Cog-and-Astral-Server-*.zip` 解压到装有 Java 21 的服务器，修改 `eula.txt` 为 `eula=true` 后直接运行 `run.bat`（Windows）或 `./run.sh`（Linux）。

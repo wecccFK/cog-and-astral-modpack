@@ -73,9 +73,9 @@ async function main() {
   const serverModsDir = path.join(SERVER_OUT, 'mods');
   fs.mkdirSync(serverModsDir, { recursive: true });
 
-  // 仅保留服务端必需的文件：client-only（unsupported）与仅客户端可选（optional）的 mod 一律剔除
-  const serverFiles = index.files.filter(f => f.env?.server === 'required');
-  const skippedFiles = index.files.filter(f => f.env?.server !== 'required');
+  // 保留所有兼容服务端的模组（含 JEI/EMI/Xaero 等 optional 服务端联动），仅剔除 client-only（unsupported）
+  const serverFiles = index.files.filter(f => f.env?.server !== 'unsupported');
+  const skippedFiles = index.files.filter(f => f.env?.server === 'unsupported');
 
   console.log(`[ServerPack] 总索引: ${index.files.length} | 服务端保留: ${serverFiles.length} | 已剔除客户端: ${skippedFiles.length} | FTB 套件: ${ftbCount}`);
 

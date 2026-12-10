@@ -1,12 +1,28 @@
 // priority: 8
-// Cog & Astral — 分支融合：炉火（农村/烹饪）↔ 齿轮（机械）↔ 奥术（魔法）↔ 灾变（战斗）↔ 物流
-// 设计原则：每条分支的产物必须是另一条分支的必需输入，形成闭环而非奖励点缀。
+// Cog & Astral — 分支融合与产线门禁：炉火（农村/烹饪）↔ 齿轮（机械）↔ 奥术（魔法）↔ 灾变（战斗）↔ 物流
+// 设计原则：
+// 1) 门禁条目必须先移除原模组廉价配方，确保必须走机械动力/跨分支产线；
+// 2) 保留实体捕获型机器（空鸡蛋采集器、空黄铜区块加载器）的“制作空壳 → 世界内抓鸡/附着烈焰”原汁玩法；
+// 3) 修正鱿鱼打印机为真实方块 create_biotech:squid_printer，修正流体打包机避免自锁。
 
 ServerEvents.recipes(event => {
   const { create } = event.recipes;
 
+  // ── 清理被跨分支门禁接管的原模组直出配方 ─────────────────────
+  event.remove({ id: 'kaleidoscope_cookery:millstone' });
+  event.remove({ id: 'kaleidoscope_cookery:steamer' });
+  event.remove({ id: 'kaleidoscope_tavern:pressing_tub' });
+  event.remove({ output: 'createeggproduction:empty_egg_collector_block' });
+  event.remove({ output: 'create_biotech:bionic_mechanism' });
+  event.remove({ output: 'create_biotech:squid_printer' });
+  event.remove({ output: 'create_biotech:creeper_blast_chamber' });
+  event.remove({ id: 'fluidlogistics:fluid_packager' });
+  event.remove({ output: 'create_biotech:allay_courier' });
+  event.remove({ output: 'trading_floor:trading_depot' });
+  event.remove({ output: 'create_power_loader:empty_brass_chunk_loader' });
+
   // ────────────────────────────────────────────────────────────────
-  // 一、农村 → 魔法：森罗茶酒成为奥术材料的催化与升华介质
+  // 一、农村 → 魔法：森罗茶酒成为奥术材料的催化与升华介质（保留原产线作为高效捷径）
   // ────────────────────────────────────────────────────────────────
 
   // 1. 茶催化墨水：碧螺春把普通墨水推上精良，省掉一整轮注液
@@ -59,7 +75,7 @@ ServerEvents.recipes(event => {
     C: 'create:sturdy_sheet'
   }).id('cogastral:mech_pressing_tub');
 
-  // 6. 蒸笼：铜板 + 黄铜板
+  // 6. 蒸笼：铜板 + 黄铜板（保留蒸包/蒸饺等成品装笼配方）
   create.mechanical_crafting('kaleidoscope_cookery:steamer', [
     '  B  ',
     ' C C ',
@@ -69,8 +85,8 @@ ServerEvents.recipes(event => {
     C: 'create:brass_sheet'
   }).id('cogastral:mech_steamer');
 
-  // 7. 鸡蛋收集器：必须接入生物科技外壳，养殖线与产线绑定
-  create.mechanical_crafting('createeggproduction:egg_collector_block', [
+  // 7. 空鸡蛋采集器：接入生物科技外壳，合成后再到世界内右键鸡捕获激活
+  create.mechanical_crafting('createeggproduction:empty_egg_collector_block', [
     ' C ',
     'ABA',
     ' C '
@@ -78,7 +94,7 @@ ServerEvents.recipes(event => {
     A: 'create:andesite_casing',
     B: 'create_biotech:biotech_casing',
     C: 'create:shaft'
-  }).id('cogastral:mech_egg_collector');
+  }).id('cogastral:mech_empty_egg_collector');
 
   // ────────────────────────────────────────────────────────────────
   // 三、魔法 → 机械：仿生机构必须经奥术锭赋能
@@ -104,8 +120,8 @@ ServerEvents.recipes(event => {
     .loops(2)
     .id('cogastral:fusion_bionic_mechanism');
 
-  // 9. 附魔书复制机：附魔工业的超凡模板 + 奥术卷轴 + 仿生机构
-  create.mechanical_crafting('create_biotech:enchantment_book_copy', [
+  // 9. 鱿鱼打印机（附魔书复制机）：附魔工业的超凡模板 + 奥术卷轴 + 仿生机构
+  create.mechanical_crafting('create_biotech:squid_printer', [
     ' B ',
     'ACA',
     ' D '
@@ -114,7 +130,7 @@ ServerEvents.recipes(event => {
     B: 'create_enchantment_industry:super_enchanting_template',
     C: 'irons_spellbooks:scroll',
     D: 'create:brass_casing'
-  }).id('cogastral:fusion_enchantment_book_copy');
+  }).id('cogastral:fusion_squid_printer');
 
   // ────────────────────────────────────────────────────────────────
   // 四、机械 ↔ 战斗：苦力怕爆破室与星穹宴席
@@ -144,16 +160,16 @@ ServerEvents.recipes(event => {
   // 五、物流 ↔ 存储 ↔ 传送
   // ────────────────────────────────────────────────────────────────
 
-  // 12. 流体打包机：Create 打包机 + 流体包裹
+  // 12. 流体打包机：Create 打包机 + 流体储罐 + 铜板（修正循环依赖）
   create.mechanical_crafting('fluidlogistics:fluid_packager', [
     'ABA',
     'CDC',
     'ABA'
   ], {
     A: 'create:andesite_casing',
-    B: 'create:brass_sheet',
+    B: 'create:copper_sheet',
     C: 'create:packager',
-    D: 'fluidlogistics:fluid_package'
+    D: 'create:fluid_tank'
   }).id('cogastral:fusion_fluid_packager');
 
   // 13. 悦灵快递员：AE2 形成核心 + 仿生机构，机械物流接入 AE2 网络
@@ -167,7 +183,7 @@ ServerEvents.recipes(event => {
     C: 'create:brass_casing'
   }).id('cogastral:fusion_allay_courier');
 
-  // 14. 交易站：精密部件 + 绿宝石，把村民经济接进机械线
+  // 14. 交易站：精密部件 + 铜/黄铜板材，把村民经济接进机械线
   create.mechanical_crafting('trading_floor:trading_depot', [
     'B B',
     'ACA',
@@ -182,8 +198,8 @@ ServerEvents.recipes(event => {
   // 六、主线门禁：自研核心成为后期机械的必需件
   // ────────────────────────────────────────────────────────────────
 
-  // 15. 黄铜区块加载器：必须投入动能魔导核心（星穹主线产物）
-  create.mechanical_crafting('create_power_loader:brass_chunk_loader', [
+  // 15. 空黄铜区块加载器：必须投入动能魔导核心，完成后再到世界内捕捉恶魂/烈焰人激活
+  create.mechanical_crafting('create_power_loader:empty_brass_chunk_loader', [
     ' ABA ',
     'ACDCA',
     ' ABA '
@@ -192,5 +208,5 @@ ServerEvents.recipes(event => {
     B: 'create:precision_mechanism',
     C: 'cogastral:kinetic_arcane_core',
     D: 'minecraft:ender_pearl'
-  }).id('cogastral:gated_brass_chunk_loader');
+  }).id('cogastral:gated_empty_brass_chunk_loader');
 });

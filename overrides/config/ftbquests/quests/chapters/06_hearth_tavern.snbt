@@ -1,6 +1,6 @@
 {
   id: "0000000000000700"
-  group: "00000000000000F1"
+  group: "00000000000000F3"
   order_index: 6
   filename: "06_hearth_tavern"
   title: "炉火与酒馆"
@@ -464,7 +464,12 @@
     {
       id: "000000000002003F"
       title: "鸡蛋产线"
-      subtitle: "养殖与机械合流"
+      subtitle: "养殖与机械合流 · 先合成空壳再抓鸡"
+      description: [
+        "1. 先通过机械动力合成【空鸡蛋采集器】（需生物科技外壳）。"
+        "2. 手持空采集器右键一只活鸡，即可将其收入并激活为鸡蛋采集器。"
+        "3. 底部接入旋转应力并供给种子与水即可持续产蛋！"
+      ]
       x: 4.0d
       y: 8.0d
       dependencies: ["0000000000020037", "0000000000010016"]
@@ -627,8 +632,9 @@
       title: "区块加载"
       subtitle: "动能魔导核心是后期机械的门票"
       description: [
-        "黄铜区块加载器必须投入星穹主线的动能魔导核心。"
-        "没有走完主线，就没有无限加载的工厂。"
+        "1. 通过动力合成制造【空黄铜区块加载器】（需投入动能魔导核心）。"
+        "2. 将空壳贴合放置在恶魂或烈焰人上捕获充能，转化为黄铜区块加载器。"
+        "3. 接入应力即可持续加载 3×3 区块，停转后也有缓冲延迟。"
       ]
       x: 6.0d
       y: 10.0d
@@ -708,6 +714,197 @@
         id: "000000000002005C"
         type: "toast"
         description: "炉火与星穹 · 宴席已备"
+      }
+      ]
+    },
+    {
+      id: "0000000000031101"
+      title: "机械切片机 · Slice & Dice"
+      subtitle: "自动切菜与加工肉排"
+      description: [
+        "把切菜机（Slicer）直接架设在置物台或传送带上方，输入应力即可全自动完成农夫乐事与森罗物语的所有切配步骤！"
+      ]
+      x: 10.0d
+      y: 0.0d
+      dependencies: ["0000000000020009"]
+      tasks: [
+      {
+        id: "0000000000031107"
+        type: "item"
+        item: "sliceanddice:slicer"
+        count: 2L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031108"
+        type: "random"
+        table_id: 65637L
+      }
+      {
+        id: "0000000000031109"
+        type: "xp_levels"
+        xp_levels: 4
+      }
+      ]
+    },
+    {
+      id: "0000000000031102"
+      title: "自动灌溉洒水器"
+      subtitle: "流体管道 + 骨粉液肥催熟农田"
+      description: [
+        "接入水或液肥到洒水器（Sprinkler）与落地洒水器，大幅加快茶叶、葡萄与农作物的生长周期。"
+      ]
+      x: 10.0d
+      y: 2.0d
+      dependencies: ["0000000000020013"]
+      tasks: [
+      {
+        id: "000000000003110A"
+        type: "item"
+        item: "sliceanddice:sprinkler"
+        count: 2L
+      }
+      {
+        id: "000000000003110B"
+        type: "item"
+        item: "sliceanddice:floor_sprinkler"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003110C"
+        type: "item"
+        item: "minecraft:bone_meal"
+        count: 32
+      }
+      ]
+    },
+    {
+      id: "0000000000031103"
+      title: "孵化箱 · 蛋产线二次加工"
+      subtitle: "生熟鸡肉、羽毛、木炭循环"
+      description: [
+        "把鸡蛋产线输出的鸡蛋送入烈焰人燃烧室上方的孵化箱（Incubator）：未加热孵小鸡，普通加热产熟鸡肉与羽毛，超级加热产木炭与骨头！"
+      ]
+      x: 10.0d
+      y: 8.0d
+      dependencies: ["000000000002003F"]
+      tasks: [
+      {
+        id: "000000000003110D"
+        type: "item"
+        item: "createeggproduction:incubator"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003110E"
+        type: "random"
+        table_id: 131072L
+      }
+      {
+        id: "000000000003110F"
+        type: "xp_levels"
+        xp_levels: 6
+      }
+      ]
+    },
+    {
+      id: "0000000000031104"
+      title: "酒吧吧台与名贵特调"
+      subtitle: "森罗酒馆高阶鸡尾酒"
+      description: [
+        "搭建酒馆吧台，酿造莫吉托、香槟与教父等名贵饮品，作为联机基地社交与增益补给。"
+      ]
+      x: 10.0d
+      y: 4.0d
+      dependencies: ["0000000000020029"]
+      tasks: [
+      {
+        id: "0000000000031110"
+        type: "item"
+        item: "kaleidoscope_tavern:bar_counter"
+        count: 2L
+      }
+      {
+        id: "0000000000031111"
+        type: "item"
+        item: "kaleidoscope_tavern:mojito"
+        count: 2L
+      }
+      {
+        id: "0000000000031112"
+        type: "item"
+        item: "kaleidoscope_tavern:champagne"
+        count: 2L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031113"
+        type: "random"
+        table_id: 131072L
+      }
+      ]
+    },
+    {
+      id: "0000000000031105"
+      title: "中式点心流水线"
+      subtitle: "饺子自动包制与蒸笼批量出锅"
+      description: [
+        "使用机械磨盘产面粉、切菜机切馅料、动力装配批量生产 64 个饺子，供养全服玩家与矿工！"
+      ]
+      shape: "gear"
+      x: 10.0d
+      y: 6.0d
+      dependencies: ["000000000002002E"]
+      tasks: [
+      {
+        id: "0000000000031114"
+        type: "item"
+        item: "kaleidoscope_cookery:dumpling"
+        count: 64L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031115"
+        type: "random"
+        table_id: 131072L
+      }
+      {
+        id: "0000000000031116"
+        type: "xp_levels"
+        xp_levels: 8
+      }
+      ]
+    },
+    {
+      id: "0000000000031106"
+      title: "教父烈酒陈酿收藏"
+      subtitle: "酒窖巅峰佳酿"
+      description: [
+        "深入酒馆酿造工艺，调出一瓶教父（Godfather），点亮炉火支线的最高荣誉。"
+      ]
+      x: 12.0d
+      y: 4.0d
+      dependencies: ["0000000000020029"]
+      tasks: [
+      {
+        id: "0000000000031117"
+        type: "item"
+        item: "kaleidoscope_tavern:godfather"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031118"
+        type: "random"
+        table_id: 65642L
       }
       ]
     }

@@ -134,8 +134,8 @@
       {
         id: "000000000001011E"
         type: "item"
-        title: "古代材料 x4"
-        item: "apotheosis:ancient_material"
+        title: "陈旧织物 x4"
+        item: "apotheosis:timeworn_fabric"
         count: 4L
       }
       ]
@@ -180,7 +180,7 @@
       {
         id: "0000000000010123"
         type: "item"
-        item: "apotheosis:vial_of_extraction"
+        item: "apotheosis:sigil_of_withdrawal"
         count: 2
       },
       {
@@ -585,6 +585,210 @@
         id: "000000000002006B"
         type: "xp_levels"
         xp_levels: 8
+      }
+      ]
+    },
+    {
+      id: "00000000000310A6"
+      title: "神化词条分解闭环"
+      subtitle: "回收废品词条装换取重铸材料"
+      description: [
+        "把地牢刷到的多余带词条装备丢进拆解台（Salvaging Table），换取大量重铸材料与宝石粉。"
+      ]
+      x: 10.0d
+      y: 0.0d
+      dependencies: ["0000000000000401"]
+      tasks: [
+      {
+        id: "00000000000310AD"
+        type: "item"
+        item: "apotheosis:salvaging_table"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000310AE"
+        type: "item"
+        item: "apotheosis:gem_dust"
+        count: 16
+      }
+      ]
+    },
+    {
+      id: "00000000000310A7"
+      title: "神化终极重铸台"
+      subtitle: "洗出完美神话毕业词条"
+      description: [
+        "搭配满级附魔书架与粉碎紫水晶产出的宝石粉，把主武器与盔甲重铸至理想品质。"
+      ]
+      x: 10.0d
+      y: 2.0d
+      dependencies: ["0000000000000401"]
+      tasks: [
+      {
+        id: "00000000000310AF"
+        type: "item"
+        item: "apotheosis:reforging_table"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000310B0"
+        type: "random"
+        table_id: 65641L
+      }
+      {
+        id: "00000000000310B1"
+        type: "xp_levels"
+        xp_levels: 6
+      }
+      ]
+    },
+    {
+      id: "00000000000310A8"
+      title: "完美宝石切割"
+      subtitle: "镶嵌孔位最大化收益"
+      description: [
+        "利用宝石切割台把低阶宝石合成为高阶无瑕宝石，打入重铸后的装备孔位。"
+      ]
+      x: 10.0d
+      y: 4.0d
+      dependencies: ["000000000001002B"]
+      tasks: [
+      {
+        id: "00000000000310B2"
+        type: "item"
+        item: "apotheosis:gem_cutting_table"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000310B3"
+        type: "random"
+        table_id: 65640L
+      }
+      ]
+    },
+    {
+      id: "00000000000310A9"
+      title: "苦力怕爆破前哨"
+      subtitle: "高压爆破替代人工挖钻"
+      description: [
+        "第三章获取黑曜石与充足烈焰燃料后，可搭建 Create Biotech 苦力怕爆破室，用生物工程生产钻石与怪物头颅！"
+      ]
+      x: 10.0d
+      y: 6.0d
+      dependencies: ["0000000000010031"]
+      tasks: [
+      {
+        id: "00000000000310B4"
+        type: "item"
+        item: "create_biotech:creeper_blast_chamber"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000310B5"
+        type: "random"
+        table_id: 196610L
+      }
+      {
+        id: "00000000000310B6"
+        type: "xp_levels"
+        xp_levels: 8
+      }
+      ]
+    },
+    {
+      id: "00000000000310AA"
+      title: "下界远征战备包"
+      subtitle: "火抗、金甲与寻路罗盘"
+      description: [
+        "YUNG 下界要塞与灾变炼狱堡垒非常凶险，建议携带抗火药水、高级背包与大量烤培根/秘茶。"
+      ]
+      x: 10.0d
+      y: 8.0d
+      dependencies: ["0000000000010035"]
+      tasks: [
+      {
+        id: "00000000000310B7"
+        type: "item"
+        item: "minecraft:blaze_rod"
+        count: 16L
+      }
+      {
+        id: "00000000000310B8"
+        type: "item"
+        item: "minecraft:nether_wart"
+        count: 16L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000310B9"
+        type: "random"
+        table_id: 65641L
+      }
+      ]
+    },
+    {
+      id: "00000000000310AB"
+      title: "战前宴席 · 茶与药汤"
+      subtitle: "双补给加持挑战 Boss"
+      description: [
+        "带上秘茶与高饱食度炖菜下本，大幅降低被混沌怪群和灾变 Boss 秒杀的风险。"
+      ]
+      x: 10.0d
+      y: 10.0d
+      dependencies: ["0000000000020068"]
+      tasks: [
+      {
+        id: "00000000000310BA"
+        type: "item"
+        item: "kaleidoscope_cookery:mystery_tea"
+        count: 4L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000310BB"
+        type: "random"
+        table_id: 65637L
+      }
+      ]
+    },
+    {
+      id: "00000000000310AC"
+      title: "深暗远古废墟探索"
+      subtitle: "回收回响碎片准备星穹核心"
+      description: [
+        "收集足够的回响碎片与紫水晶块，既可用于神化粉末，也是终局高阶合成的重要基底。"
+      ]
+      x: 8.0d
+      y: 10.0d
+      dependencies: ["000000000001002D"]
+      tasks: [
+      {
+        id: "00000000000310BC"
+        type: "item"
+        item: "minecraft:echo_shard"
+        count: 16L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000310BD"
+        type: "random"
+        table_id: 65640L
+      }
+      {
+        id: "00000000000310BE"
+        type: "xp_levels"
+        xp_levels: 6
       }
       ]
     }

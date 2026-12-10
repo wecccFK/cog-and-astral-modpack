@@ -1,0 +1,64 @@
+{
+  id: "0000000000030001"
+  order_index: 9
+  loot_size: 2
+  empty_weight: 0.0f
+  hide_tooltip: false
+  use_title: false
+  rewards: [
+    {
+      id: "0000000000031001"
+      item: "create:andesite_alloy"
+      count: 32
+      weight: 10.0f
+    },
+    {
+      id: "0000000000031002"
+      item: "create:brass_ingot"
+      count: 16
+      weight: 8.0f
+    },
+    {
+      id: "0000000000031003"
+      item: "create:precision_mechanism"
+      count: 4
+      weight: 6.0f
+    },
+    {
+      id: "0000000000031004"
+      item: "create_connected:control_chip"
+      count: 4
+      weight: 6.0f
+    },
+    {
+      id: "0000000000031005"
+      item: "create:blaze_cake"
+      count: 4
+      weight: 5.0f
+    },
+    {
+      id: "0000000000031006"
+      item: "createaddition:electrum_ingot"
+      count: 8
+      weight: 5.0f
+    },
+    {
+      id: "0000000000031007"
+      item: "ae2:certus_quartz_crystal"
+      count: 16
+      weight: 6.0f
+    },
+    {
+      id: "0000000000031008"
+      item: "ae2:fluix_crystal"
+      count: 8
+      weight: 5.0f
+    },
+    {
+      id: "0000000000031009"
+      item: "cogastral:kinetic_arcane_core"
+      count: 1
+      weight: 2.0f
+    }
+  ]
+}

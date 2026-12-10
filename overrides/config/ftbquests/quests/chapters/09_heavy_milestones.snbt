@@ -1,0 +1,847 @@
+{
+  id: "0000000000030300"
+  group: "00000000000000F3"
+  order_index: 9
+  filename: "09_heavy_milestones"
+  title: "第九章 · 重度机械症产线大考"
+  subtitle: [
+    "参考重度机械症设计的千件级自动产线验收与工业毕业阶梯"
+  ]
+  icon: { id: "cogastral:kinetic_arcane_core" }
+  default_quest_shape: "hexagon"
+  quests: [
+    {
+      id: "00000000000311E4"
+      title: "重度机械症 · 产能宣言"
+      subtitle: "手搓党止步！用真正的自动流水线说话"
+      description: [
+        "参考《重度机械症》等硬核机械包设计：本章全部为**工业级批量产能验收任务**。"
+        "没有自动造石机、自动冶炼、自动合成与 AE2 网络几乎无法通过——请尽情展示你建造的巨型工厂吧！"
+      ]
+      shape: "gear"
+      size: 1.5d
+      x: 0.0d
+      y: 4.0d
+      dependencies: ["000000000001001B"]
+      tasks: [
+      {
+        id: "00000000000311FE"
+        type: "checkmark"
+        title: "接受重度机械症产线大考"
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000311FF"
+        type: "item"
+        item: "create:wrench"
+      }
+      {
+        id: "0000000000031200"
+        type: "random"
+        table_id: 196609L
+      }
+      ]
+    },
+    {
+      id: "00000000000311E5"
+      title: "阶梯 I · 传动轴海洋"
+      subtitle: "512 根传动轴 · 自动切锯线验收"
+      description: [
+        "把自动石场产出的安山岩与铁粒合成为安山合金，再经过动力锯自动批量切出 512 根传动轴。"
+      ]
+      x: 2.5d
+      y: 0.0d
+      dependencies: ["00000000000311E4"]
+      tasks: [
+      {
+        id: "0000000000031201"
+        type: "item"
+        item: "create:shaft"
+        count: 512L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031202"
+        type: "random"
+        table_id: 196609L
+      }
+      {
+        id: "0000000000031203"
+        type: "xp_levels"
+        xp_levels: 4
+      }
+      ]
+    },
+    {
+      id: "00000000000311E6"
+      title: "阶梯 I · 齿轮装配厂"
+      subtitle: "256 个小齿轮批量下线"
+      description: [
+        "自动伐木场提供木板 + 传动轴自动装配 256 个齿轮，供应全厂传动网络。"
+      ]
+      x: 2.5d
+      y: 2.0d
+      dependencies: ["00000000000311E4"]
+      tasks: [
+      {
+        id: "0000000000031204"
+        type: "item"
+        item: "create:cogwheel"
+        count: 256L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031205"
+        type: "random"
+        table_id: 196609L
+      }
+      {
+        id: "0000000000031206"
+        type: "xp_levels"
+        xp_levels: 4
+      }
+      ]
+    },
+    {
+      id: "00000000000311E7"
+      title: "阶梯 I · 安山合金瀑布"
+      subtitle: "512 个安山合金储备"
+      description: [
+        "依靠终极工厂或造石+刷铁厂自动搅拌/合成 512 个安山合金，填满你的仓储盒。"
+      ]
+      x: 2.5d
+      y: 4.0d
+      dependencies: ["00000000000311E4"]
+      tasks: [
+      {
+        id: "0000000000031207"
+        type: "item"
+        item: "create:andesite_alloy"
+        count: 512L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031208"
+        type: "random"
+        table_id: 196609L
+      }
+      {
+        id: "0000000000031209"
+        type: "xp_levels"
+        xp_levels: 5
+      }
+      ]
+    },
+    {
+      id: "00000000000311E8"
+      title: "阶梯 I · 铁板冲压车间"
+      subtitle: "256 张铁板批量冲压"
+      description: [
+        "将绯红岩粉碎洗涤线产出的铁锭接入多台高速动力压机，交货 256 张铁板。"
+      ]
+      x: 2.5d
+      y: 6.0d
+      dependencies: ["00000000000311E4"]
+      tasks: [
+      {
+        id: "000000000003120A"
+        type: "item"
+        item: "create:iron_sheet"
+        count: 256L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003120B"
+        type: "random"
+        table_id: 196609L
+      }
+      {
+        id: "000000000003120C"
+        type: "xp_levels"
+        xp_levels: 4
+      }
+      ]
+    },
+    {
+      id: "00000000000311E9"
+      title: "阶梯 I · 铜板流体线基材"
+      subtitle: "256 张铜板储备"
+      description: [
+        "辉绿岩（Veridium）洗涤出的铜锭压成 256 张铜板，管道与储罐从此管够！"
+      ]
+      x: 2.5d
+      y: 8.0d
+      dependencies: ["00000000000311E4"]
+      tasks: [
+      {
+        id: "000000000003120D"
+        type: "item"
+        item: "create:copper_sheet"
+        count: 256L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003120E"
+        type: "random"
+        table_id: 196609L
+      }
+      {
+        id: "000000000003120F"
+        type: "xp_levels"
+        xp_levels: 4
+      }
+      ]
+    },
+    {
+      id: "00000000000311EA"
+      title: "阶梯 II · 黄铜板材库"
+      subtitle: "256 张黄铜板"
+      description: [
+        "全自动铜锌合金冶炼 + 冲压产线验证。"
+      ]
+      x: 5.0d
+      y: 0.0d
+      dependencies: ["00000000000311E8", "00000000000311E9"]
+      tasks: [
+      {
+        id: "0000000000031210"
+        type: "item"
+        item: "create:brass_sheet"
+        count: 256L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031211"
+        type: "random"
+        table_id: 196609L
+      }
+      {
+        id: "0000000000031212"
+        type: "xp_levels"
+        xp_levels: 6
+      }
+      ]
+    },
+    {
+      id: "00000000000311EB"
+      title: "阶梯 II · 电子管阵列"
+      subtitle: "128 个电子管"
+      description: [
+        "批量紫水晶/石英打磨 + 红石注液/合成电子管生产线。"
+      ]
+      x: 5.0d
+      y: 2.0d
+      dependencies: ["00000000000311E8"]
+      tasks: [
+      {
+        id: "0000000000031213"
+        type: "item"
+        item: "create:electron_tube"
+        count: 128L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031214"
+        type: "random"
+        table_id: 196609L
+      }
+      {
+        id: "0000000000031215"
+        type: "xp_levels"
+        xp_levels: 6
+      }
+      ]
+    },
+    {
+      id: "00000000000311EC"
+      title: "阶梯 II · 精密构件百件墙"
+      subtitle: "128 个精密构件自动组装"
+      description: [
+        "序列组装产线高速连续运行测试：提交 128 个精密构件，证明你的机械手与传送带回流永不卡顿！"
+      ]
+      shape: "gear"
+      x: 5.0d
+      y: 4.0d
+      dependencies: ["00000000000311E7", "00000000000311EA"]
+      tasks: [
+      {
+        id: "0000000000031216"
+        type: "item"
+        item: "create:precision_mechanism"
+        count: 128L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031217"
+        type: "random"
+        table_id: 65642L
+      }
+      {
+        id: "0000000000031218"
+        type: "xp_levels"
+        xp_levels: 8
+      }
+      ]
+    },
+    {
+      id: "00000000000311ED"
+      title: "阶梯 II · 控制芯片流"
+      subtitle: "64 颗 Create Connected 控制芯片"
+      description: [
+        "让控制芯片走上序列组装，批量备齐高阶离合器与物流插件芯片。"
+      ]
+      x: 5.0d
+      y: 6.0d
+      dependencies: ["00000000000311EB"]
+      tasks: [
+      {
+        id: "0000000000031219"
+        type: "item"
+        item: "create_connected:control_chip"
+        count: 64L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003121A"
+        type: "random"
+        table_id: 196609L
+      }
+      {
+        id: "000000000003121B"
+        type: "xp_levels"
+        xp_levels: 6
+      }
+      ]
+    },
+    {
+      id: "00000000000311EE"
+      title: "阶梯 II · 仿生机构量产线"
+      subtitle: "64 个跨分支仿生机构"
+      description: [
+        "把精密构件产线与奥术锭供应链对接，稳定量产 64 个仿生机构！"
+      ]
+      shape: "gear"
+      x: 5.0d
+      y: 8.0d
+      dependencies: ["00000000000311EC", "0000000000031195"]
+      tasks: [
+      {
+        id: "000000000003121C"
+        type: "item"
+        item: "create_biotech:bionic_mechanism"
+        count: 64L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003121D"
+        type: "random"
+        table_id: 196610L
+      }
+      {
+        id: "000000000003121E"
+        type: "xp_levels"
+        xp_levels: 8
+      }
+      ]
+    },
+    {
+      id: "00000000000311EF"
+      title: "阶梯 III · 跨海铁路铺设量"
+      subtitle: "512 段标准列车轨道"
+      description: [
+        "序列组装大量铁轨：512 段轨道足够连接半个主世界的分矿与庄园。"
+      ]
+      x: 7.5d
+      y: 0.0d
+      dependencies: ["00000000000311EA"]
+      tasks: [
+      {
+        id: "000000000003121F"
+        type: "item"
+        item: "create:track"
+        count: 512L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031220"
+        type: "random"
+        table_id: 196609L
+      }
+      {
+        id: "0000000000031221"
+        type: "xp_levels"
+        xp_levels: 6
+      }
+      ]
+    },
+    {
+      id: "00000000000311F0"
+      title: "阶梯 III · 高压铜导线"
+      subtitle: "256 根铜线轧制"
+      description: [
+        "用高速轧机成卷拉制铜导线，武装全厂电力与特斯拉输电网络。"
+      ]
+      x: 7.5d
+      y: 2.0d
+      dependencies: ["00000000000311E9"]
+      tasks: [
+      {
+        id: "0000000000031222"
+        type: "item"
+        item: "createaddition:copper_wire"
+        count: 256L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031223"
+        type: "random"
+        table_id: 196609L
+      }
+      {
+        id: "0000000000031224"
+        type: "xp_levels"
+        xp_levels: 6
+      }
+      ]
+    },
+    {
+      id: "00000000000311F1"
+      title: "阶梯 III · 琥珀金库存"
+      subtitle: "64 锭电磁高导材料"
+      description: [
+        "建立琥珀金冶炼与充能专线，随时扩建模块化蓄电池塔。"
+      ]
+      x: 7.5d
+      y: 4.0d
+      dependencies: ["00000000000311F0"]
+      tasks: [
+      {
+        id: "0000000000031225"
+        type: "item"
+        item: "createaddition:electrum_ingot"
+        count: 64L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031226"
+        type: "random"
+        table_id: 196609L
+      }
+      {
+        id: "0000000000031227"
+        type: "xp_levels"
+        xp_levels: 7
+      }
+      ]
+    },
+    {
+      id: "00000000000311F2"
+      title: "阶梯 III · 超级经验金粒"
+      subtitle: "64 颗超级经验粒"
+      description: [
+        "配合附魔工业 2.3.1 的超级附魔与经验结晶，储备 64 颗超级经验粒，支撑全队高阶神装与传奇墨水。"
+      ]
+      x: 7.5d
+      y: 6.0d
+      dependencies: ["0000000000031191"]
+      tasks: [
+      {
+        id: "0000000000031228"
+        type: "item"
+        item: "create_enchantment_industry:super_experience_nugget"
+        count: 64L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031229"
+        type: "random"
+        table_id: 196610L
+      }
+      {
+        id: "000000000003122A"
+        type: "xp_levels"
+        xp_levels: 8
+      }
+      ]
+    },
+    {
+      id: "00000000000311F3"
+      title: "阶梯 III · 奥术精华反应釜"
+      subtitle: "64 份奥术精华批量提取"
+      description: [
+        "利用威士忌+经验母岩的超热炼金线或高阶战斗产线，批量获取 64 份奥术精华！"
+      ]
+      x: 7.5d
+      y: 8.0d
+      dependencies: ["000000000003119D"]
+      tasks: [
+      {
+        id: "000000000003122B"
+        type: "item"
+        item: "irons_spellbooks:arcane_essence"
+        count: 64L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003122C"
+        type: "random"
+        table_id: 65639L
+      }
+      {
+        id: "000000000003122D"
+        type: "xp_levels"
+        xp_levels: 8
+      }
+      ]
+    },
+    {
+      id: "00000000000311F4"
+      title: "阶梯 IV · 赛特斯水晶库"
+      subtitle: "256 颗赛特斯石英"
+      description: [
+        "晶体催生器阵列的吞吐量试金石：自动收获 256 颗赛特斯石英。"
+      ]
+      x: 10.0d
+      y: 0.0d
+      dependencies: ["00000000000311F1"]
+      tasks: [
+      {
+        id: "000000000003122E"
+        type: "item"
+        item: "ae2:certus_quartz_crystal"
+        count: 256L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003122F"
+        type: "random"
+        table_id: 65642L
+      }
+      {
+        id: "0000000000031230"
+        type: "xp_levels"
+        xp_levels: 7
+      }
+      ]
+    },
+    {
+      id: "00000000000311F5"
+      title: "阶梯 IV · 福鲁伊克斯结晶"
+      subtitle: "128 颗水池/搅拌混合晶体"
+      description: [
+        "用机械混合器或投入水池自动化产线量产 128 颗福鲁伊克斯水晶。"
+      ]
+      x: 10.0d
+      y: 2.0d
+      dependencies: ["00000000000311F4"]
+      tasks: [
+      {
+        id: "0000000000031231"
+        type: "item"
+        item: "ae2:fluix_crystal"
+        count: 128L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031232"
+        type: "random"
+        table_id: 65642L
+      }
+      {
+        id: "0000000000031233"
+        type: "xp_levels"
+        xp_levels: 7
+      }
+      ]
+    },
+    {
+      id: "00000000000311F6"
+      title: "阶梯 IV · 逻辑压印洪流"
+      subtitle: "64 个逻辑处理器"
+      description: [
+        "自动压印器闭环测试：交货 64 个逻辑处理器。"
+      ]
+      x: 10.0d
+      y: 4.0d
+      dependencies: ["00000000000311F5"]
+      tasks: [
+      {
+        id: "0000000000031234"
+        type: "item"
+        item: "ae2:logic_processor"
+        count: 64L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031235"
+        type: "random"
+        table_id: 196609L
+      }
+      ]
+    },
+    {
+      id: "00000000000311F7"
+      title: "阶梯 IV · 运算与工程并行"
+      subtitle: "各 64 个高阶处理器"
+      description: [
+        "钻石与赛特斯石英线全面打通：交货 64 个运算处理器与 64 个工程处理器！"
+      ]
+      x: 10.0d
+      y: 6.0d
+      dependencies: ["00000000000311F6"]
+      tasks: [
+      {
+        id: "0000000000031236"
+        type: "item"
+        item: "ae2:calculation_processor"
+        count: 64L
+      }
+      {
+        id: "0000000000031237"
+        type: "item"
+        item: "ae2:engineering_processor"
+        count: 64L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031238"
+        type: "random"
+        table_id: 65642L
+      }
+      {
+        id: "0000000000031239"
+        type: "xp_levels"
+        xp_levels: 8
+      }
+      ]
+    },
+    {
+      id: "00000000000311F8"
+      title: "阶梯 IV · 动能魔导核心批量线"
+      subtitle: "32 个自研终极工业触媒"
+      description: [
+        "把精密构件流水线、奥术精华与刷烈焰棒农场合流，批量热压 32 个【动能魔导核心】！"
+      ]
+      shape: "gear"
+      x: 10.0d
+      y: 8.0d
+      dependencies: ["00000000000311EC", "00000000000311F3"]
+      tasks: [
+      {
+        id: "000000000003123A"
+        type: "item"
+        item: "cogastral:kinetic_arcane_core"
+        count: 32L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003123B"
+        type: "random"
+        table_id: 65642L
+      }
+      {
+        id: "000000000003123C"
+        type: "xp_levels"
+        xp_levels: 10
+      }
+      ]
+    },
+    {
+      id: "00000000000311F9"
+      title: "阶梯 V · 自动甜点生产线"
+      subtitle: "256 个甜卷喂饱全服矿工"
+      description: [
+        "自动小麦磨面 + 刷奶牛注奶 + 自动烤炉，交货 256 个甜卷。"
+      ]
+      x: 12.5d
+      y: 0.0d
+      dependencies: ["00000000000311EF"]
+      tasks: [
+      {
+        id: "000000000003123D"
+        type: "item"
+        item: "create:sweet_roll"
+        count: 256L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003123E"
+        type: "random"
+        table_id: 131072L
+      }
+      {
+        id: "000000000003123F"
+        type: "xp_levels"
+        xp_levels: 6
+      }
+      ]
+    },
+    {
+      id: "00000000000311FA"
+      title: "阶梯 V · 千饺宴工程"
+      subtitle: "128 个饺子自动包制"
+      description: [
+        "把森罗厨房与机械动力切片机彻底连起来，交货 128 个饺子。"
+      ]
+      x: 12.5d
+      y: 2.0d
+      dependencies: ["00000000000311F9"]
+      tasks: [
+      {
+        id: "0000000000031240"
+        type: "item"
+        item: "kaleidoscope_cookery:dumpling"
+        count: 128L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031241"
+        type: "random"
+        table_id: 131072L
+      }
+      ]
+    },
+    {
+      id: "00000000000311FB"
+      title: "阶梯 V · 秘茶炼金桶装线"
+      subtitle: "64 盏高阶秘茶"
+      description: [
+        "茶园 + 奶油产线 + 奥术精华合流，批量产出 64 杯秘茶。"
+      ]
+      x: 12.5d
+      y: 4.0d
+      dependencies: ["00000000000311F3"]
+      tasks: [
+      {
+        id: "0000000000031242"
+        type: "item"
+        item: "kaleidoscope_cookery:mystery_tea"
+        count: 64L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031243"
+        type: "random"
+        table_id: 131072L
+      }
+      {
+        id: "0000000000031244"
+        type: "xp_levels"
+        xp_levels: 7
+      }
+      ]
+    },
+    {
+      id: "00000000000311FC"
+      title: "阶梯 V · 满汉全席星穹佛跳墙"
+      subtitle: "32 份最高阶星穹宴席"
+      description: [
+        "批量制作 32 份佛跳墙！这是只有农牧业、生物科技与奥术工业全线贯通才能达到的奢侈补给。"
+      ]
+      shape: "gear"
+      x: 12.5d
+      y: 6.0d
+      dependencies: ["00000000000311FA", "00000000000311FB", "000000000003119B"]
+      tasks: [
+      {
+        id: "0000000000031245"
+        type: "item"
+        item: "kaleidoscope_cookery:buddha_jumps_over_the_wall"
+        count: 32L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031246"
+        type: "random"
+        table_id: 65642L
+      }
+      {
+        id: "0000000000031247"
+        type: "xp_levels"
+        xp_levels: 10
+      }
+      ]
+    },
+    {
+      id: "00000000000311FD"
+      title: "重度机械症 · 终极毕业勋章"
+      subtitle: "全分支工业与星穹大一统！"
+      description: [
+        "向《齿轮与星穹》产线总验提交最后的星穹试炼信标与传奇墨水储备，证明你的工厂已抵达自动化巅峰！"
+        "恭喜通关全套重度机械症级工程挑战，祝你在星穹世界建造愉快！"
+      ]
+      shape: "gear"
+      size: 2.0d
+      x: 15.0d
+      y: 4.0d
+      dependencies: ["00000000000311F7", "00000000000311F8", "00000000000311FC"]
+      tasks: [
+      {
+        id: "0000000000031248"
+        type: "item"
+        item: "cogastral:astral_astrolabe"
+        count: 1L
+      }
+      {
+        id: "0000000000031249"
+        type: "item"
+        item: "cogastral:astral_trial_sigil"
+        count: 16L
+      }
+      {
+        id: "000000000003124A"
+        type: "item"
+        item: "irons_spellbooks:legendary_ink"
+        count: 16L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003124B"
+        type: "random"
+        table_id: 65642L
+      }
+      {
+        id: "000000000003124C"
+        type: "random"
+        table_id: 65642L
+      }
+      {
+        id: "000000000003124D"
+        type: "random"
+        table_id: 196609L
+      }
+      {
+        id: "000000000003124E"
+        type: "xp_levels"
+        xp_levels: 30
+      }
+      ]
+    }
+  ]
+}

@@ -81,7 +81,7 @@
   "ftbteams.not_officer": "%s 不是 %s 的管理员！",
   "ftbteams.out_of_lives": "你的队伍已没有剩余生命！无法邀请新成员！",
   "ftbteams.owner_cant_leave": "你必须先转让队伍所有权才能离开！",
-  "ftbteams.party_api_only": "在此整合包中无法直接创建队伍！",
+  "ftbteams.party_api_only": "在此整合包中无法直接创建队伍！\n%s",
   "ftbteams.party_full": "无法添加新玩家，你的队伍已满！最大人数为 %s 名成员",
   "ftbteams.player_already_in_party": "玩家 '%s' 已经在队伍中了！",
   "ftbteams.privacy_mode.allies": "盟友",

@@ -557,6 +557,299 @@
         description: "序章完成 · 齿轮时代的大门已经打开"
       }
       ]
+    },
+    {
+      id: "0000000000031012"
+      title: "连锁挖矿入门"
+      subtitle: "FTB Ultimine + 机械动力连锁"
+      description: [
+        "按住默认按键 [`]（波浪键）即可在饱食度充足时一键连锁挖矿或铺设方块。"
+        "配合 Create Ultimine 可在持有机械手工具/扳手时按规则挖掘整片矿脉。"
+      ]
+      x: 8.0d
+      y: 0.0d
+      dependencies: ["0000000000000101"]
+      tasks: [
+      {
+        id: "000000000003101B"
+        type: "checkmark"
+        title: "掌握连锁挖掘与多方块辅助"
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003101C"
+        type: "item"
+        item: "minecraft:iron_pickaxe"
+      }
+      {
+        id: "000000000003101D"
+        type: "xp_levels"
+        xp_levels: 2
+      }
+      ]
+    },
+    {
+      id: "0000000000031013"
+      title: "便携储能箱"
+      subtitle: "FXNT 机械储物箱起步"
+      description: [
+        "相比原版木箱，简单储物箱支持直接可视化数量与快速存取。"
+        "后期还能直接接入机械存储控制器组成大仓储。"
+      ]
+      x: 8.0d
+      y: 2.0d
+      dependencies: ["0000000000010005"]
+      tasks: [
+      {
+        id: "000000000003101E"
+        type: "item"
+        item: "fxntstorage:oak_simple_storage_box"
+        count: 2L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003101F"
+        type: "random"
+        table_id: 65636L
+      }
+      {
+        id: "0000000000031020"
+        type: "xp_levels"
+        xp_levels: 2
+      }
+      ]
+    },
+    {
+      id: "0000000000031014"
+      title: "第一轮水车"
+      subtitle: "256 SU 免费持续旋转动力"
+      description: [
+        "重度机械症第一定律：永远先建水车或风车，再考虑手工摇曲柄！"
+        "水流顺着水车叶片流过即可提供稳定基础应力。"
+      ]
+      x: 8.0d
+      y: 4.0d
+      dependencies: ["0000000000010002"]
+      tasks: [
+      {
+        id: "0000000000031021"
+        type: "item"
+        item: "create:water_wheel"
+        count: 2L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031022"
+        type: "item"
+        item: "create:cogwheel"
+        count: 8
+      }
+      {
+        id: "0000000000031023"
+        type: "item"
+        item: "create:shaft"
+        count: 8
+      }
+      ]
+    },
+    {
+      id: "0000000000031015"
+      title: "风力轴承"
+      subtitle: "高转速高应力风车塔"
+      description: [
+        "风车轴承配合羊毛/风帆（至少 8 格）即可启动。"
+        "每多 8 格风帆都会提升应力上限，早期轻松破千 SU。"
+      ]
+      x: 10.0d
+      y: 4.0d
+      dependencies: ["0000000000010002"]
+      tasks: [
+      {
+        id: "0000000000031024"
+        type: "item"
+        item: "create:windmill_bearing"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031025"
+        type: "item"
+        item: "minecraft:white_wool"
+        count: 16
+      }
+      {
+        id: "0000000000031026"
+        type: "xp_levels"
+        xp_levels: 3
+      }
+      ]
+    },
+    {
+      id: "0000000000031016"
+      title: "湿润农田与补种"
+      subtitle: "省心种田基础设施"
+      description: [
+        "本包内置自动补种（Replanting Crops）与湿润农田增强（Wet Farmland）：右键成熟作物即可收割并自动种下种子。"
+        "搭配农夫乐事与森罗物语茶饮能提供全阶段强力料理。"
+      ]
+      x: 8.0d
+      y: 6.0d
+      dependencies: ["000000000001000B"]
+      tasks: [
+      {
+        id: "0000000000031027"
+        type: "item"
+        item: "farmersdelight:rich_soil"
+        count: 4L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031028"
+        type: "random"
+        table_id: 65637L
+      }
+      {
+        id: "0000000000031029"
+        type: "xp_levels"
+        xp_levels: 2
+      }
+      ]
+    },
+    {
+      id: "0000000000031017"
+      title: "玫瑰石英打磨"
+      subtitle: "电子管与精密线的敲门砖"
+      description: [
+        "红石粉 + 下界石英合成玫瑰石英，再用砂纸打磨出磨制玫瑰石英。"
+        "这是合成电子管、机械手与黄铜时代一切智能元件的基础材料。"
+      ]
+      x: 10.0d
+      y: 2.0d
+      dependencies: ["0000000000010007"]
+      tasks: [
+      {
+        id: "000000000003102A"
+        type: "item"
+        item: "create:sand_paper"
+        count: 1L
+      }
+      {
+        id: "000000000003102B"
+        type: "item"
+        item: "create:rose_quartz"
+        count: 4L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000003102C"
+        type: "item"
+        item: "minecraft:quartz"
+        count: 8
+      }
+      {
+        id: "000000000003102D"
+        type: "xp_levels"
+        xp_levels: 3
+      }
+      ]
+    },
+    {
+      id: "0000000000031018"
+      title: "蓝图记录与极速大炮"
+      subtitle: "先存蓝图再批量复制工厂模块"
+      description: [
+        "用蓝图与鹅毛笔框选已经搭好的产线模块存为蓝图。"
+        "本包已内置极速蓝图大炮（CreateFastSchematicCannon），只需普通火药就能瞬间建造！"
+      ]
+      x: 10.0d
+      y: 0.0d
+      dependencies: ["0000000000010002"]
+      tasks: [
+      {
+        id: "000000000003102E"
+        type: "item"
+        item: "create:empty_schematic"
+        count: 1L
+      }
+      {
+        id: "000000000003102F"
+        type: "item"
+        item: "create:schematic_and_quill"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031030"
+        type: "item"
+        item: "minecraft:gunpowder"
+        count: 16
+      }
+      ]
+    },
+    {
+      id: "0000000000031019"
+      title: "第一批安山备货"
+      subtitle: "告别单件手搓 · 进入产线思维"
+      description: [
+        "在正式迈入第一章之前，请囤积一组安山合金与铁锭，准备搭建你的第一条自动化铁矿/木材产线。"
+      ]
+      x: 8.0d
+      y: 8.0d
+      dependencies: ["000000000001000C"]
+      tasks: [
+      {
+        id: "0000000000031031"
+        type: "item"
+        item: "create:andesite_alloy"
+        count: 64L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031032"
+        type: "random"
+        table_id: 65638L
+      }
+      {
+        id: "0000000000031033"
+        type: "xp_levels"
+        xp_levels: 4
+      }
+      ]
+    },
+    {
+      id: "000000000003101A"
+      title: "地牢独立战利品守则"
+      subtitle: "多人联机不抢箱子"
+      description: [
+        "全包地牢/村庄宝箱均由 Lootr 接管：每位玩家打开同一只宝箱都会生成各自独立的战利品。"
+        "放心组队下本，不用担心队友把神化宝石摸空。"
+      ]
+      x: 10.0d
+      y: 6.0d
+      dependencies: ["0000000000010008"]
+      tasks: [
+      {
+        id: "0000000000031034"
+        type: "checkmark"
+        title: "确认多人战利品独立机制"
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000031035"
+        type: "item"
+        item: "minecraft:emerald"
+        count: 4
+      }
+      ]
     }
   ]
 }
