@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "1.0.6",
+  "versionId": "1.0.7",
   "name": "齿轮与星穹 (Cog & Astral)",
   "summary": "以机械动力为工业心脏，以奇幻魔法、神兵探险与多阶段 Boss 战为星穹羽翼的多人联机整合包。",
   "files": [
@@ -844,6 +844,36 @@
         "https://cdn.modrinth.com/data/NNAgCjsB/versions/pp9lpd91/entityculling-neoforge-1.12.3-mc1.21.1.jar"
       ],
       "fileSize": 1526850
+    },
+    {
+      "path": "mods/NeoForgeGGTU-1.2.4+mc1.21.1.jar",
+      "hashes": {
+        "sha1": "c7f04207659ab1a313df7a4204b9e1555eb1c85b",
+        "sha512": "1644c649574117f64ad2e4a5209351b0e5025c2dc8a060e45e96cea0460688152f30da44226c27c0e40da4d63452007c25446d32f35403645e28ff2ac1d218b6"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/yUGpMO4t/versions/uDBJlPvC/NeoForgeGGTU-1.2.4%2Bmc1.21.1.jar"
+      ],
+      "fileSize": 3023444
+    },
+    {
+      "path": "mods/reflex-neoforge-1.1.6+1.21.1.jar",
+      "hashes": {
+        "sha1": "14352ed6989d2b0145181765a3cc94098435972b",
+        "sha512": "0e30ebdc6fd8c8b90942c4250bc6ff15386176b56183c3d24c48ae761452070c145f879de0c06831ef3923079193b19d06daafa41f588457d7aecfa421c42046"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/WTVzusYD/versions/yHFZo7nz/reflex-neoforge-1.1.6%2B1.21.1.jar"
+      ],
+      "fileSize": 43484
     },
     {
       "path": "mods/colorwheel-neoforge-1.3.3+mc1.21.1.jar",
