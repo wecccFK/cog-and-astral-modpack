@@ -4,7 +4,7 @@ license="MIT"
 
 [[mods]]
 modId="cogastral"
-version="1.0.4"
+version="1.0.5"
 displayName="Cog & Astral Core"
 description='''
 《齿轮与星穹》自研核心模组：四相星象周期（急迫/回复/幸运/力量）、星象罗盘、动能魔导核心与星穹试炼信标。
