@@ -2,5 +2,15 @@
   "itemGroup.cogastral": "齿轮与星穹 · 核心",
   "item.cogastral.astral_astrolabe": "星象罗盘",
   "item.cogastral.astral_trial_sigil": "星穹试炼信标",
-  "item.cogastral.kinetic_arcane_core": "动能魔导核心"
+  "item.cogastral.kinetic_arcane_core": "动能魔导核心",
+  "phase.cogastral.cog_crescent": "齿轮新月",
+  "phase.cogastral.cog_crescent.effect": "急迫 I · 挖掘与建造提速",
+  "phase.cogastral.sky_quarter": "苍穹弦月",
+  "phase.cogastral.sky_quarter.effect": "回复 I · 奥术共鸣续航",
+  "phase.cogastral.astral_full": "星穹满月",
+  "phase.cogastral.astral_full.effect": "幸运 I · 战利品共鸣",
+  "phase.cogastral.deep_dark": "深空晦夜",
+  "phase.cogastral.deep_dark.effect": "力量 I · 灾变试炼",
+  "message.cogastral.astrolabe.phase": "当前星象：%s（%s）",
+  "message.cogastral.sigil.summon": "星穹试炼降临！三只持剑僵尸已被唤醒，击败它们必掉绿宝石。"
 }

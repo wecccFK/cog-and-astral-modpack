@@ -1,23 +1,689 @@
 {
   id: "0000000000000500"
-  group: ""
+  group: "00000000000000F1"
   order_index: 4
   filename: "04_astral_finale"
   title: "第四章 · 星穹终局"
-  icon: "cataclysm:the_incinerator"
+  subtitle: [
+    "融合机械与奥术，挑战灾厄首领"
+  ]
+  icon: { id: "cataclysm:the_incinerator" }
   default_quest_shape: "octagon"
   quests: [
     {
       id: "0000000000000501"
-      title: "炎魔与星穹终战"
-      subtitle: "集结小队讨伐《灾变》多阶段终极 Boss"
+      title: "星穹试炼的召唤"
+      subtitle: "终局的钥匙"
       x: 0.0d
       y: 0.0d
-      tasks: [{
+      tasks: [
+      {
         id: "0000000000000502"
         type: "item"
+        title: "星穹试炼印记"
         item: "cogastral:astral_trial_sigil"
-      }]
+        count: 1L
+      }
+      ]
+    },
+    {
+      id: "000000000001003C"
+      title: "星辉核心"
+      subtitle: "机械与奥术的融合"
+      x: 0.0d
+      y: 2.0d
+      dependencies: ["0000000000000501"]
+      tasks: [
+      {
+        id: "000000000001014C"
+        type: "item"
+        title: "动能奥术核心"
+        item: "cogastral:kinetic_arcane_core"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000001014D"
+        type: "item"
+        item: "create:refined_radiance"
+        count: 4
+      },
+      {
+        id: "000000000001014E"
+        type: "xp_levels"
+        xp_levels: 8
+      }
+      ]
+    },
+    {
+      id: "000000000001003D"
+      title: "精密机械的极致"
+      subtitle: "后期工厂的核心零件"
+      x: 2.0d
+      y: 2.0d
+      dependencies: ["0000000000000501"]
+      tasks: [
+      {
+        id: "000000000001014F"
+        type: "item"
+        title: "精密构件 x32"
+        item: "create:precision_mechanism"
+        count: 32L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010150"
+        type: "item"
+        item: "create:shadow_steel"
+        count: 4
+      },
+      {
+        id: "0000000000010151"
+        type: "xp_levels"
+        xp_levels: 8
+      }
+      ]
+    },
+    {
+      id: "000000000001003E"
+      title: "龙息与虚空"
+      subtitle: "末地材料"
+      x: 4.0d
+      y: 2.0d
+      dependencies: ["0000000000000501"]
+      tasks: [
+      {
+        id: "0000000000010152"
+        type: "item"
+        title: "龙皮 x4"
+        item: "irons_spellbooks:dragonskin"
+        count: 4L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010153"
+        type: "item"
+        item: "irons_spellbooks:legendary_ink"
+        count: 1
+      },
+      {
+        id: "0000000000010154"
+        type: "xp_levels"
+        xp_levels: 8
+      }
+      ]
+    },
+    {
+      id: "000000000001003F"
+      title: "星穹结晶"
+      subtitle: "星辉凝聚"
+      x: 6.0d
+      y: 2.0d
+      dependencies: ["0000000000000501"]
+      tasks: [
+      {
+        id: "0000000000010155"
+        type: "item"
+        title: "发光水晶碎片 x16"
+        item: "apotheosis:luminous_crystal_shard"
+        count: 16L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010156"
+        type: "item"
+        item: "apotheosis:godforged_pearl"
+        count: 1
+      },
+      {
+        id: "0000000000010157"
+        type: "xp_levels"
+        xp_levels: 8
+      }
+      ]
+    },
+    {
+      id: "0000000000010040"
+      title: "自动化帝国"
+      subtitle: "终极工厂"
+      x: 0.0d
+      y: 4.0d
+      dependencies: ["000000000001003C"]
+      tasks: [
+      {
+        id: "0000000000010158"
+        type: "item"
+        title: "机械合成器 x16"
+        item: "create:mechanical_crafter"
+        count: 16L
+      },
+      {
+        id: "0000000000010159"
+        type: "item"
+        title: "库存报价机"
+        item: "create:stock_ticker"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000001015A"
+        type: "random"
+        table_id: 65642L
+      },
+      {
+        id: "000000000001015B"
+        type: "xp_levels"
+        xp_levels: 10
+      }
+      ]
+    },
+    {
+      id: "0000000000010041"
+      title: "AE2 网络"
+      subtitle: "Applied Energistics 2"
+      x: 2.0d
+      y: 4.0d
+      dependencies: ["000000000001003D"]
+      tasks: [
+      {
+        id: "000000000001015C"
+        type: "item"
+        title: "ME 控制器"
+        item: "ae2:controller"
+        count: 1L
+      },
+      {
+        id: "000000000001015D"
+        type: "item"
+        title: "1k 合成存储"
+        item: "ae2:1k_crafting_storage"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000001015E"
+        type: "random"
+        table_id: 65642L
+      },
+      {
+        id: "000000000001015F"
+        type: "xp_levels"
+        xp_levels: 10
+      }
+      ]
+    },
+    {
+      id: "0000000000010042"
+      title: "传奇法术"
+      subtitle: "法术的顶点"
+      x: 4.0d
+      y: 4.0d
+      dependencies: ["000000000001003E"]
+      tasks: [
+      {
+        id: "0000000000010160"
+        type: "item"
+        title: "下界合金法术书"
+        item: "irons_spellbooks:netherite_spell_book"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010161"
+        type: "item"
+        item: "irons_spellbooks:divine_soulshard"
+        count: 2
+      },
+      {
+        id: "0000000000010162"
+        type: "xp_levels"
+        xp_levels: 10
+      }
+      ]
+    },
+    {
+      id: "0000000000010043"
+      title: "神铸装备"
+      subtitle: "Apotheosis 终极强化"
+      x: 6.0d
+      y: 4.0d
+      dependencies: ["000000000001003F"]
+      tasks: [
+      {
+        id: "0000000000010163"
+        type: "item"
+        title: "强化印记"
+        item: "apotheosis:sigil_of_enhancement"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010164"
+        type: "random"
+        table_id: 65642L
+      },
+      {
+        id: "0000000000010165"
+        type: "xp_levels"
+        xp_levels: 10
+      }
+      ]
+    },
+    {
+      id: "0000000000010044"
+      title: "末地远征"
+      subtitle: "最后的维度"
+      x: 0.0d
+      y: 6.0d
+      dependencies: ["0000000000010040"]
+      tasks: [
+      {
+        id: "0000000000010166"
+        type: "dimension"
+        title: "进入末地"
+        dimension: "minecraft:the_end"
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010167"
+        type: "random"
+        table_id: 65641L
+      },
+      {
+        id: "0000000000010168"
+        type: "xp_levels"
+        xp_levels: 12
+      }
+      ]
+    },
+    {
+      id: "0000000000010045"
+      title: "空间存储"
+      subtitle: "空间 IO"
+      x: 2.0d
+      y: 6.0d
+      dependencies: ["0000000000010041"]
+      tasks: [
+      {
+        id: "0000000000010169"
+        type: "item"
+        title: "空间塔 x4"
+        item: "ae2:spatial_pylon"
+        count: 4L
+      },
+      {
+        id: "000000000001016A"
+        type: "item"
+        title: "空间 IO 端口"
+        item: "ae2:spatial_io_port"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000001016B"
+        type: "random"
+        table_id: 65642L
+      },
+      {
+        id: "000000000001016C"
+        type: "xp_levels"
+        xp_levels: 12
+      }
+      ]
+    },
+    {
+      id: "0000000000010046"
+      title: "死灵之王"
+      subtitle: "地下墓穴首领"
+      x: 4.0d
+      y: 6.0d
+      dependencies: ["0000000000010042"]
+      tasks: [
+      {
+        id: "000000000001016D"
+        type: "kill"
+        title: "击败死灵之王"
+        entity: "irons_spellbooks:dead_king"
+        value: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000001016E"
+        type: "random"
+        table_id: 65642L
+      },
+      {
+        id: "000000000001016F"
+        type: "xp_levels"
+        xp_levels: 12
+      }
+      ]
+    },
+    {
+      id: "0000000000010047"
+      title: "星穹试炼"
+      subtitle: "集齐试炼印记"
+      x: 6.0d
+      y: 6.0d
+      dependencies: ["0000000000010043"]
+      tasks: [
+      {
+        id: "0000000000010170"
+        type: "item"
+        title: "星穹试炼印记 x4"
+        item: "cogastral:astral_trial_sigil"
+        count: 4L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010171"
+        type: "random"
+        table_id: 65642L
+      },
+      {
+        id: "0000000000010172"
+        type: "xp_levels"
+        xp_levels: 12
+      }
+      ]
+    },
+    {
+      id: "0000000000010048"
+      title: "量子网络"
+      subtitle: "跨维度网络"
+      x: 2.0d
+      y: 8.0d
+      dependencies: ["0000000000010045"]
+      tasks: [
+      {
+        id: "0000000000010173"
+        type: "item"
+        title: "量子环"
+        item: "ae2:quantum_ring"
+        count: 1L
+      },
+      {
+        id: "0000000000010174"
+        type: "item"
+        title: "量子链接"
+        item: "ae2:quantum_link"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010175"
+        type: "random"
+        table_id: 65642L
+      },
+      {
+        id: "0000000000010176"
+        type: "xp_levels"
+        xp_levels: 12
+      }
+      ]
+    },
+    {
+      id: "0000000000010049"
+      title: "物质湮灭"
+      subtitle: "AE2 终极武器"
+      x: 0.0d
+      y: 8.0d
+      dependencies: ["0000000000010044"]
+      tasks: [
+      {
+        id: "0000000000010177"
+        type: "item"
+        title: "物质炮"
+        item: "ae2:matter_cannon"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010178"
+        type: "random"
+        table_id: 65642L
+      },
+      {
+        id: "0000000000010179"
+        type: "xp_levels"
+        xp_levels: 12
+      }
+      ]
+    },
+    {
+      id: "000000000001004A"
+      title: "星穹终局"
+      subtitle: "第四章终章"
+      description: [
+        "你走完了整条道路。"
+        "但支线与灾厄首领仍在等待。"
+      ]
+      x: 3.0d
+      y: 10.0d
+      shape: "octagon"
+      size: 1.6d
+      dependencies: ["0000000000010046", "0000000000010047", "0000000000010048", "0000000000010049", "000000000002006C"]
+      tasks: [
+      {
+        id: "000000000001017A"
+        type: "checkmark"
+        title: "确认你已抵达这个世界的尽头"
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000001017B"
+        type: "gamestage"
+        stage: "cogastral_tier_4"
+      },
+      {
+        id: "000000000001017C"
+        type: "choice"
+        table_id: 65643L
+      },
+      {
+        id: "000000000001017D"
+        type: "xp_levels"
+        xp_levels: 15
+      },
+      {
+        id: "000000000001017E"
+        type: "toast"
+        description: "终章完成 · 齿轮与星穹，因你而转动"
+      }
+      ]
+    },
+    {
+      id: "000000000001004B"
+      title: "利维坦"
+      subtitle: "可选 · 灾厄首领"
+      x: 0.0d
+      y: 12.0d
+      optional: true
+      tasks: [
+      {
+        id: "000000000001017F"
+        type: "advancement"
+        title: "击败利维坦"
+        advancement: "cataclysm:kill_leviathan"
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010180"
+        type: "random"
+        table_id: 65642L
+      },
+      {
+        id: "0000000000010181"
+        type: "xp_levels"
+        xp_levels: 15
+      }
+      ]
+    },
+    {
+      id: "000000000001004C"
+      title: "焚世者"
+      subtitle: "可选 · 灾厄首领"
+      x: 2.0d
+      y: 12.0d
+      optional: true
+      tasks: [
+      {
+        id: "0000000000010182"
+        type: "advancement"
+        title: "击败焚世者"
+        advancement: "cataclysm:kill_ignis"
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010183"
+        type: "random"
+        table_id: 65642L
+      },
+      {
+        id: "0000000000010184"
+        type: "xp_levels"
+        xp_levels: 15
+      }
+      ]
+    },
+    {
+      id: "000000000001004D"
+      title: "末影守卫"
+      subtitle: "可选 · 灾厄首领"
+      x: 4.0d
+      y: 12.0d
+      optional: true
+      tasks: [
+      {
+        id: "0000000000010185"
+        type: "advancement"
+        title: "击败末影守卫"
+        advancement: "cataclysm:kill_ender_guardian"
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010186"
+        type: "random"
+        table_id: 65642L
+      },
+      {
+        id: "0000000000010187"
+        type: "xp_levels"
+        xp_levels: 15
+      }
+      ]
+    },
+    {
+      id: "000000000001004E"
+      title: "哈宾格"
+      subtitle: "可选 · 灾厄首领"
+      x: 6.0d
+      y: 12.0d
+      optional: true
+      tasks: [
+      {
+        id: "0000000000010188"
+        type: "advancement"
+        title: "击败哈宾格"
+        advancement: "cataclysm:kill_harbinger"
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010189"
+        type: "random"
+        table_id: 65642L
+      },
+      {
+        id: "000000000001018A"
+        type: "xp_levels"
+        xp_levels: 15
+      }
+      ]
+    },
+    {
+      id: "000000000001004F"
+      title: "灾厄全制霸"
+      subtitle: "可选 · 终极挑战"
+      x: 3.0d
+      y: 14.0d
+      optional: true
+      tasks: [
+      {
+        id: "000000000001018B"
+        type: "advancement"
+        title: "击败全部灾厄首领"
+        advancement: "cataclysm:kill_all_bosses"
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000001018C"
+        type: "random"
+        table_id: 65642L
+      },
+      {
+        id: "000000000001018D"
+        type: "xp_levels"
+        xp_levels: 20
+      },
+      {
+        id: "000000000001018E"
+        type: "toast"
+        description: "你已击败 L_Ender's Cataclysm 的全部首领"
+      }
+      ]
+    },
+    {
+      id: "000000000002006C"
+      title: "星穹宴席"
+      subtitle: "农村线为 Boss 战供能"
+      description: [
+        "红烧牛肉 + 东坡肉 + 超级黄油 + 奥术精华，热压成型。"
+        "完成本任务后，星穹终局才会解锁。"
+      ]
+      x: 8.0d
+      y: 10.0d
+      dependencies: ["0000000000010043", "0000000000020044"]
+      tasks: [
+      {
+        id: "000000000002006D"
+        type: "item"
+        title: "buddha jumps over the wall"
+        item: "kaleidoscope_cookery:buddha_jumps_over_the_wall"
+        count: 2L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000002006E"
+        type: "random"
+        table_id: 65641L
+      }
+      {
+        id: "000000000002006F"
+        type: "xp_levels"
+        xp_levels: 15
+      }
+      ]
     }
   ]
 }

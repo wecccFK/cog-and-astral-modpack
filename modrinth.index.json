@@ -1429,6 +1429,276 @@
         "https://cdn.modrinth.com/data/IYY9Siz8/versions/n6UM6TcS/jamlib-neoforge-1.3.6%2B1.21.1.jar"
       ],
       "fileSize": 188553
+    },
+    {
+      "path": "mods/CreateFastSchematicCannon-2.6.3-neoforge-1.21.1.jar",
+      "hashes": {
+        "sha1": "3ce89f90d1733c4a93044ef875b3f57534556ab2",
+        "sha512": "29ec5ac1ff930dc1a90822668baf13a0afdfbad569e76f3df32138d64297da918663c1f6e0d6d3abd4a6eeebc5178b1c7f1c39b0c80d3a1c942e84d27a6ee0b2"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/DebMSCVn/versions/tzDRdHwO/CreateFastSchematicCannon-2.6.3-neoforge-1.21.1.jar"
+      ],
+      "fileSize": 80568
+    },
+    {
+      "path": "mods/collective-1.21.1-8.88.jar",
+      "hashes": {
+        "sha1": "5cd4ac6351641a06f70190af91c3d55a0f946c2a",
+        "sha512": "8be9df9717972973dbb1e70701b747067ca028094050f756c749d86f6da2f4befbb0dbdd8d3cfc6699d7f4a35f4018fcc03e9f7b571cb9e6196baf4d6f88fefa"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/e0M1UDsY/versions/MOZ0Ulou/collective-1.21.1-8.88.jar"
+      ],
+      "fileSize": 1634642
+    },
+    {
+      "path": "mods/create_biotech-1.21.1-2.0.1.jar",
+      "hashes": {
+        "sha1": "332e9c1a7e44167ae4474b3b2f22b99aa8a1d45f",
+        "sha512": "3611fa86bb811b86a123a85cac3d7b76b6fb2403cd7cd4d2ccad69bdb4142af486537fbc6b4d343d41456c17122b6ea999f962b428123d703eb1ec1020e47af5"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/UW0IjVT0/versions/trH2kDWS/create_biotech-1.21.1-2.0.1.jar"
+      ],
+      "fileSize": 8875560
+    },
+    {
+      "path": "mods/create_egg_production-1.1.0.jar",
+      "hashes": {
+        "sha1": "8592263b563830c1706c03d6ec0121f9a05eb757",
+        "sha512": "02921508a71d3c2a0dbc2cfb60495483bf07bd0c4eaea836fc6a863f1f8ce2bbcc6033e843de319a3205835f0855a36d2c8f4184e4d00bd038d1dcef89cb8e19"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/cVconmno/versions/ix0sktZJ/create_egg_production-1.1.0.jar"
+      ],
+      "fileSize": 248166
+    },
+    {
+      "path": "mods/create_power_loader-2.0.5-mc1.21.1.jar",
+      "hashes": {
+        "sha1": "5bd3ecef6fc66985e6fdf416706c98fb774ba03d",
+        "sha512": "e4f06cfe79eafa538a2edf45d0b173051475f2a20d6c2352668f6980f4433078f2cdd8ffdd047984c30dfd903142ea37eadde48ff71a3892f18154662f20eb57"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/wPQ6GgFE/versions/3Y4r0ItR/create_power_loader-2.0.5-mc1.21.1.jar"
+      ],
+      "fileSize": 442369
+    },
+    {
+      "path": "mods/create_ultimate_factory-2.2.4-neoforge-1.21.1.jar",
+      "hashes": {
+        "sha1": "ed0ff71df9bfe3b66b97c51a2834031084300a65",
+        "sha512": "2a1d1e6e27aa0744d131ad12dcc4e3bcae2d5d10c620cc566cb0300c63a66bced1c55be0b636998f3773e3a7b384e74ef06395ec7ee6a90649f7702c9a893b0d"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/N9QToVpw/versions/AEMRNsNS/create_ultimate_factory-2.2.4-neoforge-1.21.1.jar"
+      ],
+      "fileSize": 235239
+    },
+    {
+      "path": "mods/createimp-1.4.5.jar",
+      "hashes": {
+        "sha1": "3beb134dbda5dde49efb0c9726f5ea2fe4edc413",
+        "sha512": "b7935e685fa406806000a8d339de4c997392bc62ecd0b4de26972700cc11a523689474450674dbeb20df2276954b7d519267981a25ed7ea40698f752b6ad6924"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/3xu2jXe8/versions/FuuyiFIm/createimp-1.4.5.jar"
+      ],
+      "fileSize": 1610435
+    },
+    {
+      "path": "mods/createliquidfuel-3.0.0-1.21.1.jar",
+      "hashes": {
+        "sha1": "c061215a48f76d909675894aab165f1261267ab2",
+        "sha512": "3925e0f7e7b883d719c12c2cdd409fa954fbd53cbb63295764fdf06d57f63553b5dd99f94ae69b071a2aa17fb5bff53817e3394191d8933f7916220861e1bc76"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/sH9tXU9f/versions/rLn2bDVE/createliquidfuel-3.0.0-1.21.1.jar"
+      ],
+      "fileSize": 21815
+    },
+    {
+      "path": "mods/createultimine-1.21.1-neoforge-1.4.0.jar",
+      "hashes": {
+        "sha1": "a7e4d9035a4b67d842a4fc8e548575cf10c29933",
+        "sha512": "9b168a11e5f766cebe2fe94c1ea15015fb40d7d5d12e464a7a60293dd9453b3b8c0092b74597c9b367ff6d8b4df65896f1c1da91baf0be43f49dc4b28fb1ade4"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/vUE54e5E/versions/wsQ3jCm7/createultimine-1.21.1-neoforge-1.4.0.jar"
+      ],
+      "fileSize": 111560
+    },
+    {
+      "path": "mods/fluidlogistics-1.3.3-mc1.21.1.jar",
+      "hashes": {
+        "sha1": "38a48c007e3c57ef9348e2d0ae66c89801633e2f",
+        "sha512": "c85eb204aea5820ec1d0ac0c5c987eb3d5d3be98583f3e8337b513908ea22897e176b7fbfd690e441b85e6fabe1d323f7e4b017d3bc85fd6cbfcbf0bf70e4271"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/g4AWLVIr/versions/OrnAMJBN/fluidlogistics-1.3.3-mc1.21.1.jar"
+      ],
+      "fileSize": 2843195
+    },
+    {
+      "path": "mods/fxntstorage-1.3.9+mc-1.21.1-neoforge.jar",
+      "hashes": {
+        "sha1": "e1740e9387f1514b98cf729f559065f18b1a66b2",
+        "sha512": "98230e2425cab13b00db96c05687969939de79e9203a0e33e7b8fe9b0577dd9e90e97dbc9e6b4d2269e46c33bda517e00feac9f60d1eda71f69a7b85a1cd89fc"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/h6BAXuvn/versions/6LuJGX9g/fxntstorage-1.3.9%2Bmc-1.21.1-neoforge.jar"
+      ],
+      "fileSize": 1772245
+    },
+    {
+      "path": "mods/replantingcrops-1.21.1-5.7.jar",
+      "hashes": {
+        "sha1": "2e8d1e92d37b7ce220ebd0e7e89519592a9b1052",
+        "sha512": "2ccc75f37647fd562312d75ba122d6f055f6c1e6d9ab4f1f4a748a59ed5087ae4b190e778e0e7ae0f8c9f3b3df45cc4bf0f78f3c37ca04fd8027d13e92490bdd"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/EXzIPtJo/versions/6fQWc8Vy/replantingcrops-1.21.1-5.7.jar"
+      ],
+      "fileSize": 43215
+    },
+    {
+      "path": "mods/trading_floor-3.0.16.jar",
+      "hashes": {
+        "sha1": "7be6d8b24f3120fa6a2520c32a2e6c8c4254322c",
+        "sha512": "6eaf42758446093c1923a9c325b955f7ec38933bc0b271559547b73b7dc9950e47a8256ca6f9baf13389ccc349da05a9e32d0f77e71a5f5b2c37080f3773148f"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/WROfLLvn/versions/K3nIvcWT/trading_floor-3.0.16.jar"
+      ],
+      "fileSize": 214343
+    },
+    {
+      "path": "mods/wetfarmland-neoforge-1.21.1-1.0.0.jar",
+      "hashes": {
+        "sha1": "130d26779671dcc8402b0081e282e4b259cf89f4",
+        "sha512": "5a1221e368da1ec79fb775ea6ccafa8fb755de85c622c28b84fcb410244e757880e2664eccbb52a5a7a6203bbadd92adcb4af284545c1ccef2b8982a1a5e23c4"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/SyM3T6d5/versions/I9nWrNsc/wetfarmland-neoforge-1.21.1-1.0.0.jar"
+      ],
+      "fileSize": 273066
+    },
+    {
+      "path": "mods/kaleidoscopecookery-1.7.0-neoforge+mc1.21.1.jar",
+      "hashes": {
+        "sha1": "e2ae2226f5fc0e79d48448ee6d77eeaf8714deb3",
+        "sha512": "426dcca05c564c1235caf90382222d76bedfe82bc788ac744b16025808d8192899f9b33db1425b5e083c73851428edd7ed02a3212f687c7f309f0a2ce56ea2cf"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/v17FatAc/versions/COtTVhOl/kaleidoscopecookery-1.7.0-neoforge%2Bmc1.21.1.jar"
+      ],
+      "fileSize": 3696498
+    },
+    {
+      "path": "mods/kaleidoscopetavern-1.2.0-neoforge+mc1.21.1.jar",
+      "hashes": {
+        "sha1": "bf026cb97921749adf6155181d2f9639d37a7261",
+        "sha512": "2481f11727ee303004d2e849739651f63bc28493a79d2e6a784f45632fc92e27ce4a43cc3b08b71740aa1f2a1879c15cc097c65d7a95d9d642c4a9958df6c473"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/r9RZvhiJ/versions/W9ILsQt7/kaleidoscopetavern-1.2.0-neoforge%2Bmc1.21.1.jar"
+      ],
+      "fileSize": 1708047
+    },
+    {
+      "path": "mods/kaleidoscopecookery_automation-1.0.2.jar",
+      "hashes": {
+        "sha1": "b85dba8abd2170d87f60d9eddd872e597ab54d05",
+        "sha512": "56feac3faaa85a5ed3ee89276f3768dab563b4f43553a4938054e6fde2a35606486999017079b0fbcdc0732fc5e0b43f219957f04f4bd60a49bf4d7f99568a7e"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/7KEJ7Rz9/versions/IqWk9J0n/kaleidoscopecookery_automation-1.0.2.jar"
+      ],
+      "fileSize": 105057
+    },
+    {
+      "path": "mods/creategearsandtavern-1.2.0-1.21.1.jar",
+      "hashes": {
+        "sha1": "bbd58dae03d8d26205950a5982853900c87c0625",
+        "sha512": "00f62226a3e78ce82f5ed3900ff38c05eb1f43788799d56146c29c5a309b5c19ed7fbb09c5a5338498fbfa62a388f3cdc5d55800da92ac46279590f116b240df"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/ZjAeukl9/versions/2fjPxg1H/creategearsandtavern-1.2.0-1.21.1.jar"
+      ],
+      "fileSize": 160470
     }
   ],
   "dependencies": {

@@ -1,0 +1,58 @@
+{
+  id: "0000000000010065"
+  order_index: 1
+  loot_size: 2
+  empty_weight: 0.0f
+  hide_tooltip: false
+  use_title: false
+  rewards: [
+    {
+      id: "00000000000101D2"
+      item: "farmersdelight:beef_stew"
+      count: 2
+      weight: 8.0f
+    },
+    {
+      id: "00000000000101D3"
+      item: "farmersdelight:vegetable_soup"
+      count: 2
+      weight: 8.0f
+    },
+    {
+      id: "00000000000101D4"
+      item: "farmersdelight:chicken_soup"
+      count: 2
+      weight: 8.0f
+    },
+    {
+      id: "00000000000101D5"
+      item: "farmersdelight:fried_egg"
+      count: 4
+      weight: 6.0f
+    },
+    {
+      id: "00000000000101D6"
+      item: "farmersdelight:roast_chicken"
+      count: 2
+      weight: 5.0f
+    },
+    {
+      id: "00000000000101D7"
+      item: "farmersdelight:hamburger"
+      count: 2
+      weight: 5.0f
+    },
+    {
+      id: "00000000000101D8"
+      item: "minecraft:golden_carrot"
+      count: 4
+      weight: 6.0f
+    },
+    {
+      id: "00000000000101D9"
+      item: "minecraft:baked_potato"
+      count: 8
+      weight: 6.0f
+    }
+  ]
+}

@@ -68,11 +68,21 @@ ServerEvents.recipes(event => {
 
   // 5. 星穹试炼信标：工业级补给合成灾变 Boss 召唤/定位信物辅助件
   create.compacting('cogastral:astral_trial_sigil', [
-    '4x create:sturdy_sheet',
-    '2x irons_spellbooks:arcane_essence',
-    '2x apotheosis:gem_dust',
+    '2x create:sturdy_sheet',
+    'irons_spellbooks:arcane_essence',
+    'apotheosis:gem_dust',
+    'cogastral:kinetic_arcane_core',
     'minecraft:ender_pearl'
   ])
     .heated()
     .id('cogastral:compacting_trial_sigil');
+
+  // 6. 动能魔导核心：精密部件 + 奥术精华 + 烈焰棒热压成型（试炼信标与星象罗盘线的工业催化剂）
+  create.compacting('cogastral:kinetic_arcane_core', [
+    '2x create:precision_mechanism',
+    'irons_spellbooks:arcane_essence',
+    'minecraft:blaze_rod'
+  ])
+    .heated()
+    .id('cogastral:compacting_kinetic_arcane_core');
 });

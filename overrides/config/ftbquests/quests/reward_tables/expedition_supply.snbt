@@ -1,0 +1,58 @@
+{
+  id: "0000000000010068"
+  order_index: 4
+  loot_size: 2
+  empty_weight: 0.0f
+  hide_tooltip: false
+  use_title: false
+  rewards: [
+    {
+      id: "00000000000101E9"
+      item: "waystones:blank_scroll"
+      count: 1
+      weight: 6.0f
+    },
+    {
+      id: "00000000000101EA"
+      item: "waystones:return_scroll"
+      count: 1
+      weight: 6.0f
+    },
+    {
+      id: "00000000000101EB"
+      item: "minecraft:ender_pearl"
+      count: 2
+      weight: 5.0f
+    },
+    {
+      id: "00000000000101EC"
+      item: "minecraft:gold_ingot"
+      count: 4
+      weight: 8.0f
+    },
+    {
+      id: "00000000000101ED"
+      item: "minecraft:torch"
+      count: 32
+      weight: 9.0f
+    },
+    {
+      id: "00000000000101EE"
+      item: "minecraft:bread"
+      count: 8
+      weight: 9.0f
+    },
+    {
+      id: "00000000000101EF"
+      item: "minecraft:cooked_beef"
+      count: 8
+      weight: 8.0f
+    },
+    {
+      id: "00000000000101F0"
+      item: "apotheosis:gem_dust"
+      count: 4
+      weight: 5.0f
+    }
+  ]
+}

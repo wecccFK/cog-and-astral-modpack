@@ -1,23 +1,592 @@
 {
   id: "0000000000000400"
-  group: ""
+  group: "00000000000000F1"
   order_index: 3
   filename: "03_expedition"
   title: "第三章 · 秘境远征"
-  icon: "apotheosis:reforging_table"
+  subtitle: [
+    "Apotheosis 强化、地下城、下界与灾厄结构"
+  ]
+  icon: { id: "apotheosis:reforging_table" }
   default_quest_shape: "diamond"
   quests: [
     {
       id: "0000000000000401"
-      title: "神兵锻造与重铸"
-      subtitle: "打造 Simply Swords 神兵并在神化重铸台赋能"
+      title: "重铸之桌"
+      subtitle: "Apotheosis 装备重铸"
       x: 0.0d
       y: 0.0d
-      tasks: [{
+      tasks: [
+      {
         id: "0000000000000402"
         type: "item"
+        title: "重铸桌"
         item: "apotheosis:reforging_table"
-      }]
+        count: 1L
+      }
+      ]
+    },
+    {
+      id: "000000000001002B"
+      title: "宝石切割"
+      subtitle: "宝石系统"
+      x: 0.0d
+      y: 2.0d
+      dependencies: ["0000000000000401"]
+      tasks: [
+      {
+        id: "0000000000010114"
+        type: "item"
+        title: "宝石切割桌"
+        item: "apotheosis:gem_cutting_table"
+        count: 1L
+      },
+      {
+        id: "0000000000010115"
+        type: "item"
+        title: "宝石尘 x8"
+        item: "apotheosis:gem_dust"
+        count: 8L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010116"
+        type: "item"
+        item: "apotheosis:gem_case"
+        count: 1
+      },
+      {
+        id: "0000000000010117"
+        type: "xp_levels"
+        xp_levels: 4
+      }
+      ]
+    },
+    {
+      id: "000000000001002C"
+      title: "附魔书架"
+      subtitle: "Apothic Enchanting 附魔台"
+      x: 2.0d
+      y: 2.0d
+      dependencies: ["0000000000000401"]
+      tasks: [
+      {
+        id: "0000000000010118"
+        type: "item"
+        title: "基础书架 x8"
+        item: "apothic_enchanting:basic_bookshelf"
+        count: 8L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010119"
+        type: "item"
+        item: "minecraft:book"
+        count: 16
+      },
+      {
+        id: "000000000001011A"
+        type: "xp_levels"
+        xp_levels: 4
+      }
+      ]
+    },
+    {
+      id: "000000000001002D"
+      title: "深暗回响"
+      subtitle: "幽匿系附魔"
+      x: 4.0d
+      y: 2.0d
+      dependencies: ["0000000000000401"]
+      tasks: [
+      {
+        id: "000000000001011B"
+        type: "item"
+        title: "回响幽匿书架"
+        item: "apothic_enchanting:echoing_sculkshelf"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000001011C"
+        type: "item"
+        item: "minecraft:echo_shard"
+        count: 4
+      },
+      {
+        id: "000000000001011D"
+        type: "xp_levels"
+        xp_levels: 4
+      }
+      ]
+    },
+    {
+      id: "000000000001002E"
+      title: "古代遗物"
+      subtitle: "秘境掉落"
+      x: 6.0d
+      y: 2.0d
+      dependencies: ["0000000000000401"]
+      tasks: [
+      {
+        id: "000000000001011E"
+        type: "item"
+        title: "古代材料 x4"
+        item: "apotheosis:ancient_material"
+        count: 4L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000001011F"
+        type: "item"
+        item: "apotheosis:mysterious_scrap_metal"
+        count: 2
+      },
+      {
+        id: "0000000000010120"
+        type: "xp_levels"
+        xp_levels: 5
+      }
+      ]
+    },
+    {
+      id: "000000000001002F"
+      title: "镶嵌与强化"
+      subtitle: "宝石镶嵌"
+      x: 0.0d
+      y: 4.0d
+      dependencies: ["000000000001002B"]
+      tasks: [
+      {
+        id: "0000000000010121"
+        type: "item"
+        title: "镶嵌印记"
+        item: "apotheosis:sigil_of_socketing"
+        count: 1L
+      },
+      {
+        id: "0000000000010122"
+        type: "item"
+        title: "强化桌"
+        item: "apotheosis:augmenting_table"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010123"
+        type: "item"
+        item: "apotheosis:vial_of_extraction"
+        count: 2
+      },
+      {
+        id: "0000000000010124"
+        type: "xp_levels"
+        xp_levels: 5
+      }
+      ]
+    },
+    {
+      id: "0000000000010030"
+      title: "海洋与深渊"
+      subtitle: "海洋系附魔"
+      x: 2.0d
+      y: 4.0d
+      dependencies: ["000000000001002C"]
+      tasks: [
+      {
+        id: "0000000000010125"
+        type: "item"
+        title: "海心书架"
+        item: "apothic_enchanting:heart_seashelf"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010126"
+        type: "item"
+        item: "minecraft:prismarine_shard"
+        count: 16
+      },
+      {
+        id: "0000000000010127"
+        type: "xp_levels"
+        xp_levels: 5
+      }
+      ]
+    },
+    {
+      id: "0000000000010031"
+      title: "下界熔炉"
+      subtitle: "下界系附魔"
+      x: 4.0d
+      y: 4.0d
+      dependencies: ["000000000001002D"]
+      tasks: [
+      {
+        id: "0000000000010128"
+        type: "item"
+        title: "炽焰下界书架"
+        item: "apothic_enchanting:blazing_hellshelf"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010129"
+        type: "item"
+        item: "minecraft:blaze_rod"
+        count: 8
+      },
+      {
+        id: "000000000001012A"
+        type: "xp_levels"
+        xp_levels: 5
+      }
+      ]
+    },
+    {
+      id: "0000000000010032"
+      title: "试炼之塔"
+      subtitle: "Apotheosis 刷怪塔"
+      x: 6.0d
+      y: 4.0d
+      dependencies: ["000000000001002E"]
+      tasks: [
+      {
+        id: "000000000001012B"
+        type: "structure"
+        title: "找到一座试炼之塔"
+        structure: "apotheosis:tower_main"
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000001012C"
+        type: "random"
+        table_id: 65640L
+      },
+      {
+        id: "000000000001012D"
+        type: "xp_levels"
+        xp_levels: 5
+      }
+      ]
+    },
+    {
+      id: "0000000000010033"
+      title: "远征补给"
+      subtitle: "出发前的准备"
+      x: 0.0d
+      y: 6.0d
+      dependencies: ["000000000001002F"]
+      tasks: [
+      {
+        id: "000000000001012E"
+        type: "item"
+        title: "传送卷轴 x2"
+        item: "waystones:warp_scroll"
+        count: 2L
+      },
+      {
+        id: "000000000001012F"
+        type: "item"
+        title: "返回卷轴 x2"
+        item: "waystones:return_scroll"
+        count: 2L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010130"
+        type: "random"
+        table_id: 65640L
+      },
+      {
+        id: "0000000000010131"
+        type: "xp_levels"
+        xp_levels: 5
+      }
+      ]
+    },
+    {
+      id: "0000000000010034"
+      title: "结构探秘"
+      subtitle: "Dungeons Arise 大型结构"
+      x: 2.0d
+      y: 6.0d
+      dependencies: ["0000000000010030"]
+      tasks: [
+      {
+        id: "0000000000010132"
+        type: "structure"
+        title: "找到凯拉要塞"
+        structure: "dungeons_arise:keep_kayra"
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010133"
+        type: "random"
+        table_id: 65640L
+      },
+      {
+        id: "0000000000010134"
+        type: "xp_levels"
+        xp_levels: 5
+      }
+      ]
+    },
+    {
+      id: "0000000000010035"
+      title: "下界远征"
+      subtitle: "跨越维度"
+      x: 4.0d
+      y: 6.0d
+      dependencies: ["0000000000010031"]
+      tasks: [
+      {
+        id: "0000000000010135"
+        type: "dimension"
+        title: "进入下界"
+        dimension: "minecraft:the_nether"
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010136"
+        type: "random"
+        table_id: 65641L
+      },
+      {
+        id: "0000000000010137"
+        type: "xp_levels"
+        xp_levels: 6
+      }
+      ]
+    },
+    {
+      id: "0000000000010036"
+      title: "要塞与宝库"
+      subtitle: "Yung's Better Strongholds"
+      x: 6.0d
+      y: 6.0d
+      dependencies: ["0000000000010032"]
+      tasks: [
+      {
+        id: "0000000000010138"
+        type: "structure"
+        title: "找到一座要塞"
+        structure: "betterstrongholds:stronghold"
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010139"
+        type: "random"
+        table_id: 65640L
+      },
+      {
+        id: "000000000001013A"
+        type: "xp_levels"
+        xp_levels: 6
+      }
+      ]
+    },
+    {
+      id: "0000000000010037"
+      title: "命运之轮"
+      subtitle: "召唤首领"
+      x: 0.0d
+      y: 8.0d
+      dependencies: ["0000000000010033"]
+      tasks: [
+      {
+        id: "000000000001013B"
+        type: "item"
+        title: "Boss 召唤器"
+        item: "apotheosis:boss_summoner"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000001013C"
+        type: "random"
+        table_id: 65640L
+      },
+      {
+        id: "000000000001013D"
+        type: "xp_levels"
+        xp_levels: 6
+      }
+      ]
+    },
+    {
+      id: "0000000000010038"
+      title: "重生印记"
+      subtitle: "死亡保险"
+      x: 2.0d
+      y: 8.0d
+      dependencies: ["0000000000010034"]
+      tasks: [
+      {
+        id: "000000000001013E"
+        type: "item"
+        title: "重生印记"
+        item: "apotheosis:sigil_of_rebirth"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000001013F"
+        type: "item"
+        item: "minecraft:golden_apple"
+        count: 2
+      },
+      {
+        id: "0000000000010140"
+        type: "xp_levels"
+        xp_levels: 6
+      }
+      ]
+    },
+    {
+      id: "0000000000010039"
+      title: "秘境远征"
+      subtitle: "第三章终章"
+      description: [
+        "你已经走遍了这个世界最危险的地方。"
+      ]
+      x: 3.0d
+      y: 10.0d
+      shape: "octagon"
+      size: 1.6d
+      dependencies: ["0000000000010035", "0000000000010036", "0000000000010037", "0000000000010038", "0000000000020068"]
+      tasks: [
+      {
+        id: "0000000000010141"
+        type: "checkmark"
+        title: "确认你已探索过上述全部秘境"
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010142"
+        type: "gamestage"
+        stage: "cogastral_tier_3"
+      },
+      {
+        id: "0000000000010143"
+        type: "choice"
+        table_id: 65643L
+      },
+      {
+        id: "0000000000010144"
+        type: "xp_levels"
+        xp_levels: 10
+      },
+      {
+        id: "0000000000010145"
+        type: "toast"
+        description: "第三章完成 · 星穹的尽头就在眼前"
+      }
+      ]
+    },
+    {
+      id: "000000000001003A"
+      title: "深渊的低语"
+      subtitle: "可选 · 灾厄结构"
+      x: 0.0d
+      y: 12.0d
+      optional: true
+      tasks: [
+      {
+        id: "0000000000010146"
+        type: "structure"
+        title: "找到沉没之城"
+        structure: "cataclysm:sunken_city"
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010147"
+        type: "random"
+        table_id: 65642L
+      },
+      {
+        id: "0000000000010148"
+        type: "xp_levels"
+        xp_levels: 8
+      }
+      ]
+    },
+    {
+      id: "000000000001003B"
+      title: "熔火竞技场"
+      subtitle: "可选 · 灾厄结构"
+      x: 2.0d
+      y: 12.0d
+      optional: true
+      tasks: [
+      {
+        id: "0000000000010149"
+        type: "structure"
+        title: "找到熔火竞技场"
+        structure: "cataclysm:burning_arena"
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000001014A"
+        type: "random"
+        table_id: 65642L
+      },
+      {
+        id: "000000000001014B"
+        type: "xp_levels"
+        xp_levels: 8
+      }
+      ]
+    },
+    {
+      id: "0000000000020068"
+      title: "远征口粮"
+      subtitle: "农村线为探索线补给"
+      description: [
+        "远征之前，先把厨房的产能拉满。"
+        "完成本任务后，远征章的终章才会解锁。"
+      ]
+      x: 8.0d
+      y: 8.0d
+      dependencies: ["0000000000010033", "0000000000020017"]
+      tasks: [
+      {
+        id: "0000000000020069"
+        type: "item"
+        title: "braised beef"
+        item: "kaleidoscope_cookery:braised_beef"
+        count: 8L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000002006A"
+        type: "random"
+        table_id: 65640L
+      }
+      {
+        id: "000000000002006B"
+        type: "xp_levels"
+        xp_levels: 8
+      }
+      ]
     }
   ]
 }

@@ -1,0 +1,16 @@
+{
+  "itemGroup.cogastral": "Cog & Astral · Core",
+  "item.cogastral.astral_astrolabe": "Astral Astrolabe",
+  "item.cogastral.astral_trial_sigil": "Astral Trial Sigil",
+  "item.cogastral.kinetic_arcane_core": "Kinetic Arcane Core",
+  "phase.cogastral.cog_crescent": "Cog Crescent",
+  "phase.cogastral.cog_crescent.effect": "Haste I · faster digging and building",
+  "phase.cogastral.sky_quarter": "Sky Quarter",
+  "phase.cogastral.sky_quarter.effect": "Regeneration I · arcane resonance",
+  "phase.cogastral.astral_full": "Astral Full Moon",
+  "phase.cogastral.astral_full.effect": "Luck I · loot resonance",
+  "phase.cogastral.deep_dark": "Deep Dark Night",
+  "phase.cogastral.deep_dark.effect": "Strength I · cataclysm trial",
+  "message.cogastral.astrolabe.phase": "Current phase: %s (%s)",
+  "message.cogastral.sigil.summon": "The astral trial begins! Three sword-wielding zombies have been awakened; each drops an emerald."
+}

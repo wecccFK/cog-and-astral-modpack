@@ -1,10 +1,13 @@
 {
   id: "0000000000000200"
-  group: ""
+  group: "00000000000000F1"
   order_index: 1
   filename: "01_gears"
   title: "第一章 · 齿轮轰鸣"
-  icon: "create:cogwheel"
+  subtitle: [
+    "Create 机械工业：动力、加工、物流与自动化"
+  ]
+  icon: { id: "create:cogwheel" }
   default_quest_shape: "gear"
   quests: [
     {
@@ -14,23 +17,29 @@
       x: 0.0d
       y: 0.0d
       tasks: [
-        {
-          id: "0000000000000202"
-          type: "item"
-          item: "create:andesite_alloy"
-          count: 16L
-        },
-        {
-          id: "0000000000000203"
-          type: "item"
-          item: "create:water_wheel"
-        }
+      {
+        id: "0000000000000202"
+        type: "item"
+        title: "安山合金 x16"
+        item: "create:andesite_alloy"
+        count: 16L
+      },
+      {
+        id: "0000000000000203"
+        type: "item"
+        title: "水车"
+        item: "create:water_wheel"
+        count: 1L
+      }
       ]
-      rewards: [{
+      rewards: [
+      {
         id: "0000000000000204"
         type: "item"
         item: "create:wrench"
-      }]
+        count: 1
+      }
+      ]
     },
     {
       id: "0000000000000205"
@@ -39,11 +48,638 @@
       x: 2.5d
       y: 0.0d
       dependencies: ["0000000000000201"]
-      tasks: [{
+      tasks: [
+      {
         id: "0000000000000206"
         type: "item"
+        title: "合成终端"
         item: "toms_storage:crafting_terminal"
-      }]
+        count: 1L
+      }
+      ]
+    },
+    {
+      id: "000000000001000D"
+      title: "黄铜的诞生"
+      subtitle: "铜与锌的合金"
+      description: [
+        "黄铜是中期机械的核心材料。"
+      ]
+      x: 0.0d
+      y: 2.0d
+      dependencies: ["0000000000000201"]
+      tasks: [
+      {
+        id: "000000000001009D"
+        type: "item"
+        title: "黄铜锭 x16"
+        item: "create:brass_ingot"
+        count: 16L
+      },
+      {
+        id: "000000000001009E"
+        type: "item"
+        title: "黄铜机壳 x4"
+        item: "create:brass_casing"
+        count: 4L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000001009F"
+        type: "item"
+        item: "create:andesite_casing"
+        count: 4
+      },
+      {
+        id: "00000000000100A0"
+        type: "xp_levels"
+        xp_levels: 2
+      }
+      ]
+    },
+    {
+      id: "000000000001000E"
+      title: "应力与转速"
+      subtitle: "读懂你的机械"
+      description: [
+        "不看仪表就搭机械，迟早会过载烧掉。"
+      ]
+      x: 2.0d
+      y: 2.0d
+      dependencies: ["0000000000000201"]
+      tasks: [
+      {
+        id: "00000000000100A1"
+        type: "item"
+        title: "应力表"
+        item: "create:stressometer"
+        count: 1L
+      },
+      {
+        id: "00000000000100A2"
+        type: "item"
+        title: "转速表"
+        item: "create:speedometer"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000100A3"
+        type: "item"
+        item: "create:goggles"
+        count: 1
+      },
+      {
+        id: "00000000000100A4"
+        type: "xp_levels"
+        xp_levels: 2
+      }
+      ]
+    },
+    {
+      id: "000000000001000F"
+      title: "传动系统"
+      subtitle: "齿轮与传动杆"
+      description: [
+        "把动力送到每一个角落。"
+      ]
+      x: 4.0d
+      y: 2.0d
+      dependencies: ["0000000000000201"]
+      tasks: [
+      {
+        id: "00000000000100A5"
+        type: "item"
+        title: "齿轮 x16"
+        item: "create:cogwheel"
+        count: 16L
+      },
+      {
+        id: "00000000000100A6"
+        type: "item"
+        title: "传动杆 x16"
+        item: "create:shaft"
+        count: 16L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000100A7"
+        type: "random"
+        table_id: 65638L
+      },
+      {
+        id: "00000000000100A8"
+        type: "xp_levels"
+        xp_levels: 2
+      }
+      ]
+    },
+    {
+      id: "0000000000010010"
+      title: "鼓风与烈焰"
+      subtitle: "自动化熔炼与加热"
+      description: [
+        "鼓风机 + 烈焰人燃烧室 = 自动化冶炼线。"
+      ]
+      x: 6.0d
+      y: 2.0d
+      dependencies: ["0000000000000201"]
+      tasks: [
+      {
+        id: "00000000000100A9"
+        type: "item"
+        title: "鼓风机"
+        item: "create:encased_fan"
+        count: 1L
+      },
+      {
+        id: "00000000000100AA"
+        type: "item"
+        title: "烈焰人燃烧室"
+        item: "create:blaze_burner"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000100AB"
+        type: "item"
+        item: "minecraft:iron_block"
+        count: 4
+      },
+      {
+        id: "00000000000100AC"
+        type: "xp_levels"
+        xp_levels: 2
+      }
+      ]
+    },
+    {
+      id: "0000000000010011"
+      title: "机械压机"
+      subtitle: "压制与成型"
+      x: 0.0d
+      y: 4.0d
+      dependencies: ["000000000001000D"]
+      tasks: [
+      {
+        id: "00000000000100AD"
+        type: "item"
+        title: "机械压机"
+        item: "create:mechanical_press"
+        count: 1L
+      },
+      {
+        id: "00000000000100AE"
+        type: "item"
+        title: "工作盆"
+        item: "create:basin"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000100AF"
+        type: "item"
+        item: "create:brass_sheet"
+        count: 8
+      },
+      {
+        id: "00000000000100B0"
+        type: "xp_levels"
+        xp_levels: 3
+      }
+      ]
+    },
+    {
+      id: "0000000000010012"
+      title: "磨粉与粉碎"
+      subtitle: "矿石处理产线"
+      x: 2.0d
+      y: 4.0d
+      dependencies: ["000000000001000E"]
+      tasks: [
+      {
+        id: "00000000000100B1"
+        type: "item"
+        title: "磨石"
+        item: "create:millstone"
+        count: 1L
+      },
+      {
+        id: "00000000000100B2"
+        type: "item"
+        title: "粉碎轮"
+        item: "create:crushing_wheel"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000100B3"
+        type: "random"
+        table_id: 65638L
+      },
+      {
+        id: "00000000000100B4"
+        type: "xp_levels"
+        xp_levels: 3
+      }
+      ]
+    },
+    {
+      id: "0000000000010013"
+      title: "机械臂与自动合成"
+      subtitle: "自动化操作"
+      description: [
+        "机械手可以代替你执行几乎所有右键操作。"
+      ]
+      x: 4.0d
+      y: 4.0d
+      dependencies: ["000000000001000F"]
+      tasks: [
+      {
+        id: "00000000000100B5"
+        type: "item"
+        title: "机械手"
+        item: "create:deployer"
+        count: 1L
+      },
+      {
+        id: "00000000000100B6"
+        type: "item"
+        title: "机械臂"
+        item: "create:mechanical_arm"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000100B7"
+        type: "item"
+        item: "create:electron_tube"
+        count: 4
+      },
+      {
+        id: "00000000000100B8"
+        type: "xp_levels"
+        xp_levels: 3
+      }
+      ]
+    },
+    {
+      id: "0000000000010014"
+      title: "物流的起点"
+      subtitle: "漏斗、传送带与滑槽"
+      x: 6.0d
+      y: 4.0d
+      dependencies: ["0000000000010010"]
+      tasks: [
+      {
+        id: "00000000000100B9"
+        type: "item"
+        title: "安山漏斗 x8"
+        item: "create:andesite_funnel"
+        count: 8L
+      },
+      {
+        id: "00000000000100BA"
+        type: "item"
+        title: "传送带 x8"
+        item: "create:belt"
+        count: 8L
+      },
+      {
+        id: "00000000000100BB"
+        type: "item"
+        title: "滑槽 x4"
+        item: "create:chute"
+        count: 4L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000100BC"
+        type: "item"
+        item: "create:filter"
+        count: 2
+      },
+      {
+        id: "00000000000100BD"
+        type: "xp_levels"
+        xp_levels: 3
+      }
+      ]
+    },
+    {
+      id: "0000000000010015"
+      title: "物流进阶"
+      subtitle: "高速物流"
+      x: 6.0d
+      y: 6.0d
+      dependencies: ["0000000000010014"]
+      tasks: [
+      {
+        id: "00000000000100BE"
+        type: "item"
+        title: "黄铜漏斗 x4"
+        item: "create:brass_funnel"
+        count: 4L
+      },
+      {
+        id: "00000000000100BF"
+        type: "item"
+        title: "传送带漏斗 x4"
+        item: "create:andesite_belt_funnel"
+        count: 4L
+      },
+      {
+        id: "00000000000100C0"
+        type: "item"
+        title: "置物台 x4"
+        item: "create:depot"
+        count: 4L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000100C1"
+        type: "random"
+        table_id: 65638L
+      },
+      {
+        id: "00000000000100C2"
+        type: "xp_levels"
+        xp_levels: 3
+      }
+      ]
+    },
+    {
+      id: "0000000000010016"
+      title: "机械合成器"
+      subtitle: "全自动合成"
+      description: [
+        "3x3 自动化合成是工厂的终点形态之一。"
+      ]
+      x: 4.0d
+      y: 6.0d
+      dependencies: ["0000000000010013"]
+      tasks: [
+      {
+        id: "00000000000100C3"
+        type: "item"
+        title: "机械合成器 x4"
+        item: "create:mechanical_crafter"
+        count: 4L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000100C4"
+        type: "item"
+        item: "create:brass_casing"
+        count: 8
+      },
+      {
+        id: "00000000000100C5"
+        type: "xp_levels"
+        xp_levels: 4
+      }
+      ]
+    },
+    {
+      id: "0000000000010017"
+      title: "仓储网络"
+      subtitle: "集中式物品网络"
+      x: 0.0d
+      y: 6.0d
+      dependencies: ["0000000000000205"]
+      tasks: [
+      {
+        id: "00000000000100C6"
+        type: "item"
+        title: "存储终端"
+        item: "toms_storage:storage_terminal"
+        count: 1L
+      },
+      {
+        id: "00000000000100C7"
+        type: "item"
+        title: "库存线缆 x16"
+        item: "toms_storage:inventory_cable"
+        count: 16L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000100C8"
+        type: "item"
+        item: "toms_storage:inventory_connector"
+        count: 8
+      },
+      {
+        id: "00000000000100C9"
+        type: "xp_levels"
+        xp_levels: 3
+      }
+      ]
+    },
+    {
+      id: "0000000000010018"
+      title: "流体与管道"
+      subtitle: "流体自动化"
+      x: 2.0d
+      y: 6.0d
+      dependencies: ["0000000000010011"]
+      tasks: [
+      {
+        id: "00000000000100CA"
+        type: "item"
+        title: "流体储罐"
+        item: "create:fluid_tank"
+        count: 1L
+      },
+      {
+        id: "00000000000100CB"
+        type: "item"
+        title: "机械泵"
+        item: "create:mechanical_pump"
+        count: 1L
+      },
+      {
+        id: "00000000000100CC"
+        type: "item"
+        title: "流体管道 x16"
+        item: "create:fluid_pipe"
+        count: 16L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000100CD"
+        type: "item"
+        item: "create:smart_fluid_pipe"
+        count: 8
+      },
+      {
+        id: "00000000000100CE"
+        type: "xp_levels"
+        xp_levels: 3
+      }
+      ]
+    },
+    {
+      id: "0000000000010019"
+      title: "蓝图与复制"
+      subtitle: "把工厂复制粘贴"
+      x: 4.0d
+      y: 8.0d
+      dependencies: ["0000000000010012"]
+      tasks: [
+      {
+        id: "00000000000100CF"
+        type: "item"
+        title: "蓝图桌"
+        item: "create:schematic_table"
+        count: 1L
+      },
+      {
+        id: "00000000000100D0"
+        type: "item"
+        title: "蓝图加农炮"
+        item: "create:schematicannon"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000100D1"
+        type: "item"
+        item: "create:empty_schematic"
+        count: 4
+      },
+      {
+        id: "00000000000100D2"
+        type: "xp_levels"
+        xp_levels: 3
+      }
+      ]
+    },
+    {
+      id: "000000000001001A"
+      title: "手持塑形"
+      subtitle: "便携式建造"
+      x: 6.0d
+      y: 8.0d
+      dependencies: ["0000000000010015"]
+      tasks: [
+      {
+        id: "00000000000100D3"
+        type: "item"
+        title: "手持塑形器"
+        item: "create:handheld_worldshaper"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000100D4"
+        type: "item"
+        item: "create:super_glue"
+        count: 4
+      },
+      {
+        id: "00000000000100D5"
+        type: "xp_levels"
+        xp_levels: 3
+      }
+      ]
+    },
+    {
+      id: "000000000001001B"
+      title: "齿轮轰鸣"
+      subtitle: "第一章终章"
+      description: [
+        "你的工厂已经初具规模。"
+        "接下来，让蒸汽机车与奥术符文加入这场协奏。"
+      ]
+      x: 3.0d
+      y: 10.0d
+      shape: "octagon"
+      size: 1.6d
+      dependencies: ["0000000000010016", "0000000000010017", "0000000000010018", "0000000000010019", "000000000001001A", "000000000002005E"]
+      tasks: [
+      {
+        id: "00000000000100D6"
+        type: "checkmark"
+        title: "确认你的工厂已经运转起来"
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000100D7"
+        type: "gamestage"
+        stage: "cogastral_tier_1"
+      },
+      {
+        id: "00000000000100D8"
+        type: "choice"
+        table_id: 65643L
+      },
+      {
+        id: "00000000000100D9"
+        type: "xp_levels"
+        xp_levels: 5
+      },
+      {
+        id: "00000000000100DA"
+        type: "toast"
+        description: "第一章完成 · 蒸汽与奥秘在前方等待"
+      }
+      ]
+    },
+    {
+      id: "000000000002005E"
+      title: "为炉火供能"
+      subtitle: "机械线为厨房供能"
+      description: [
+        "磨盘只能用机械合成获得，调速器决定它的转速。"
+        "完成本任务后，齿轮章的终章才会解锁。"
+      ]
+      x: 8.0d
+      y: 6.0d
+      dependencies: ["0000000000010012", "000000000002000E"]
+      tasks: [
+      {
+        id: "000000000002005F"
+        type: "item"
+        title: "millstone"
+        item: "kaleidoscope_cookery:millstone"
+        count: 1L
+      }
+      {
+        id: "0000000000020060"
+        type: "item"
+        title: "rotation speed controller"
+        item: "create:rotation_speed_controller"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000020061"
+        type: "random"
+        table_id: 65638L
+      }
+      {
+        id: "0000000000020062"
+        type: "xp_levels"
+        xp_levels: 6
+      }
+      ]
     }
   ]
 }

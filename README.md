@@ -2,7 +2,7 @@
 
 - Minecraft: `1.21.1`
 - NeoForge: `21.1.268`
-- 规则: `keepInventory = true`，苦力怕防炸方块由 `Creeper no Break Blocks` 接管。
+- 规则: `keepInventory = true`，苦力怕防炸方块由 `No Creeper Explosion` 接管。
 
 ## 客户端与开服构建
 - 客户端：从 GitHub Releases 下载 `.mrpack` 拖入 PCL2。

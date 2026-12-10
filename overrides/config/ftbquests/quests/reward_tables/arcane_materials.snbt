@@ -1,0 +1,52 @@
+{
+  id: "0000000000010067"
+  order_index: 3
+  loot_size: 2
+  empty_weight: 0.0f
+  hide_tooltip: false
+  use_title: false
+  rewards: [
+    {
+      id: "00000000000101E2"
+      item: "irons_spellbooks:arcane_ingot"
+      count: 4
+      weight: 10.0f
+    },
+    {
+      id: "00000000000101E3"
+      item: "irons_spellbooks:arcane_essence"
+      count: 4
+      weight: 9.0f
+    },
+    {
+      id: "00000000000101E4"
+      item: "irons_spellbooks:common_ink"
+      count: 4
+      weight: 9.0f
+    },
+    {
+      id: "00000000000101E5"
+      item: "irons_spellbooks:uncommon_ink"
+      count: 2
+      weight: 6.0f
+    },
+    {
+      id: "00000000000101E6"
+      item: "irons_spellbooks:blank_rune"
+      count: 2
+      weight: 6.0f
+    },
+    {
+      id: "00000000000101E7"
+      item: "minecraft:amethyst_shard"
+      count: 8
+      weight: 6.0f
+    },
+    {
+      id: "00000000000101E8"
+      item: "irons_spellbooks:raw_mithril"
+      count: 4
+      weight: 4.0f
+    }
+  ]
+}

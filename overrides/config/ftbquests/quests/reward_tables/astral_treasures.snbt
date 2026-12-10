@@ -1,0 +1,58 @@
+{
+  id: "000000000001006A"
+  order_index: 6
+  loot_size: 1
+  empty_weight: 0.0f
+  hide_tooltip: false
+  use_title: false
+  rewards: [
+    {
+      id: "00000000000101F8"
+      item: "apotheosis:gem"
+      count: 1
+      weight: 6.0f
+    },
+    {
+      id: "00000000000101F9"
+      item: "apotheosis:luminous_crystal_shard"
+      count: 4
+      weight: 8.0f
+    },
+    {
+      id: "00000000000101FA"
+      item: "create:precision_mechanism"
+      count: 2
+      weight: 7.0f
+    },
+    {
+      id: "00000000000101FB"
+      item: "irons_spellbooks:rare_ink"
+      count: 2
+      weight: 7.0f
+    },
+    {
+      id: "00000000000101FC"
+      item: "minecraft:netherite_scrap"
+      count: 1
+      weight: 4.0f
+    },
+    {
+      id: "00000000000101FD"
+      item: "create:shadow_steel"
+      count: 2
+      weight: 5.0f
+    },
+    {
+      id: "00000000000101FE"
+      item: "create:refined_radiance"
+      count: 2
+      weight: 5.0f
+    },
+    {
+      id: "00000000000101FF"
+      item: "apotheosis:god_fused_pearl"
+      count: 1
+      weight: 3.0f
+    }
+  ]
+}

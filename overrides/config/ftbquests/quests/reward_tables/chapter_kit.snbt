@@ -1,0 +1,28 @@
+{
+  id: "000000000001006B"
+  order_index: 7
+  loot_size: 1
+  empty_weight: 0.0f
+  hide_tooltip: false
+  use_title: true
+  rewards: [
+    {
+      id: "0000000000010200"
+      item: "create:precision_mechanism"
+      count: 8
+      weight: 1.0f
+    },
+    {
+      id: "0000000000010201"
+      item: "irons_spellbooks:arcane_ingot"
+      count: 16
+      weight: 1.0f
+    },
+    {
+      id: "0000000000010202"
+      item: "minecraft:golden_apple"
+      count: 8
+      weight: 1.0f
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  id: "0000000000010066"
+  order_index: 2
+  loot_size: 2
+  empty_weight: 0.0f
+  hide_tooltip: false
+  use_title: false
+  rewards: [
+    {
+      id: "00000000000101DA"
+      item: "create:andesite_alloy"
+      count: 8
+      weight: 10.0f
+    },
+    {
+      id: "00000000000101DB"
+      item: "create:brass_ingot"
+      count: 4
+      weight: 8.0f
+    },
+    {
+      id: "00000000000101DC"
+      item: "create:zinc_ingot"
+      count: 4
+      weight: 8.0f
+    },
+    {
+      id: "00000000000101DD"
+      item: "create:cogwheel"
+      count: 4
+      weight: 8.0f
+    },
+    {
+      id: "00000000000101DE"
+      item: "create:shaft"
+      count: 8
+      weight: 8.0f
+    },
+    {
+      id: "00000000000101DF"
+      item: "create:andesite_casing"
+      count: 2
+      weight: 6.0f
+    },
+    {
+      id: "00000000000101E0"
+      item: "create:sturdy_sheet"
+      count: 4
+      weight: 5.0f
+    },
+    {
+      id: "00000000000101E1"
+      item: "create:electron_tube"
+      count: 2
+      weight: 3.0f
+    }
+  ]
+}

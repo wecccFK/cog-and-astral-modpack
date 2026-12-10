@@ -1,41 +1,628 @@
 {
   id: "0000000000000300"
-  group: ""
+  group: "00000000000000F1"
   order_index: 2
   filename: "02_steam_arcane"
   title: "第二章 · 蒸汽与奥秘"
-  icon: "create:railway_casing"
+  subtitle: [
+    "铁路运输、电力网络与 Iron's Spells 法术体系"
+  ]
+  icon: { id: "railways:locometal_boiler" }
   default_quest_shape: "rsquare"
   quests: [
     {
       id: "0000000000000301"
-      title: "跨域铁道网"
-      subtitle: "组装 Steam 'n' Rails 列车连接城镇"
+      title: "蒸汽轨道"
+      subtitle: "铺设你的第一段铁路"
       x: 0.0d
       y: 0.0d
-      tasks: [{
+      tasks: [
+      {
         id: "0000000000000302"
         type: "item"
+        title: "轨道车站"
         item: "create:track_station"
-      }]
+        count: 1L
+      }
+      ]
     },
     {
       id: "0000000000000303"
-      title: "液态经验与奥术墨水"
-      subtitle: "通过机械序列组装批量制备史诗墨水"
-      x: 2.5d
+      title: "史诗墨水"
+      subtitle: "星象仪的馈赠"
+      description: [
+        "星象仪能让你在夜晚获得额外速度。"
+        "把它放在主手栏或副手即可生效。"
+      ]
+      x: 2.0d
       y: 0.0d
-      dependencies: ["0000000000000301"]
-      tasks: [{
+      tasks: [
+      {
         id: "0000000000000304"
         type: "item"
+        title: "史诗墨水"
         item: "irons_spellbooks:epic_ink"
-      }]
-      rewards: [{
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
         id: "0000000000000305"
         type: "item"
         item: "cogastral:astral_astrolabe"
-      }]
+        count: 1
+      }
+      ]
+    },
+    {
+      id: "000000000001001C"
+      title: "蒸汽机车"
+      subtitle: "Steam 'n' Rails 机车"
+      x: 0.0d
+      y: 2.0d
+      dependencies: ["0000000000000301"]
+      tasks: [
+      {
+        id: "00000000000100DB"
+        type: "item"
+        title: "机车锅炉"
+        item: "railways:locometal_boiler"
+        count: 1L
+      },
+      {
+        id: "00000000000100DC"
+        type: "item"
+        title: "机车烟箱"
+        item: "railways:locometal_smokebox"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000100DD"
+        type: "random"
+        table_id: 65638L
+      },
+      {
+        id: "00000000000100DE"
+        type: "xp_levels"
+        xp_levels: 3
+      }
+      ]
+    },
+    {
+      id: "000000000001001D"
+      title: "信号与调度"
+      subtitle: "列车运行图"
+      x: 2.0d
+      y: 2.0d
+      dependencies: ["0000000000000301"]
+      tasks: [
+      {
+        id: "00000000000100DF"
+        type: "item"
+        title: "轨道信号 x4"
+        item: "create:track_signal"
+        count: 4L
+      },
+      {
+        id: "00000000000100E0"
+        type: "item"
+        title: "时刻表"
+        item: "create:schedule"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000100E1"
+        type: "item"
+        item: "railways:semaphore"
+        count: 2
+      },
+      {
+        id: "00000000000100E2"
+        type: "xp_levels"
+        xp_levels: 3
+      }
+      ]
+    },
+    {
+      id: "000000000001001E"
+      title: "符文与墨水"
+      subtitle: "奥术基础材料"
+      x: 4.0d
+      y: 2.0d
+      dependencies: ["0000000000000301"]
+      tasks: [
+      {
+        id: "00000000000100E3"
+        type: "item"
+        title: "奥术锭 x8"
+        item: "irons_spellbooks:arcane_ingot"
+        count: 8L
+      },
+      {
+        id: "00000000000100E4"
+        type: "item"
+        title: "普通墨水 x8"
+        item: "irons_spellbooks:common_ink"
+        count: 8L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000100E5"
+        type: "item"
+        item: "irons_spellbooks:blank_rune"
+        count: 4
+      },
+      {
+        id: "00000000000100E6"
+        type: "xp_levels"
+        xp_levels: 3
+      }
+      ]
+    },
+    {
+      id: "000000000001001F"
+      title: "铭刻台"
+      subtitle: "法术的起点"
+      x: 6.0d
+      y: 2.0d
+      dependencies: ["0000000000000301"]
+      tasks: [
+      {
+        id: "00000000000100E7"
+        type: "item"
+        title: "铭刻台"
+        item: "irons_spellbooks:inscription_table"
+        count: 1L
+      },
+      {
+        id: "00000000000100E8"
+        type: "item"
+        title: "卷轴锻炉"
+        item: "irons_spellbooks:scroll_forge"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000100E9"
+        type: "item"
+        item: "irons_spellbooks:scroll"
+        count: 4
+      },
+      {
+        id: "00000000000100EA"
+        type: "xp_levels"
+        xp_levels: 3
+      }
+      ]
+    },
+    {
+      id: "0000000000010020"
+      title: "长轨与车厢"
+      subtitle: "扩建铁路网"
+      x: 0.0d
+      y: 4.0d
+      dependencies: ["000000000001001C"]
+      tasks: [
+      {
+        id: "00000000000100EB"
+        type: "item"
+        title: "轨道 x32"
+        item: "create:track"
+        count: 32L
+      },
+      {
+        id: "00000000000100EC"
+        type: "item"
+        title: "长椅车厢"
+        item: "railways:benchcart"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000100ED"
+        type: "item"
+        item: "railways:buffer"
+        count: 4
+      },
+      {
+        id: "00000000000100EE"
+        type: "xp_levels"
+        xp_levels: 3
+      }
+      ]
+    },
+    {
+      id: "0000000000010021"
+      title: "列车编组"
+      subtitle: "自动编组"
+      x: 2.0d
+      y: 4.0d
+      dependencies: ["000000000001001D"]
+      tasks: [
+      {
+        id: "00000000000100EF"
+        type: "item"
+        title: "矿车装配站"
+        item: "create:cart_assembler"
+        count: 1L
+      },
+      {
+        id: "00000000000100F0"
+        type: "item"
+        title: "矿车连接器"
+        item: "create:minecart_coupling"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000100F1"
+        type: "item"
+        item: "railways:track_coupler"
+        count: 2
+      },
+      {
+        id: "00000000000100F2"
+        type: "xp_levels"
+        xp_levels: 4
+      }
+      ]
+    },
+    {
+      id: "0000000000010022"
+      title: "奥术铁砧"
+      subtitle: "法术装备锻造"
+      x: 4.0d
+      y: 4.0d
+      dependencies: ["000000000001001E"]
+      tasks: [
+      {
+        id: "00000000000100F3"
+        type: "item"
+        title: "奥术铁砧"
+        item: "irons_spellbooks:arcane_anvil"
+        count: 1L
+      },
+      {
+        id: "00000000000100F4"
+        type: "item"
+        title: "奥术符文 x8"
+        item: "irons_spellbooks:arcane_rune"
+        count: 8L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000100F5"
+        type: "item"
+        item: "irons_spellbooks:uncommon_ink"
+        count: 4
+      },
+      {
+        id: "00000000000100F6"
+        type: "xp_levels"
+        xp_levels: 4
+      }
+      ]
+    },
+    {
+      id: "0000000000010023"
+      title: "第一本法术书"
+      subtitle: "成为施法者"
+      x: 6.0d
+      y: 4.0d
+      dependencies: ["000000000001001F"]
+      tasks: [
+      {
+        id: "00000000000100F7"
+        type: "item"
+        title: "铁法术书"
+        item: "irons_spellbooks:iron_spell_book"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000100F8"
+        type: "item"
+        item: "irons_spellbooks:scroll_fire"
+        count: 2
+      },
+      {
+        id: "00000000000100F9"
+        type: "xp_levels"
+        xp_levels: 4
+      }
+      ]
+    },
+    {
+      id: "0000000000010024"
+      title: "电力入门"
+      subtitle: "Create Crafts & Additions 电力"
+      x: 0.0d
+      y: 6.0d
+      dependencies: ["0000000000010020"]
+      tasks: [
+      {
+        id: "00000000000100FA"
+        type: "item"
+        title: "电动机"
+        item: "createaddition:electric_motor"
+        count: 1L
+      },
+      {
+        id: "00000000000100FB"
+        type: "item"
+        title: "铜线轴"
+        item: "createaddition:copper_spool"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000100FC"
+        type: "item"
+        item: "createaddition:small_light_connector"
+        count: 4
+      },
+      {
+        id: "00000000000100FD"
+        type: "xp_levels"
+        xp_levels: 4
+      }
+      ]
+    },
+    {
+      id: "0000000000010025"
+      title: "蓄能与传输"
+      subtitle: "电网搭建"
+      x: 2.0d
+      y: 6.0d
+      dependencies: ["0000000000010021"]
+      tasks: [
+      {
+        id: "00000000000100FE"
+        type: "item"
+        title: "蓄能器"
+        item: "createaddition:accumulator"
+        count: 1L
+      },
+      {
+        id: "00000000000100FF"
+        type: "item"
+        title: "连接器 x8"
+        item: "createaddition:connector"
+        count: 8L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010100"
+        type: "item"
+        item: "createaddition:capacitor"
+        count: 2
+      },
+      {
+        id: "0000000000010101"
+        type: "xp_levels"
+        xp_levels: 4
+      }
+      ]
+    },
+    {
+      id: "0000000000010026"
+      title: "秘银与精炼"
+      subtitle: "高阶奥术材料"
+      x: 4.0d
+      y: 6.0d
+      dependencies: ["0000000000010022"]
+      tasks: [
+      {
+        id: "0000000000010102"
+        type: "item"
+        title: "秘银锭 x8"
+        item: "irons_spellbooks:mithril_ingot"
+        count: 8L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010103"
+        type: "item"
+        item: "irons_spellbooks:rare_ink"
+        count: 2
+      },
+      {
+        id: "0000000000010104"
+        type: "xp_levels"
+        xp_levels: 4
+      }
+      ]
+    },
+    {
+      id: "0000000000010027"
+      title: "魔力升级"
+      subtitle: "强化你的法术"
+      x: 6.0d
+      y: 6.0d
+      dependencies: ["0000000000010023"]
+      tasks: [
+      {
+        id: "0000000000010105"
+        type: "item"
+        title: "魔力升级宝珠"
+        item: "irons_spellbooks:mana_upgrade_orb"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010106"
+        type: "item"
+        item: "irons_spellbooks:arcane_essence"
+        count: 8
+      },
+      {
+        id: "0000000000010107"
+        type: "xp_levels"
+        xp_levels: 4
+      }
+      ]
+    },
+    {
+      id: "0000000000010028"
+      title: "货运列车"
+      subtitle: "铁路运输与娱乐"
+      x: 0.0d
+      y: 8.0d
+      dependencies: ["0000000000010020"]
+      tasks: [
+      {
+        id: "0000000000010108"
+        type: "item"
+        title: "唱片机车厢"
+        item: "railways:jukeboxcart"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010109"
+        type: "random"
+        table_id: 65638L
+      },
+      {
+        id: "000000000001010A"
+        type: "xp_levels"
+        xp_levels: 3
+      }
+      ]
+    },
+    {
+      id: "0000000000010029"
+      title: "法术书套装"
+      subtitle: "法术书进阶"
+      x: 4.0d
+      y: 8.0d
+      dependencies: ["0000000000010026"]
+      tasks: [
+      {
+        id: "000000000001010B"
+        type: "item"
+        title: "铜法术书"
+        item: "irons_spellbooks:copper_spell_book"
+        count: 1L
+      },
+      {
+        id: "000000000001010C"
+        type: "item"
+        title: "金法术书"
+        item: "irons_spellbooks:gold_spell_book"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000001010D"
+        type: "item"
+        item: "irons_spellbooks:lightning_bottle"
+        count: 4
+      },
+      {
+        id: "000000000001010E"
+        type: "xp_levels"
+        xp_levels: 4
+      }
+      ]
+    },
+    {
+      id: "000000000001002A"
+      title: "蒸汽与奥秘"
+      subtitle: "第二章终章"
+      description: [
+        "蒸汽机车与奥术符文已经在你手中合流。"
+      ]
+      x: 3.0d
+      y: 10.0d
+      shape: "octagon"
+      size: 1.6d
+      dependencies: ["0000000000010024", "0000000000010025", "0000000000010027", "0000000000010028", "0000000000010029", "0000000000000303", "0000000000020063"]
+      tasks: [
+      {
+        id: "000000000001010F"
+        type: "checkmark"
+        title: "确认铁路与法术都已运转"
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010110"
+        type: "gamestage"
+        stage: "cogastral_tier_2"
+      },
+      {
+        id: "0000000000010111"
+        type: "choice"
+        table_id: 65643L
+      },
+      {
+        id: "0000000000010112"
+        type: "xp_levels"
+        xp_levels: 8
+      },
+      {
+        id: "0000000000010113"
+        type: "toast"
+        description: "第二章完成 · 秘境远征即将开始"
+      }
+      ]
+    },
+    {
+      id: "0000000000020063"
+      title: "茶与墨"
+      subtitle: "农村线为魔法线催化"
+      description: [
+        "碧螺春 + 普通墨水 + 紫水晶碎片 → 精良墨水。"
+        "完成本任务后，蒸汽与奥术章的终章才会解锁。"
+      ]
+      x: 8.0d
+      y: 6.0d
+      dependencies: ["000000000001001E", "0000000000020013"]
+      tasks: [
+      {
+        id: "0000000000020064"
+        type: "item"
+        title: "uncommon ink"
+        item: "irons_spellbooks:uncommon_ink"
+        count: 4L
+      }
+      {
+        id: "0000000000020065"
+        type: "item"
+        title: "biluochun"
+        item: "kaleidoscope_cookery:biluochun"
+        count: 4L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000020066"
+        type: "random"
+        table_id: 65639L
+      }
+      {
+        id: "0000000000020067"
+        type: "xp_levels"
+        xp_levels: 8
+      }
+      ]
     }
   ]
 }

@@ -1,0 +1,58 @@
+{
+  id: "0000000000020000"
+  order_index: 8
+  loot_size: 2
+  empty_weight: 0.0f
+  hide_tooltip: false
+  use_title: false
+  rewards: [
+    {
+      id: "0000000000020074"
+      item: "kaleidoscope_cookery:braised_beef"
+      count: 2
+      weight: 8.0f
+    },
+    {
+      id: "0000000000020075"
+      item: "kaleidoscope_cookery:dongpo_pork"
+      count: 2
+      weight: 8.0f
+    },
+    {
+      id: "0000000000020076"
+      item: "kaleidoscope_cookery:mantou"
+      count: 4
+      weight: 10.0f
+    },
+    {
+      id: "0000000000020077"
+      item: "kaleidoscope_cookery:baozi"
+      count: 4
+      weight: 10.0f
+    },
+    {
+      id: "0000000000020078"
+      item: "kaleidoscope_tavern:wine"
+      count: 2
+      weight: 6.0f
+    },
+    {
+      id: "0000000000020079"
+      item: "kaleidoscope_tavern:honey_wine"
+      count: 2
+      weight: 5.0f
+    },
+    {
+      id: "000000000002007A"
+      item: "kaleidoscope_cookery:tea_egg"
+      count: 4
+      weight: 7.0f
+    },
+    {
+      id: "000000000002007B"
+      item: "create_biotech:butter"
+      count: 2
+      weight: 6.0f
+    }
+  ]
+}

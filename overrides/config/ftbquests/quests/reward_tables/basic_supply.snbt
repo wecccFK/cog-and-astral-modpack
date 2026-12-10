@@ -1,0 +1,64 @@
+{
+  id: "0000000000010064"
+  order_index: 0
+  loot_size: 2
+  empty_weight: 0.0f
+  hide_tooltip: false
+  use_title: false
+  rewards: [
+    {
+      id: "00000000000101C9"
+      item: "minecraft:bread"
+      count: 4
+      weight: 10.0f
+    },
+    {
+      id: "00000000000101CA"
+      item: "minecraft:torch"
+      count: 16
+      weight: 10.0f
+    },
+    {
+      id: "00000000000101CB"
+      item: "minecraft:coal"
+      count: 8
+      weight: 10.0f
+    },
+    {
+      id: "00000000000101CC"
+      item: "minecraft:oak_planks"
+      count: 16
+      weight: 8.0f
+    },
+    {
+      id: "00000000000101CD"
+      item: "minecraft:apple"
+      count: 4
+      weight: 8.0f
+    },
+    {
+      id: "00000000000101CE"
+      item: "minecraft:cooked_beef"
+      count: 4
+      weight: 6.0f
+    },
+    {
+      id: "00000000000101CF"
+      item: "minecraft:iron_ingot"
+      count: 4
+      weight: 5.0f
+    },
+    {
+      id: "00000000000101D0"
+      item: "minecraft:copper_ingot"
+      count: 8
+      weight: 5.0f
+    },
+    {
+      id: "00000000000101D1"
+      item: "minecraft:stick"
+      count: 16
+      weight: 4.0f
+    }
+  ]
+}

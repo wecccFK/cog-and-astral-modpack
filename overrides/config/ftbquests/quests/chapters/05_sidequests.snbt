@@ -1,0 +1,602 @@
+{
+  id: "0000000000000600"
+  group: "00000000000000F2"
+  order_index: 5
+  filename: "05_sidequests"
+  title: "支线 · 收集与团队"
+  subtitle: [
+    "不阻塞主线：收集、探索、战斗与团队进度"
+  ]
+  icon: { id: "minecraft:chest" }
+  default_quest_shape: "circle"
+  quests: [
+    {
+      id: "0000000000010050"
+      title: "阶段一 · 星火"
+      subtitle: "团队进度追踪"
+      x: 0.0d
+      y: 0.0d
+      optional: true
+      tasks: [
+      {
+        id: "000000000001018F"
+        type: "gamestage"
+        title: "获得阶段一"
+        stage: "cogastral_tier_0"
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010190"
+        type: "xp_levels"
+        xp_levels: 2
+      },
+      {
+        id: "0000000000010191"
+        type: "toast"
+        description: "团队进度：序章完成"
+      }
+      ]
+    },
+    {
+      id: "0000000000010051"
+      title: "阶段二 · 齿轮"
+      subtitle: "团队进度追踪"
+      x: 2.0d
+      y: 0.0d
+      optional: true
+      tasks: [
+      {
+        id: "0000000000010192"
+        type: "gamestage"
+        title: "获得阶段二"
+        stage: "cogastral_tier_1"
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010193"
+        type: "xp_levels"
+        xp_levels: 3
+      }
+      ]
+    },
+    {
+      id: "0000000000010052"
+      title: "阶段三 · 蒸汽"
+      subtitle: "团队进度追踪"
+      x: 4.0d
+      y: 0.0d
+      optional: true
+      tasks: [
+      {
+        id: "0000000000010194"
+        type: "gamestage"
+        title: "获得阶段三"
+        stage: "cogastral_tier_2"
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010195"
+        type: "xp_levels"
+        xp_levels: 4
+      }
+      ]
+    },
+    {
+      id: "0000000000010053"
+      title: "阶段四 · 远征"
+      subtitle: "团队进度追踪"
+      x: 6.0d
+      y: 0.0d
+      optional: true
+      tasks: [
+      {
+        id: "0000000000010196"
+        type: "gamestage"
+        title: "获得阶段四"
+        stage: "cogastral_tier_3"
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010197"
+        type: "xp_levels"
+        xp_levels: 5
+      }
+      ]
+    },
+    {
+      id: "0000000000010054"
+      title: "阶段五 · 星穹"
+      subtitle: "团队进度追踪"
+      x: 8.0d
+      y: 0.0d
+      optional: true
+      tasks: [
+      {
+        id: "0000000000010198"
+        type: "gamestage"
+        title: "获得阶段五"
+        stage: "cogastral_tier_4"
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000010199"
+        type: "xp_levels"
+        xp_levels: 6
+      },
+      {
+        id: "000000000001019A"
+        type: "toast"
+        description: "团队进度：终章完成"
+      }
+      ]
+    },
+    {
+      id: "0000000000010055"
+      title: "美食家"
+      subtitle: "可选 · 收集"
+      x: 0.0d
+      y: 2.0d
+      optional: true
+      tasks: [
+      {
+        id: "000000000001019B"
+        type: "advancement"
+        title: "成为厨艺大师"
+        advancement: "farmersdelight:main/master_chef"
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000001019C"
+        type: "random"
+        table_id: 65637L
+      },
+      {
+        id: "000000000001019D"
+        type: "xp_levels"
+        xp_levels: 5
+      }
+      ]
+    },
+    {
+      id: "0000000000010056"
+      title: "战利品猎人"
+      subtitle: "可选 · 收集"
+      x: 2.0d
+      y: 2.0d
+      optional: true
+      tasks: [
+      {
+        id: "000000000001019E"
+        type: "advancement"
+        title: "开启 50 个战利品箱"
+        advancement: "lootr:50loot"
+      }
+      ]
+      rewards: [
+      {
+        id: "000000000001019F"
+        type: "random"
+        table_id: 65640L
+      },
+      {
+        id: "00000000000101A0"
+        type: "xp_levels"
+        xp_levels: 5
+      }
+      ]
+    },
+    {
+      id: "0000000000010057"
+      title: "考古学家"
+      subtitle: "可选 · 收集"
+      x: 4.0d
+      y: 2.0d
+      optional: true
+      tasks: [
+      {
+        id: "00000000000101A1"
+        type: "advancement"
+        title: "完成考古挖掘"
+        advancement: "lootr:archaeologist"
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000101A2"
+        type: "random"
+        table_id: 65640L
+      },
+      {
+        id: "00000000000101A3"
+        type: "xp_levels"
+        xp_levels: 5
+      }
+      ]
+    },
+    {
+      id: "0000000000010058"
+      title: "传送门建筑师"
+      subtitle: "可选 · 建设"
+      x: 6.0d
+      y: 2.0d
+      optional: true
+      tasks: [
+      {
+        id: "00000000000101A4"
+        type: "item"
+        title: "传送板"
+        item: "waystones:warp_plate"
+        count: 1L
+      },
+      {
+        id: "00000000000101A5"
+        type: "item"
+        title: "传送门卷轴"
+        item: "waystones:portal_scroll"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000101A6"
+        type: "random"
+        table_id: 65640L
+      },
+      {
+        id: "00000000000101A7"
+        type: "xp_levels"
+        xp_levels: 5
+      }
+      ]
+    },
+    {
+      id: "0000000000010059"
+      title: "背包大师"
+      subtitle: "可选 · 装备"
+      x: 8.0d
+      y: 2.0d
+      optional: true
+      tasks: [
+      {
+        id: "00000000000101A8"
+        type: "item"
+        title: "三阶堆叠升级"
+        item: "sophisticatedbackpacks:stack_upgrade_tier_3"
+        count: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000101A9"
+        type: "item"
+        item: "sophisticatedbackpacks:magnet_upgrade"
+        count: 1
+      },
+      {
+        id: "00000000000101AA"
+        type: "xp_levels"
+        xp_levels: 5
+      }
+      ]
+    },
+    {
+      id: "000000000001005A"
+      title: "地牢制霸"
+      subtitle: "可选 · 探索"
+      x: 0.0d
+      y: 4.0d
+      optional: true
+      tasks: [
+      {
+        id: "00000000000101AB"
+        type: "advancement"
+        title: "探索全部地牢"
+        advancement: "betterdungeons:all_dungeons"
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000101AC"
+        type: "random"
+        table_id: 65642L
+      },
+      {
+        id: "00000000000101AD"
+        type: "xp_levels"
+        xp_levels: 8
+      }
+      ]
+    },
+    {
+      id: "000000000001005B"
+      title: "结构收藏家"
+      subtitle: "可选 · 探索"
+      x: 2.0d
+      y: 4.0d
+      optional: true
+      tasks: [
+      {
+        id: "00000000000101AE"
+        type: "structure"
+        title: "找到设拉子宫殿"
+        structure: "dungeons_arise:shiraz_palace"
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000101AF"
+        type: "random"
+        table_id: 65640L
+      },
+      {
+        id: "00000000000101B0"
+        type: "xp_levels"
+        xp_levels: 6
+      }
+      ]
+    },
+    {
+      id: "000000000001005C"
+      title: "灾厄收集者"
+      subtitle: "可选 · 战斗"
+      x: 4.0d
+      y: 4.0d
+      optional: true
+      tasks: [
+      {
+        id: "00000000000101B1"
+        type: "kill"
+        title: "击杀科博莱顿 x10"
+        entity: "cataclysm:koboleton"
+        value: 10L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000101B2"
+        type: "random"
+        table_id: 65641L
+      },
+      {
+        id: "00000000000101B3"
+        type: "xp_levels"
+        xp_levels: 6
+      }
+      ]
+    },
+    {
+      id: "000000000001005D"
+      title: "混沌猎手"
+      subtitle: "可选 · 战斗"
+      x: 6.0d
+      y: 4.0d
+      optional: true
+      tasks: [
+      {
+        id: "00000000000101B4"
+        type: "kill"
+        title: "击杀骸骨鞭笞者 x10"
+        entity: "born_in_chaos_v1:skeleton_thrasher"
+        value: 10L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000101B5"
+        type: "random"
+        table_id: 65641L
+      },
+      {
+        id: "00000000000101B6"
+        type: "xp_levels"
+        xp_levels: 6
+      }
+      ]
+    },
+    {
+      id: "000000000001005E"
+      title: "附魔宗师"
+      subtitle: "可选 · 成长"
+      x: 8.0d
+      y: 4.0d
+      optional: true
+      tasks: [
+      {
+        id: "00000000000101B7"
+        type: "advancement"
+        title: "附魔等级达到 100"
+        advancement: "apothic_enchanting:100ench"
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000101B8"
+        type: "random"
+        table_id: 65642L
+      },
+      {
+        id: "00000000000101B9"
+        type: "xp_levels"
+        xp_levels: 8
+      }
+      ]
+    },
+    {
+      id: "000000000001005F"
+      title: "群系漫游"
+      subtitle: "可选 · 探索"
+      x: 0.0d
+      y: 6.0d
+      optional: true
+      tasks: [
+      {
+        id: "00000000000101BA"
+        type: "biome"
+        title: "踏足月光林地"
+        biome: "terralith:moonlight_grove"
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000101BB"
+        type: "random"
+        table_id: 65640L
+      },
+      {
+        id: "00000000000101BC"
+        type: "xp_levels"
+        xp_levels: 5
+      }
+      ]
+    },
+    {
+      id: "0000000000010060"
+      title: "深暗之境"
+      subtitle: "可选 · 探索"
+      x: 2.0d
+      y: 6.0d
+      optional: true
+      tasks: [
+      {
+        id: "00000000000101BD"
+        type: "biome"
+        title: "踏足深暗之域"
+        biome: "minecraft:deep_dark"
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000101BE"
+        type: "random"
+        table_id: 65642L
+      },
+      {
+        id: "00000000000101BF"
+        type: "xp_levels"
+        xp_levels: 8
+      }
+      ]
+    },
+    {
+      id: "0000000000010061"
+      title: "列车长"
+      subtitle: "可选 · 成就"
+      x: 4.0d
+      y: 6.0d
+      optional: true
+      tasks: [
+      {
+        id: "00000000000101C0"
+        type: "advancement"
+        title: "驾驶一列火车"
+        advancement: "create:train"
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000101C1"
+        type: "random"
+        table_id: 65638L
+      },
+      {
+        id: "00000000000101C2"
+        type: "xp_levels"
+        xp_levels: 5
+      }
+      ]
+    },
+    {
+      id: "0000000000010062"
+      title: "龙巢"
+      subtitle: "可选 · 战斗"
+      x: 6.0d
+      y: 6.0d
+      optional: true
+      tasks: [
+      {
+        id: "00000000000101C3"
+        type: "kill"
+        title: "击败末影龙"
+        entity: "minecraft:ender_dragon"
+        value: 1L
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000101C4"
+        type: "random"
+        table_id: 65642L
+      },
+      {
+        id: "00000000000101C5"
+        type: "xp_levels"
+        xp_levels: 12
+      }
+      ]
+    },
+    {
+      id: "0000000000010063"
+      title: "同心协力"
+      subtitle: "可选 · 团队"
+      x: 8.0d
+      y: 6.0d
+      optional: true
+      tasks: [
+      {
+        id: "00000000000101C6"
+        type: "checkmark"
+        title: "与队友共同完成一次团队任务"
+      }
+      ]
+      rewards: [
+      {
+        id: "00000000000101C7"
+        type: "item"
+        item: "minecraft:golden_apple"
+        count: 4
+      },
+      {
+        id: "00000000000101C8"
+        type: "xp_levels"
+        xp_levels: 3
+      }
+      ]
+    },
+    {
+      id: "0000000000020070"
+      title: "活体工厂"
+      subtitle: "生物科技收集线"
+      x: 10.0d
+      y: 0.0d
+      dependencies: ["0000000000020037"]
+      optional: true
+      tasks: [
+      {
+        id: "0000000000020071"
+        type: "item"
+        title: "bionic mechanism"
+        item: "create_biotech:bionic_mechanism"
+        count: 4L
+      }
+      ]
+      rewards: [
+      {
+        id: "0000000000020072"
+        type: "random"
+        table_id: 65642L
+      }
+      {
+        id: "0000000000020073"
+        type: "xp_levels"
+        xp_levels: 10
+      }
+      ]
+    }
+  ]
+}

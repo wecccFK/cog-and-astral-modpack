@@ -22,5 +22,11 @@
     "filename": "ftb-xmod-compat-neoforge-21.1.15.jar",
     "url": "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-xmod-compat-neoforge/21.1.15/ftb-xmod-compat-neoforge-21.1.15.jar",
     "sha1": "8c5fe7c6f070ef82603a9a95ee84bd6bfac4e38f"
+  },
+  {
+    "id": "ftb-ultimine-neoforge",
+    "filename": "ftb-ultimine-neoforge-2101.1.15.jar",
+    "url": "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-ultimine-neoforge/2101.1.15/ftb-ultimine-neoforge-2101.1.15.jar",
+    "sha1": "c96a7cc0b52bf919660ea61c1536cebd9d5773b3"
   }
 ]

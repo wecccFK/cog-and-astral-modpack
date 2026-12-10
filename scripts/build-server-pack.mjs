@@ -73,8 +73,9 @@ async function main() {
   const serverModsDir = path.join(SERVER_OUT, 'mods');
   fs.mkdirSync(serverModsDir, { recursive: true });
 
-  const serverFiles = index.files.filter(f => f.env?.server !== 'unsupported');
-  const skippedFiles = index.files.filter(f => f.env?.server === 'unsupported');
+  // 仅保留服务端必需的文件：client-only（unsupported）与仅客户端可选（optional）的 mod 一律剔除
+  const serverFiles = index.files.filter(f => f.env?.server === 'required');
+  const skippedFiles = index.files.filter(f => f.env?.server !== 'required');
 
   console.log(`[ServerPack] 总索引: ${index.files.length} | 服务端保留: ${serverFiles.length} | 已剔除客户端: ${skippedFiles.length} | FTB 套件: ${ftbCount}`);
 
@@ -111,6 +112,7 @@ async function main() {
   fs.writeFileSync(
     path.join(SERVER_OUT, 'user_jvm_args.txt'),
     `# Cog & Astral 推荐开服内存与 G1GC 参数（请按服务器物理内存调整 -Xms 与 -Xmx）
+-Dfile.encoding=UTF-8
 -Xms4G
 -Xmx8G
 -XX:+UseG1GC

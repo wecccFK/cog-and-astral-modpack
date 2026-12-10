@@ -1,0 +1,52 @@
+{
+  id: "0000000000010069"
+  order_index: 5
+  loot_size: 2
+  empty_weight: 0.0f
+  hide_tooltip: false
+  use_title: false
+  rewards: [
+    {
+      id: "00000000000101F1"
+      item: "minecraft:golden_apple"
+      count: 1
+      weight: 5.0f
+    },
+    {
+      id: "00000000000101F2"
+      item: "minecraft:arrow"
+      count: 32
+      weight: 8.0f
+    },
+    {
+      id: "00000000000101F3"
+      item: "minecraft:cooked_beef"
+      count: 8
+      weight: 9.0f
+    },
+    {
+      id: "00000000000101F4"
+      item: "minecraft:experience_bottle"
+      count: 4
+      weight: 7.0f
+    },
+    {
+      id: "00000000000101F5"
+      item: "minecraft:iron_ingot"
+      count: 8
+      weight: 7.0f
+    },
+    {
+      id: "00000000000101F6"
+      item: "irons_spellbooks:greater_healing_potion"
+      count: 1
+      weight: 4.0f
+    },
+    {
+      id: "00000000000101F7"
+      item: "apotheosis:gem_dust"
+      count: 2
+      weight: 4.0f
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+# 构建产物
+native-mod/build/
+native-mod/.gradle/
+
+# 构建脚本拉取的 FTB Maven 构件
+overrides/mods/
+
+# 打包输出
+release-out/
+server-out/
+server-pack-out/
