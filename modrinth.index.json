@@ -96,19 +96,19 @@
       "fileSize": 1805121
     },
     {
-      "path": "mods/create-enchantment-industry-2.2.5b.jar",
+      "path": "mods/create-enchantment-industry-2.3.1.jar",
       "hashes": {
-        "sha1": "22a01df0317ab4d9207cf1c8724ec73d262ceec7",
-        "sha512": "eca05bb24d3d13a8420428d17717db18f63e36b844f6ab21ddd2c26d147f3a6203fc7daf1919d78cc89a6d60d98c6a7d895919e648588546dc6289dec0584604"
+        "sha1": "e9a57b322459bda9905e4287d2582ad600909b11",
+        "sha512": "0e83fef0ae333a2bad9cff09cb661d72c0ab48a5b8a97a06c946d54da1eb967b7bd532e780845ff62d19f3bb094daed07f63daec7c1caaa1aeb5050ec4bfcd7c"
       },
       "env": {
         "client": "required",
         "server": "required"
       },
       "downloads": [
-        "https://cdn.modrinth.com/data/JWGBpFUP/versions/RhbACzlM/create-enchantment-industry-2.2.5b.jar"
+        "https://cdn.modrinth.com/data/JWGBpFUP/versions/zjSKnkVT/create-enchantment-industry-2.3.1.jar"
       ],
-      "fileSize": 678897
+      "fileSize": 684729
     },
     {
       "path": "mods/sliceanddice-4.3.4-neoforge.jar",
